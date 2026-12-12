@@ -33,6 +33,7 @@ on:
 
 permissions:
   contents: write
+  issues: write  # the failure alert
 
 concurrency:
   group: update-data
@@ -64,6 +65,7 @@ jobs:
           PY
 
       - name: Wikipedia
+        id: wikipedia
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
@@ -72,6 +74,7 @@ jobs:
         run: python fetch_wikipedia.py --profiles "${{ inputs.profiles || 'auto' }}"
 
       - name: Sportradar
+        id: sportradar
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
@@ -80,6 +83,7 @@ jobs:
         run: python fetch_sportradar.py ${{ inputs.backfill && '--backfill' || '' }}
 
       - name: Bookmaker odds
+        id: odds
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
@@ -88,6 +92,7 @@ jobs:
         run: python fetch_odds.py
 
       - name: Past results for the Elo model
+        id: history
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
@@ -96,12 +101,14 @@ jobs:
           if [ "${{ inputs.backtest }}" = "true" ] || [ ! -f ../data/elo/backtest.json ]; then python backtest.py; fi
 
       - name: Order of Merit
+        id: rankings
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
         run: python fetch_rankings.py
 
       - name: Build site data
+        id: build
         if: steps.window.outputs.active == 'true'
         working-directory: scripts
         run: python build.py
@@ -122,3 +129,41 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
+
+      # Failure alerts: open an issue (which emails the repo owner) when a step fails, a request
+      # budget is 80% used or the data goes stale. Later runs update that issue quietly and close
+      # it once everything is fine again, so one problem sends one email.
+      - name: Check for problems
+        id: health
+        if: always() && steps.window.outputs.active == 'true'
+        working-directory: scripts
+        env:
+          STEP_WIKIPEDIA: ${{ steps.wikipedia.outcome }}
+          STEP_SPORTRADAR: ${{ steps.sportradar.outcome }}
+          STEP_ODDS: ${{ steps.odds.outcome }}
+          STEP_HISTORY: ${{ steps.history.outcome }}
+          STEP_RANKINGS: ${{ steps.rankings.outcome }}
+          STEP_BUILD: ${{ steps.build.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python health_check.py
+
+      - name: Alert
+        if: always() && steps.health.outcome == 'success' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBLEMS: ${{ steps.health.outputs.problems }}
+          REPORT: ${{ steps.health.outputs.report }}
+        run: |
+          title="Data update problem"
+          open=$(gh issue list --state open --label data-alert --json number --jq '.[0].number // empty')
+          if [ "$PROBLEMS" = "true" ]; then
+            if [ -z "$open" ]; then
+              gh label create data-alert --color d73a4a --description "Raised by the data workflow" 2>/dev/null || true
+              gh issue create --title "$title" --label data-alert --assignee "${{ github.repository_owner }}" --body-file "$REPORT" \
+                || gh issue create --title "$title" --label data-alert --body-file "$REPORT"
+            else
+              gh issue edit "$open" --body-file "$REPORT"
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Fixed itself: the latest run had no problems. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi

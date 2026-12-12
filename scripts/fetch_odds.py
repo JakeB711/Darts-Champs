@@ -140,8 +140,11 @@ def main():
                     f["fetched"] = iso(now)
                     n += 1
         print(f"odds: prices updated for {n} matches; {budget.left()} requests left this 30 days")
-    except RuntimeError as e:
-        print(e, file=sys.stderr)
+        meta.pop("last_error", None)
+    except (RuntimeError, requests.RequestException) as e:
+        msg = str(e).replace(key, "***")  # a failed request's URL carries the key
+        print(msg, file=sys.stderr)
+        meta["last_error"] = {"at": iso(now), "message": msg[:300]}
     finally:
         # Drop fixtures that finished long ago without ever getting prices.
         cutoff = now - dt.timedelta(days=40)
