@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-12T15:07:15Z",
+ "fetched_at": "2026-12-12T15:15:19Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391129481,
+ "revid": 1391130204,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -488,7 +488,7 @@
      "wiki": "Callan Rydz",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 93.24,
      "bold": false
     },
     {
@@ -496,13 +496,13 @@
      "wiki": "Kaya Baysal",
      "country": "TUR",
      "seed": null,
-     "avg": null,
+     "avg": 92.91,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -512,6 +512,10 @@
     [
      3,
      1
+    ],
+    [
+     3,
+     2
     ]
    ],
    "date": "2026-12-12",
@@ -2211,7 +2215,14 @@
    "index": 6,
    "p": [
     null,
-    null
+    {
+     "name": "Callan Rydz",
+     "wiki": "Callan Rydz",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

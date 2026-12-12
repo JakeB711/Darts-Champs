@@ -402,7 +402,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''06''' || [[Cameron Menzies]] 88.57|| {{dart score|0|3}} || '''Jack Drayton''' 89.84|| {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|0|3}} ||  colspan=2{{n/a}}
 |-
-| '''07''' || [[Callan Rydz]] ||  || [[Kaya Baysal]] || {{dart score|3|2}} || {{dart score|3|1}} ||  ||  || 
+| '''07''' || '''[[Callan Rydz]]''' 93.24|| {{dart score|3|0}} || [[Kaya Baysal]] 92.91 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
 | '''08''' || [[Wessel Nijman]] ||  || [[Jamai van den Herik]] ||  ||  ||  ||  || 
 |}
@@ -1383,11 +1383,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team10 = {{PDCFlag|Jimmy van Schie|avg=}}
 | RD1-score10=
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Callan Rydz|avg=}}
-| RD1-score11=
+| RD1-team11 = {{PDCFlag|Callan Rydz|avg=93.24}}
+| RD1-score11= 3
 | RD1-seed12 = Q
-| RD1-team12 = {{PDCFlag|Kaya Baysal|avg=}}
-| RD1-score12=
+| RD1-team12 = {{PDCFlag|Kaya Baysal|avg=92.91}}
+| RD1-score12= 0
 | RD1-seed13 = 24
 | RD1-team13 = {{PDCFlag|Rob Cross|avg=}}
 | RD1-score13=
@@ -1416,8 +1416,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed05 =
 | RD2-team05 = {{PDCFlag||avg=}}
 | RD2-score05=
-| RD2-seed06 =
-| RD2-team06 = {{PDCFlag||avg=}}
+| RD2-seed06 = &nbsp;
+| RD2-team06 = {{PDCFlag|Callan Rydz|avg=}}
 | RD2-score06=
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}
@@ -2111,7 +2111,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 4 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 5 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2176,7 +2176,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 6 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 7 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

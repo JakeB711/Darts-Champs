@@ -1,4 +1,308 @@
 {
  "date": "2026-12-12",
- "matches": []
+ "fetched_at": "2026-12-12T15:15:31Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222426",
+   "start_time": "2026-12-12T12:50:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:655643",
+     "name": "Williams, Scott",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 93.59,
+      "checkout_percentage": 50,
+      "checkouts": 9,
+      "checkouts_100s_plus": 3,
+      "highest_checkout": 170,
+      "scores_100s_plus": 19,
+      "scores_140s_plus": 5,
+      "scores_180s": 4
+     }
+    },
+    {
+     "id": "sr:competitor:191262",
+     "name": "de Zwaan, Jeffrey",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 85.27,
+      "checkout_percentage": 33.33,
+      "checkouts": 3,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 58,
+      "scores_100s_plus": 15,
+      "scores_140s_plus": 5,
+      "scores_180s": 1
+     }
+    }
+   ],
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 3,
+   "away_score": 0,
+   "winner_id": "sr:competitor:655643",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222378",
+   "start_time": "2026-12-12T13:35:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:320691",
+     "name": "Menzies, Cameron",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 88.57,
+      "checkout_percentage": 19.05,
+      "checkouts": 4,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 80,
+      "scores_100s_plus": 16,
+      "scores_140s_plus": 6,
+      "scores_180s": 5
+     }
+    },
+    {
+     "id": "sr:competitor:1287499",
+     "name": "Drayton, Jack",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 89.84,
+      "checkout_percentage": 39.13,
+      "checkouts": 9,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 96,
+      "scores_100s_plus": 19,
+      "scores_140s_plus": 7,
+      "scores_180s": 4
+     }
+    }
+   ],
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 0,
+   "away_score": 3,
+   "winner_id": "sr:competitor:1287499",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222376",
+   "start_time": "2026-12-12T14:35:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:333547",
+     "name": "Rydz, Callan",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 93.24,
+      "checkout_percentage": 50,
+      "checkouts": 9,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 132,
+      "scores_100s_plus": 13,
+      "scores_140s_plus": 8,
+      "scores_180s": 4
+     }
+    },
+    {
+     "id": "sr:competitor:1367132",
+     "name": "Baysal, Kaya",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 92.91,
+      "checkout_percentage": 45.45,
+      "checkouts": 5,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 90,
+      "scores_100s_plus": 12,
+      "scores_140s_plus": 9,
+      "scores_180s": 2
+     }
+    }
+   ],
+   "status": "ended",
+   "match_status": "ended",
+   "home_score": 3,
+   "away_score": 0,
+   "winner_id": "sr:competitor:333547",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222278",
+   "start_time": "2026-12-12T15:25:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:590089",
+     "name": "Nijman, Wessel",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:657183",
+     "name": "van den Herik, Jamai",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222416",
+   "start_time": "2026-12-12T19:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:431329",
+     "name": "Kuivenhoven, Maik",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1136743",
+     "name": "Sevada, Adam",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222440",
+   "start_time": "2026-12-12T20:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:548333",
+     "name": "Zonneveld, Niels",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:26283",
+     "name": "Mawson, Gary",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222428",
+   "start_time": "2026-12-12T21:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:26110",
+     "name": "Wade, James",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:320253",
+     "name": "Greaves, Beau",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222430",
+   "start_time": "2026-12-12T22:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:286203",
+     "name": "Clemens, Gabriel",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:519914",
+     "name": "Cuming, Mal",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
 }
