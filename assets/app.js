@@ -245,7 +245,7 @@ function renderAbout() {
   return `<h2>About and credits</h2>
     <div class="about">
     <section class="msec"><h3>What this is</h3>
-      <p>An unofficial fan dashboard for the PDC World Darts Championship at Alexandra Palace. It is not affiliated with, endorsed by or connected to the Professional Darts Corporation, Sportradar, Wikipedia or any broadcaster or bookmaker. Names of players and events are used only to describe them.</p>
+      <p>Darts Champs is an unofficial fan dashboard for the PDC World Darts Championship at Alexandra Palace. It is not affiliated with, endorsed by or connected to the Professional Darts Corporation, Sportradar, Wikipedia or any broadcaster or bookmaker. Names of players and events are used only to describe them.</p>
       <p>The data updates about every 30 minutes during play. Results can lag the TV by up to half an hour.</p></section>
 
     <section class="msec"><h3>Where the data comes from</h3>
@@ -1674,7 +1674,7 @@ async function drawCard(pid, withPhoto = true) {
   ctx.fillStyle = "rgba(255,255,255,.7)"; ctx.font = `500 26px ${CARD_FONT}`;
   ctx.fillText(`${location.host}${location.pathname}`.replace(/\/$/, ""), 72, H - 56);
   ctx.textAlign = "right";
-  ctx.fillText(`Unofficial fan dashboard${im ? " · Photo: Wikimedia Commons" : ""}`, W - 72, H - 56);
+  ctx.fillText(`Darts Champs · unofficial fan dashboard${im ? " · Photo: Wikimedia Commons" : ""}`, W - 72, H - 56);
   ctx.textAlign = "left";
   return c;
 }

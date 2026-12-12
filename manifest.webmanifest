@@ -1,6 +1,6 @@
 {
-  "name": "World Darts Championship 2026/27 dashboard",
-  "short_name": "Darts WC",
+  "name": "Darts Champs",
+  "short_name": "Darts Champs",
   "description": "Unofficial fan dashboard: results, bracket, stats and a bracket predictor.",
   "start_url": "./#/today",
   "scope": "./",
