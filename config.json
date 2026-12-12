@@ -28,7 +28,7 @@
       "enabled": true,
       "access_level": "trial",
       "season_id": "",
-      "season_name_match": ["world championship", "2027"],
+      "season_name_match": ["world", "championship"],
       "request_cap_30_days": 900,
       "play_hours_uk": [12, 23]
     }
