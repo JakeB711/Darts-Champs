@@ -84,8 +84,7 @@ button { font: inherit; color: inherit; }
   padding: 16px clamp(12px, 3vw, 32px) 12px; background: linear-gradient(100deg, var(--frame-1), var(--frame-2)); color: var(--frame-text);
   border-bottom: 3px solid var(--accent); }
 .brand { display: flex; align-items: center; gap: 12px; }
-.board { width: 40px; height: 40px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px rgba(255,255,255,.25);
-  background: radial-gradient(circle, #e53935 0 9%, #1fae5b 9% 18%, #efe7d2 18% 46%, #e53935 46% 56%, #efe7d2 56% 86%, #111 86%); }
+.logo { width: 44px; height: 44px; flex: none; display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)); }
 h1 { font-size: 1.25rem; margin: 0; letter-spacing: -0.01em; }
 .season { color: #5ff0a0; }
 .sub { margin: 2px 0 0; color: var(--frame-muted); font-size: 0.85rem; }
