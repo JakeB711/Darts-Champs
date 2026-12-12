@@ -85,10 +85,12 @@ button { font: inherit; color: inherit; }
   border-bottom: 3px solid var(--accent); }
 .brand { display: flex; align-items: center; gap: 12px; }
 .logo { width: 56px; height: 56px; flex: none; display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)); }
-h1 { font-size: 1.5rem; margin: 0; letter-spacing: -0.02em; line-height: 1.1; font-weight: 800; }
-.tagline { margin: 1px 0 0; font-size: 0.98rem; font-weight: 600; }
+h1 { font-size: 1.5rem; margin: 0; letter-spacing: -0.02em; line-height: 1.15; font-weight: 800; }
+.brand-text { display: flex; flex-direction: column; gap: 3px; }
+.brand-text p { margin: 0; line-height: 1.25; }
+.tagline { font-size: 0.98rem; font-weight: 600; }
 .season { color: #5ff0a0; }
-.sub { margin: 2px 0 0; color: var(--frame-muted); font-size: 0.85rem; }
+.sub { color: var(--frame-muted); font-size: 0.85rem; }
 .header-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .topbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .topbar div { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18); border-radius: 8px; padding: 6px 12px; min-width: 96px; }
@@ -99,7 +101,12 @@ h1 { font-size: 1.5rem; margin: 0; letter-spacing: -0.02em; line-height: 1.1; fo
 .site-header { position: relative; }
 @media (max-width: 600px) {
   .theme-btn { position: absolute; top: 12px; right: 12px; }
-  .brand { padding-right: 44px; }
+  .brand { padding-right: 44px; gap: 10px; }
+  .logo { width: 48px; height: 48px; }
+  h1 { font-size: 1.3rem; }
+  .brand-text { gap: 2px; }
+  .tagline { font-size: 0.86rem; }
+  .sub { font-size: 0.76rem; }
 }
 
 .tabs { display: flex; gap: 4px; overflow-x: auto; padding: 0 clamp(12px, 3vw, 32px); background: var(--surface-1);
