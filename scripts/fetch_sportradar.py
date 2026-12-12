@@ -1,0 +1,184 @@
+"""Fetch match results and stats from the Sportradar Darts v2 API (Daily Summaries).
+
+The key is read only from the SPORTRADAR_API_KEY environment variable, which the
+GitHub Actions workflow fills from the repo secret. It is never written to disk.
+
+Writes:
+  data/sportradar/daily/YYYY-MM-DD.json  this tournament's matches that day, trimmed
+  data/sportradar/meta.json             the season id found, and a log of requests for the budget
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import os
+import sys
+import time
+
+import requests
+
+from common import DATA, UK, iso, load_config, now_utc, read_json, source_enabled, write_json
+
+OUT = DATA / "sportradar"
+BASE = "https://api.sportradar.com/darts/{level}/v2/en"
+BREAK_DAYS = {"2026-12-24", "2026-12-25", "2026-12-26"}
+
+
+class Budget:
+    """Counts requests over a rolling 30 days so the trial's 1,000 are never used up."""
+
+    def __init__(self, meta: dict, cap: int):
+        self.meta, self.cap = meta, cap
+        cutoff = now_utc() - dt.timedelta(days=30)
+        self.log = [t for t in meta.get("requests", []) if dt.datetime.fromisoformat(t.replace("Z", "+00:00")) > cutoff]
+
+    def left(self) -> int:
+        return self.cap - len(self.log)
+
+    def spend(self):
+        self.log.append(iso(now_utc()))
+        self.meta["requests"] = self.log
+
+
+def get(path: str, key: str, level: str, budget: Budget):
+    if budget.left() <= 0:
+        raise RuntimeError(f"request cap of {budget.cap} per 30 days reached")
+    url = f"{BASE.format(level=level)}/{path}"
+    budget.spend()
+    r = requests.get(url, headers={"x-api-key": key, "accept": "application/json"}, timeout=30)
+    time.sleep(1.1)  # the trial allows 1 request per second
+    if r.status_code == 429:
+        raise RuntimeError("Sportradar rate limit hit (429)")
+    if r.status_code in (401, 403):
+        raise RuntimeError(f"Sportradar refused the key ({r.status_code}); check the SPORTRADAR_API_KEY secret")
+    r.raise_for_status()
+    return r.json()
+
+
+def is_our_event(summary: dict, scfg: dict, meta: dict) -> bool:
+    ctx = summary.get("sport_event", {}).get("sport_event_context", {})
+    season = ctx.get("season", {}) or {}
+    if scfg.get("season_id"):
+        return season.get("id") == scfg["season_id"]
+    if meta.get("season_id"):
+        return season.get("id") == meta["season_id"]
+    name = " ".join([ctx.get("competition", {}).get("name", ""), season.get("name", ""),
+                     ctx.get("category", {}).get("name", "")]).lower()
+    want = [w.lower() for w in scfg.get("season_name_match", ["world championship"])]
+    if not all(w in name for w in want):
+        return False
+    return "women" not in name and "youth" not in name and "wdf" not in name and "bdo" not in name
+
+
+def trim(summary: dict) -> dict:
+    """Keep only what the site uses."""
+    ev = summary.get("sport_event", {})
+    ctx = ev.get("sport_event_context", {})
+    st = summary.get("sport_event_status", {})
+    stats = {}
+    for c in (summary.get("statistics", {}).get("totals", {}) or {}).get("competitors", []):
+        stats[c.get("id")] = c.get("statistics", {})
+    comps = []
+    for c in ev.get("competitors", []):
+        comps.append({"id": c.get("id"), "name": c.get("name"), "country_code": c.get("country_code"),
+                      "qualifier": c.get("qualifier"), "seed": c.get("seed"),
+                      "stats": stats.get(c.get("id"), {})})
+    return {
+        "id": ev.get("id"),
+        "start_time": ev.get("start_time"),
+        "round": (ctx.get("round") or {}).get("name"),
+        "best_of": (ctx.get("mode") or {}).get("best_of"),
+        "season_id": (ctx.get("season") or {}).get("id"),
+        "competitors": comps,
+        "status": st.get("status"),
+        "match_status": st.get("match_status"),
+        "home_score": st.get("home_score"),
+        "away_score": st.get("away_score"),
+        "winner_id": st.get("winner_id"),
+        "periods": [[p.get("home_score"), p.get("away_score")] for p in st.get("period_scores", [])
+                    if p.get("type", "set") == "set"],
+    }
+
+
+def fetch_day(day: str, key: str, scfg: dict, meta: dict, budget: Budget) -> bool:
+    data = get(f"schedules/{day}/summaries.json", key, scfg.get("access_level", "trial"), budget)
+    ours = [s for s in data.get("summaries", []) if is_our_event(s, scfg, meta)]
+    if ours and not meta.get("season_id"):
+        sid = ours[0]["sport_event"]["sport_event_context"]["season"]["id"]
+        meta["season_id"] = sid
+        meta["season_name"] = ours[0]["sport_event"]["sport_event_context"]["season"].get("name")
+        print(f"sportradar: found season {sid} ({meta['season_name']})")
+        ours = [s for s in data.get("summaries", []) if is_our_event(s, scfg, meta)]
+    matches = [trim(s) for s in ours]
+    changed = write_json(OUT / "daily" / f"{day}.json", {"date": day, "fetched_at": iso(now_utc()), "matches": matches}
+                         if matches else {"date": day, "matches": []})
+    print(f"sportradar: {day}: {len(matches)} matches ({sum(m['status'] in ('closed', 'ended') for m in matches)} finished)")
+    return changed
+
+
+def day_is_done(day: str) -> bool:
+    saved = read_json(OUT / "daily" / f"{day}.json")
+    if not saved or not saved.get("matches"):
+        return False
+    return all(m.get("status") in ("closed", "ended", "cancelled", "postponed") for m in saved["matches"])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", help="fetch one date (YYYY-MM-DD) whatever the schedule says")
+    ap.add_argument("--backfill", action="store_true", help="fetch every past tournament day not saved as finished")
+    args = ap.parse_args()
+
+    config = load_config()
+    if not source_enabled(config, "sportradar"):
+        print("sportradar: disabled in config.json, skipping")
+        return
+    key = os.environ.get("SPORTRADAR_API_KEY", "").strip()
+    if not key:
+        print("sportradar: no SPORTRADAR_API_KEY secret yet, skipping")
+        return
+    scfg = config["sources"]["sportradar"]
+    meta = read_json(OUT / "meta.json", {}) or {}
+    budget = Budget(meta, int(scfg.get("request_cap_30_days", 900)))
+    tcfg = config["tournament"]
+    start, end = dt.date.fromisoformat(tcfg["start_date"]), dt.date.fromisoformat(tcfg["end_date"])
+
+    days: list[str] = []
+    now_uk = now_utc().astimezone(UK)
+    today = now_uk.date()
+    if args.date:
+        days = [args.date]
+    elif args.backfill:
+        d = start
+        while d <= min(today, end):
+            if d.isoformat() not in BREAK_DAYS and not day_is_done(d.isoformat()):
+                days.append(d.isoformat())
+            d += dt.timedelta(days=1)
+    else:
+        lo, hi = scfg.get("play_hours_uk", [12, 23])
+        # Sessions can finish after midnight: until 01:00 keep checking the day before.
+        if now_uk.hour < 1:
+            days.append((today - dt.timedelta(days=1)).isoformat())
+        elif lo <= now_uk.hour <= hi:
+            days.append(today.isoformat())
+        days = [d for d in days if start.isoformat() <= d <= end.isoformat()
+                and d not in BREAK_DAYS and not day_is_done(d)]
+        # A finished day can still have matches later on: only skip when its last match has finished
+        # and it is past 23:00.
+    try:
+        for d in days:
+            fetch_day(d, key, scfg, meta, budget)
+    except RuntimeError as e:
+        print(f"sportradar: {e}", file=sys.stderr)
+    except requests.RequestException as e:
+        print(f"sportradar: request failed: {e}", file=sys.stderr)
+    finally:
+        meta["requests_last_30_days"] = len(budget.log)
+        write_json(OUT / "meta.json", meta)
+    if not days:
+        print("sportradar: nothing to fetch right now")
+    print(f"sportradar: {len(budget.log)} requests in the last 30 days (cap {budget.cap})")
+
+
+if __name__ == "__main__":
+    main()
