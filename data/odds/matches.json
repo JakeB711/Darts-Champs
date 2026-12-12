@@ -44,7 +44,7 @@
    ],
    "start": "2026-12-12T19:15:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.4,
@@ -74,9 +74,9 @@
     "Zonneveld, Niels",
     "Mawson, Gary"
    ],
-   "start": "2026-12-12T20:15:00.000Z",
+   "start": "2026-12-12T20:35:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.083,
@@ -106,7 +106,7 @@
     "Wade, James",
     "Greaves, Beau"
    ],
-   "start": "2026-12-12T21:15:00.000Z",
+   "start": "2026-12-12T21:30:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -115,55 +115,55 @@
      3.0
     ],
     "betfair-ex": [
-     1.45,
-     3.15
+     1.43,
+     3.25
     ],
     "betfred": [
      1.364,
-     3.1
-    ],
-    "paddypower": [
-     1.36,
-     3.0
-    ],
-    "unibet": [
-     1.4,
-     3.0
-    ]
-   },
-   "fetched": "2026-12-12T16:37:32Z"
-  },
-  "id1900061677222430": {
-   "p": [
-    "Clemens, Gabriel",
-    "Cuming, Mal"
-   ],
-   "start": "2026-12-12T22:15:00.000Z",
-   "tournament": "PDC World Championship",
-   "has_odds": true,
-   "books": {
-    "bet365": [
-     1.4,
-     3.0
-    ],
-    "betfair-ex": [
-     1.46,
-     3.1
-    ],
-    "betfred": [
-     1.4,
-     3.0
+     2.9
     ],
     "paddypower": [
      1.4,
      2.88
     ],
     "unibet": [
-     1.45,
-     2.75
+     1.42,
+     2.88
     ]
    },
-   "fetched": "2026-12-12T16:37:32Z"
+   "fetched": "2026-12-12T21:24:01Z"
+  },
+  "id1900061677222430": {
+   "p": [
+    "Clemens, Gabriel",
+    "Cuming, Mal"
+   ],
+   "start": "2026-12-12T22:35:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     1.4,
+     3.0
+    ],
+    "betfair-ex": [
+     1.44,
+     3.2
+    ],
+    "betfred": [
+     1.4,
+     2.9
+    ],
+    "paddypower": [
+     1.4,
+     2.88
+    ],
+    "unibet": [
+     1.4,
+     2.95
+    ]
+   },
+   "fetched": "2026-12-12T21:24:01Z"
   },
   "id1900061677222422": {
    "p": [

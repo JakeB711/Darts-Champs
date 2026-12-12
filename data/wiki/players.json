@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T16:37:16Z",
+ "fetched_at": "2026-12-12T21:23:51Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -142,7 +142,7 @@
   },
   "christian-kist": {
    "wiki_title": "Christian Kist",
-   "revid": 1391001724,
+   "revid": 1391157264,
    "nickname": "\"The Lipstick\"",
    "birth_date": "1986-04-21",
    "birth_place": "Mariënberg, Netherlands",
@@ -336,7 +336,7 @@
   },
   "maik-kuivenhoven": {
    "wiki_title": "Maik Kuivenhoven",
-   "revid": 1390984842,
+   "revid": 1391176556,
    "birth_date": "1988-09-25",
    "birth_place": "Naaldwijk, Netherlands",
    "darts": "25g Bull's NL Signature",
@@ -543,7 +543,7 @@
   },
   "adam-sevada": {
    "wiki_title": "Adam Sevada",
-   "revid": 1390986732,
+   "revid": 1391174423,
    "nickname": "\"The Reaper\"",
    "birth_date": "1985-08-08",
    "birth_place": "Parker, Arizona, U.S.",
@@ -15497,7 +15497,7 @@
   },
   "jamai-van-den-herik": {
    "wiki_title": "Jamai van den Herik",
-   "revid": 1391139378,
+   "revid": 1391157627,
    "birth_date": "2003-04-10",
    "birth_place": "Dordrecht, Netherlands",
    "hometown": "Alblasserdam, Netherlands",
@@ -15511,7 +15511,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -15522,6 +15523,7 @@
        "",
        "",
        "",
+       "1R",
        "1R"
       ]
      },
@@ -15533,7 +15535,8 @@
        "",
        "",
        "",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -15544,7 +15547,8 @@
        "DNQ",
        "DNQ",
        "DNQ",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -15555,7 +15559,8 @@
        "LR",
        "2R",
        "QF",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -15566,6 +15571,7 @@
        "–",
        "–",
        "103",
+       "",
        ""
       ]
      }
