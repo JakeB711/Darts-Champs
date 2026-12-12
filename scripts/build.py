@@ -9,6 +9,7 @@ when it has data, adds 180s, 140+, 100+, checkout % and highest checkout.
 from __future__ import annotations
 
 import datetime as dt
+import re
 
 from common import (DATA, ROUND_KEYS, ROUND_SIZES, UK, iso, load_config, name_key, names_match, now_utc,
                     read_json, slugify, source_enabled, write_json)
@@ -125,6 +126,7 @@ def build():
                 t = dt.datetime.fromisoformat(sm["start_time"].replace("Z", "+00:00")).astimezone(UK)
                 target["date"] = target["date"] or t.date().isoformat()
                 target["time"] = target["time"] or t.strftime("%H:%M")
+                target["planned"] = t.strftime("%Y-%m-%dT%H:%M")  # Sportradar's start time for this match
             target["sr_status"] = sm.get("status")
             if sm.get("winner_id"):
                 target["sr_winner"] = 1 if (sm["winner_id"] == sides[1]["id"]) else 0
@@ -203,6 +205,7 @@ def build():
             profiles[pid] = prof
             players[pid]["rank"] = profile_rank(prof)
 
+    oom = apply_order_of_merit(config, players, (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {})) if wiki_on else None
     model = apply_model(config, players, matches)
     market = apply_market(config, players, matches) if source_enabled(config, "odds") else None
 
@@ -219,6 +222,7 @@ def build():
         "nine_darters": ((wiki or {}).get("nine_darters") or []) + config["tournament"].get("nine_darters", []),
         "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
+        "order_of_merit": oom,
         "model": model,
         "market": market,
         "odds": (model or {}).pop("odds", None),
@@ -253,7 +257,13 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
         na, nb = players[a]["name"], players[b]["name"]
         for f in fixtures.values():
             fa, fb = f.get("p") or [None, None]
-            if not f.get("books") or not fa or not fb:
+            if not fa or not fb:
+                continue
+            if not m.get("planned") and f.get("start") and m["status"] != "done" and (
+                    (names_match(fa, na) and names_match(fb, nb)) or (names_match(fa, nb) and names_match(fb, na))):
+                t = dt.datetime.fromisoformat(f["start"].replace("Z", "+00:00")).astimezone(UK)
+                m["planned"] = t.strftime("%Y-%m-%dT%H:%M")  # the bookmakers' listed start
+            if not f.get("books"):
                 continue
             if names_match(fa, na) and names_match(fb, nb):
                 flip = False
@@ -280,6 +290,143 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
     return {"provider": store.get("provider", "OddsPapi"), "matches": n}
 
 
+DROP_STAGE = {1: "R1", 3: "R2", 5: "R3", 7: "R4", 9: "QF", 10: "SF", 11: "F"}
+
+
+def banked(p: dict, pm: dict) -> int:
+    """Prize money a player is guaranteed at this tournament so far (as the site shows it)."""
+    if not pm.get("R1"):
+        return 0
+    if p.get("status") == "champion":
+        return pm.get("W", 0)
+    if p.get("status") == "out":
+        return pm.get(p.get("eliminated_in"), 0)
+    return pm.get(ROUND_KEYS[min(p.get("won", 0), len(ROUND_KEYS) - 1)], 0)
+
+
+def dropping_off(config: dict) -> dict:
+    """What each player earned at the same event two years ago: it leaves the Order of Merit when this one ends."""
+    cfg = config["tournament"].get("order_of_merit_drop") or {}
+    hist = (read_json(DATA / "elo" / "history.json", {}) or {}).get("articles", {})
+    ev = hist.get(cfg.get("article", ""))
+    if not ev or not cfg.get("prize"):
+        return {}
+    best: dict = {}
+    for m in ev.get("matches", []):
+        key = DROP_STAGE.get(m.get("stage"))
+        if not key:
+            continue
+        for side in (0, 1):
+            k = m["k"][side]
+            won_final = key == "F" and m["score"][side] > m["score"][1 - side]
+            stage = "W" if won_final else key
+            order = ROUND_KEYS + ["W"]
+            if k not in best or order.index(stage) > order.index(best[k]):
+                best[k] = stage
+    return {k: cfg["prize"].get(st, 0) for k, st in best.items()}
+
+
+def apply_order_of_merit(config: dict, players: dict, prize_money: dict) -> dict | None:
+    """Order of Merit rank and prize money (rolling two years), from Wikipedia's copy, plus a projection:
+    the money banked here added, and the same event two years ago taken off, as the PDC does when it ends."""
+    oom = read_json(DATA / "wiki" / "order_of_merit.json", {}) or {}
+    rows = []
+    for r in oom.get("rankings") or []:
+        if rows and r["rank"] < rows[-1]["rank"]:
+            break  # a second (older) table follows the current one
+        rows.append(r)
+    if not rows:
+        return None
+    drop = dropping_off(config)
+    proj = {name_key(r["name"]): {"name": r["name"], "money": r["money"] - drop.get(name_key(r["name"]), 0)} for r in rows}
+    n = 0
+    pid_key = {}
+    for pid, p in players.items():
+        r = next((x for x in rows if name_key(x["name"]) == name_key(p["name"])), None) or \
+            next((x for x in rows if names_match(x["name"], p["name"])), None)
+        k = name_key(r["name"]) if r else name_key(p["name"])
+        pid_key[pid] = k
+        if r:
+            p["oom_rank"], p["oom_money"] = r["rank"], r["money"]
+            p["rank"] = r["rank"]  # more current than the infobox
+            n += 1
+        cur = proj.setdefault(k, {"name": p["name"], "money": -drop.get(k, 0)})
+        cur["money"] += banked(p, prize_money)
+        p["oom_drop"] = drop.get(k, 0)
+    ordered = sorted(proj.values(), key=lambda x: -x["money"])
+    rank, prev = 0, None
+    for i, x in enumerate(ordered):
+        if x["money"] != prev:
+            rank, prev = i + 1, x["money"]
+        x["rank"] = rank
+    for pid, p in players.items():
+        x = proj[pid_key[pid]]
+        if x["money"] > 0:
+            p["oom_proj_money"], p["oom_proj_rank"] = x["money"], x["rank"]
+    print(f"build: Order of Merit for {n} players (updated {oom.get('updated')}); {len(drop)} players have money dropping off")
+    return {"updated": oom.get("updated"), "source_url": oom.get("source_url"), "players": n,
+            "drop_event": (config["tournament"].get("order_of_merit_drop") or {}).get("label") if drop else None}
+
+
+STAGE_SHORT = {0: "Prelim", 1: "R1", 3: "R2", 5: "R3", 7: "R4", 9: "QF", 10: "SF", 11: "F"}
+
+
+def apply_wc_history(events: list[dict], key_of: dict, players: dict):
+    """Each player's record at past World Championships in the model's results (2018 on), for the
+    storylines: p["wc"] = {"years": [...], "wins": n, "best": "SF", "best_avg": 101.2, "from": 2018}."""
+    wcs = [ev for ev in events if ev.get("event") == "WC"]
+    if not wcs:
+        return
+    first = min(ev["year"] for ev in wcs)
+    rec: dict = {}
+    for ev in wcs:
+        for m in ev["matches"]:
+            st = m.get("stage")
+            for side in (0, 1):
+                r = rec.setdefault(m["k"][side], {"years": set(), "wins": 0, "best": -1, "best_avg": None})
+                r["years"].add(ev["year"])
+                won = m["score"][side] > m["score"][1 - side]
+                r["wins"] += won
+                reach = (12 if won and st == 11 else st) if st is not None else -1
+                r["best"] = max(r["best"], reach)
+                a = (m.get("avg") or [None, None])[side]
+                if a and (r["best_avg"] is None or a > r["best_avg"]):
+                    r["best_avg"] = a
+    for pid, k in key_of.items():
+        r = rec.get(k)
+        p = players[pid]
+        if not r:
+            p["wc"] = {"years": [], "wins": 0, "from": first}
+            continue
+        p["wc"] = {"years": sorted(r["years"]), "wins": r["wins"], "from": first,
+                   "best": "W" if r["best"] == 12 else STAGE_SHORT.get(r["best"]), "best_avg": r["best_avg"]}
+
+
+def write_h2h(events: list[dict], key_of: dict):
+    """All-time meetings between this year's players, from the past results the model uses.
+
+    data/h2h.json: {"pairs": {"pid_a|pid_b" (sorted): {"w": [wins a, wins b], "m": [latest meetings]}}}.
+    The site loads it only on the head-to-head page."""
+    pid_of = {k: pid for pid, k in key_of.items()}
+    pairs: dict = {}
+    for ev in events:
+        for m in ev["matches"]:
+            a, b = pid_of.get(m["k"][0]), pid_of.get(m["k"][1])
+            if not a or not b or a == b:
+                continue
+            sa, sb = m["score"]
+            if (a, b) != tuple(sorted((a, b))):
+                a, b, sa, sb = b, a, sb, sa
+            rec = pairs.setdefault(f"{a}|{b}", {"w": [0, 0], "m": []})
+            rec["w"][0 if sa > sb else 1] += 1
+            stage = re.split(r"[,(]", m.get("label") or "")[0].strip()
+            rec["m"].append([ev["title"], stage, sa, sb, m["unit"]])
+    for rec in pairs.values():
+        rec["m"] = rec["m"][-8:][::-1]  # newest first
+    first = events[0]["year"] if events else None
+    write_json(DATA / "h2h.json", {"from": first, "events": len(events), "pairs": pairs}, compact=True)
+
+
 def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None:
     """Elo ratings from past PDC events plus this tournament's results and form.
 
@@ -301,6 +448,8 @@ def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None
         if k not in elo.rating:
             k = next((hk for hk, nm in elo.names.items() if names_match(nm, p["name"])), k)
         key_of[pid] = k
+    write_h2h(events, key_of)
+    apply_wc_history(events, key_of, players)
     form = elo_mod.Form(params)
     ft = {r: first_to(config, r) for r in ROUND_KEYS}
     done = sorted((m for m in matches if m["status"] == "done"),
