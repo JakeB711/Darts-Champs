@@ -402,7 +402,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''06''' || [[Cameron Menzies]] 88.57|| {{dart score|0|3}} || '''Jack Drayton''' 89.84|| {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|0|3}} ||  colspan=2{{n/a}}
 |-
-| '''07''' || [[Callan Rydz]] ||  || [[Kaya Baysal]] ||  ||  ||  ||  || 
+| '''07''' || [[Callan Rydz]] ||  || [[Kaya Baysal]] || {{dart score|3|2}} || {{dart score|3|1}} ||  ||  || 
 |-
 | '''08''' || [[Wessel Nijman]] ||  || [[Jamai van den Herik]] ||  ||  ||  ||  || 
 |}
