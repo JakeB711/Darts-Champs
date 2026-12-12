@@ -9,6 +9,7 @@ when it has data, adds 180s, 140+, 100+, checkout % and highest checkout.
 from __future__ import annotations
 
 import datetime as dt
+import re
 
 from common import (DATA, ROUND_KEYS, ROUND_SIZES, UK, iso, load_config, name_key, names_match, now_utc,
                     read_json, slugify, source_enabled, write_json)
@@ -287,6 +288,31 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
     return {"provider": store.get("provider", "OddsPapi"), "matches": n}
 
 
+def write_h2h(events: list[dict], key_of: dict):
+    """All-time meetings between this year's players, from the past results the model uses.
+
+    data/h2h.json: {"pairs": {"pid_a|pid_b" (sorted): {"w": [wins a, wins b], "m": [latest meetings]}}}.
+    The site loads it only on the head-to-head page."""
+    pid_of = {k: pid for pid, k in key_of.items()}
+    pairs: dict = {}
+    for ev in events:
+        for m in ev["matches"]:
+            a, b = pid_of.get(m["k"][0]), pid_of.get(m["k"][1])
+            if not a or not b or a == b:
+                continue
+            sa, sb = m["score"]
+            if (a, b) != tuple(sorted((a, b))):
+                a, b, sa, sb = b, a, sb, sa
+            rec = pairs.setdefault(f"{a}|{b}", {"w": [0, 0], "m": []})
+            rec["w"][0 if sa > sb else 1] += 1
+            stage = re.split(r"[,(]", m.get("label") or "")[0].strip()
+            rec["m"].append([ev["title"], stage, sa, sb, m["unit"]])
+    for rec in pairs.values():
+        rec["m"] = rec["m"][-8:][::-1]  # newest first
+    first = events[0]["year"] if events else None
+    write_json(DATA / "h2h.json", {"from": first, "events": len(events), "pairs": pairs}, compact=True)
+
+
 def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None:
     """Elo ratings from past PDC events plus this tournament's results and form.
 
@@ -308,6 +334,7 @@ def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None
         if k not in elo.rating:
             k = next((hk for hk, nm in elo.names.items() if names_match(nm, p["name"])), k)
         key_of[pid] = k
+    write_h2h(events, key_of)
     form = elo_mod.Form(params)
     ft = {r: first_to(config, r) for r in ROUND_KEYS}
     done = sorted((m for m in matches if m["status"] == "done"),

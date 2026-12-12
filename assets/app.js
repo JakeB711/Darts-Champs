@@ -613,25 +613,79 @@ function pidByName(name) {
   const p = Object.values(state.players).find(x => x.name.toLowerCase() === n);
   return p ? p.id : null;
 }
+async function loadH2H() {
+  if (state.h2h) return state.h2h;
+  try {
+    const res = await fetch(`data/h2h.json?t=${Math.floor(Date.now() / 3600000)}`);
+    state.h2h = res.ok ? await res.json() : { pairs: {}, missing: true };
+  } catch { state.h2h = { pairs: {}, missing: true }; }
+  return state.h2h;
+}
+/* Where two players' paths cross in the draw: the round they would meet in and that match. */
+function meetingPoint(a, b) {
+  const r1 = pid => allMatches().find(m => m.round === "R1" && m.p.includes(pid));
+  const ma = r1(a), mb = r1(b);
+  if (!ma || !mb) return null;
+  for (let r = 0; r < ROUNDS.length; r++) {
+    if (ma.index >> r === mb.index >> r) {
+      const round = ROUNDS[r];
+      return { round, match: M(`${round}-${(ma.index >> r) + 1}`) };
+    }
+  }
+  return null;
+}
+const eventName = t => String(t || "").replace(/ \((darts)\)$/, "").replace(/ PDC World Darts Championship$/, " World Championship").replace(/ Premier League Darts$/, " Premier League");
+function playerSelect(id, val) {
+  const ps = Object.values(state.players);
+  const seeded = ps.filter(p => p.seed).sort((x, y) => x.seed - y.seed);
+  const rest = ps.filter(p => !p.seed).sort((x, y) => x.name.localeCompare(y.name));
+  const opt = p => `<option value="${esc(p.id)}" ${p.id === val ? "selected" : ""}>${esc(p.name)}${p.seed ? ` (${p.seed})` : ""}${p.status === "out" ? " · out" : ""}</option>`;
+  return `<select id="${id}" class="psel" aria-label="Choose a player"><option value="">Choose a player…</option>
+    <optgroup label="Seeds">${seeded.map(opt).join("")}</optgroup><optgroup label="Unseeded">${rest.map(opt).join("")}</optgroup></select>`;
+}
 function renderH2H(param) {
   const [a0, b0] = (param || "").split("/");
   const a = player(a0) ? a0 : null, b = player(b0) ? b0 : null;
-  const pick = (id, val) => `<input type="text" list="plist" id="${id}" value="${esc(val ? player(val).name : "")}" placeholder="Type a player's name" aria-label="Player">`;
+  const search = (id, val) => `<input type="text" list="plist" id="${id}" value="${esc(val ? player(val).name : "")}" placeholder="Or type a name" aria-label="Search for a player">`;
   let body = `<p class="empty">Pick two players to compare them.</p>`;
   if (a && b) {
     const ta = playerTotals()[a] || {}, tb = playerTotals()[b] || {};
-    const pa = winProb(a, b, "F");
+    const A = player(a), B = player(b);
+    const met = allMatches().find(m => m.p.includes(a) && m.p.includes(b));
+    const mp = meetingPoint(a, b);
+    const round = met ? met.round : mp ? mp.round : "F";
+    const pa = winProb(a, b, round, met && met.status === "done" ? met.id : undefined);
+    const odds = state.site.odds || {};
+    let meetLine;
+    if (met && met.status === "done") {
+      meetLine = `They met in the ${ROUND_NAME[met.round].toLowerCase()}: ${pname(met.p[met.winner], { flagOn: false })} won ${met.score[met.winner]}–${met.score[1 - met.winner]}. Before it, the model gave ${esc(A.name)} a ${pct(pa)} chance.`;
+    } else if (met) {
+      meetLine = `They play each other in the ${ROUND_NAME[met.round].toLowerCase()}${met.date ? `, ${niceDate(met.date, { weekday: "long", day: "numeric", month: "long" })}` : ""}.`;
+    } else if (mp) {
+      const outA = A.status === "out", outB = B.status === "out";
+      const both = odds[a] && odds[b] && has(odds[a][mp.round]) && has(odds[b][mp.round]) ? odds[a][mp.round] * odds[b][mp.round] : null;
+      meetLine = outA || outB
+        ? `They could only have met in the ${ROUND_NAME[mp.round].toLowerCase()}, but ${esc((outA ? A : B).name)} is out.`
+        : `They can only meet in the ${ROUND_NAME[mp.round].toLowerCase()}${mp.match && mp.match.date ? ` (${niceDate(mp.match.date, { weekday: "short", day: "numeric", month: "short" })})` : ""}.${both !== null ? ` Chance they both get there: ${oddsPct(both)}.` : ""}`;
+    } else meetLine = "";
+    const legs = (t) => t.legsF !== undefined ? `${t.legsF}–${t.legsA}` : null;
+    const sets = p => p.played && has(p.sets_for) ? `${p.sets_for}–${p.sets_against}` : null;
     const rows = [
-      ["Seed", player(a).seed, player(b).seed, "min"],
-      ["PDC ranking", player(a).rank, player(b).rank, "min"],
-      ["Matches won here", ta.won ?? 0, tb.won ?? 0, "max"],
-      ["Average here", ta.avg, tb.avg, "max", 2],
+      ["Seed", A.seed, B.seed, "min"],
+      ["PDC ranking", A.rank, B.rank, "min"],
+      ["Rating (model)", A.elo, B.elo, "max"],
+      ["Long-run average", A.scoring, B.scoring, "max", 2],
+      ["__", "At this tournament"],
+      ["Matches won", ta.won ?? 0, tb.won ?? 0, "max"],
+      ["Average", ta.avg, tb.avg, "max", 2],
       ["Best match average", ta.best, tb.best, "max", 2],
       ...(SR_ACTIVE() ? [["180s", ta.has && ta.has.n180 ? ta.n180 : null, tb.has && tb.has.n180 ? tb.n180 : null, "max"],
         ["Checkout %", ta.coPct, tb.coPct, "max", 1], ["Highest checkout", ta.coHi, tb.coHi, "max"]] : []),
-      ["Legs won–lost", ta.legsF !== undefined ? `${ta.legsF}–${ta.legsA}` : null, tb.legsF !== undefined ? `${tb.legsF}–${tb.legsA}` : null],
-      ["Prize money", (prize(a) || {}).banked, (prize(b) || {}).banked, "max", "£"],
+      ["Legs won–lost", legs(ta), legs(tb)],
+      ["Sets won–lost", sets(A), sets(B)],
+      ["Prize money so far", (prize(a) || {}).banked, (prize(b) || {}).banked, "max", "£"],
     ].map(([label, va, vb, better, d]) => {
+      if (label === "__") return `<tr class="sub"><td colspan="3">${esc(va)}</td></tr>`;
       const show = v => !has(v) ? "–" : d === "£" ? money(v) : typeof v === "number" ? fmt(v, d || 0) : esc(v);
       let best = -1;
       if (better && typeof va === "number" && typeof vb === "number" && va !== vb) best = (better === "max") === (va > vb) ? 0 : 1;
@@ -639,22 +693,48 @@ function renderH2H(param) {
     }).join("");
     const beaten = pid => allMatches().filter(m => m.status === "done" && m.p[m.winner] === pid).map(m => `${pname(m.p[1 - m.winner], { flagOn: false })} <span class="note">(${ROUND_SHORT[m.round]}, ${m.score[m.winner]}–${m.score[1 - m.winner]})</span>`);
     const ba = beaten(a), bb = beaten(b);
-    const met = allMatches().find(m => m.p.includes(a) && m.p.includes(b));
+    // All-time record from the past results the model uses
+    const h = state.h2h || { pairs: {} };
+    const key = [a, b].sort().join("|"), rec = h.pairs[key];
+    const flip = key.split("|")[0] !== a;
+    let allTime = "";
+    if (state.h2h && !state.h2h.missing) {
+      const coverage = `From the knockout matches at PDC majors and European Tour events since ${h.from || 2018} on Wikipedia. It leaves out Players Championship floor events, the World Cup and round-robin groups, so the full record is longer.`;
+      if (rec) {
+        const wa = rec.w[flip ? 1 : 0], wb = rec.w[flip ? 0 : 1];
+        const list = rec.m.map(([ev, stage, s0, s1, unit]) => {
+          const sa = flip ? s1 : s0, sb = flip ? s0 : s1;
+          return `<tr><td>${esc(eventName(ev))}</td><td>${esc(stage)}</td><td class="num"><b>${sa > sb ? esc(A.name.split(" ").slice(-1)[0]) : esc(B.name.split(" ").slice(-1)[0])}</b> ${Math.max(sa, sb)}–${Math.min(sa, sb)} <span class="note">${unit}</span></td></tr>`;
+        }).join("");
+        allTime = `<h3>All-time head-to-head</h3>
+          <div class="h2h-record"><span>${esc(A.name)}</span><span class="big">${wa}</span><span class="vs">–</span><span class="big">${wb}</span><span>${esc(B.name)}</span></div>
+          <div class="table-wrap"><table><thead><tr><th>Event</th><th>Round</th><th class="num">Result</th></tr></thead><tbody>${list}</tbody></table></div>
+          <p class="note">${rec.w[0] + rec.w[1] > rec.m.length ? `The ${rec.m.length} most recent meetings. ` : ""}${coverage}</p>`;
+      } else {
+        allTime = `<h3>All-time head-to-head</h3><p class="note">No meetings found. ${coverage}</p>`;
+      }
+    }
     body = `
       <div class="mhead h2h-head">
         <div class="pl">${pname(a)}</div><div class="big">v</div><div class="pl">${pname(b)}</div>
       </div>
-      <div class="prob big-prob" title="If they met in a best-of-13 final"><span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>
-      <p class="note" style="text-align:center">Chance of winning if they met in the final, from the ${ELO() ? `<a href="#/odds">Elo model</a>` : "simple model"}.${met ? ` They ${met.status === "done" ? "met" : "are drawn to meet"} in the ${ROUND_NAME[met.round].toLowerCase()}.` : ""}</p>
+      <div class="prob big-prob" title="Best of ${(FIRST_TO[round] || 3) * 2 - 1} sets"><span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>
+      <p class="note" style="text-align:center">${met && met.status === "done" ? "" : `Chance of winning if they meet in the ${ROUND_NAME[round].toLowerCase()} (best of ${(FIRST_TO[round] || 3) * 2 - 1} sets), from the ${ELO() ? `<a href="#/odds">model</a>` : "simple model"}. `}${meetLine}</p>
       <table class="cmp"><tbody>${rows}</tbody></table>
+      ${allTime}
       <div class="charts" style="margin-top:16px">
-        <div><h3>${esc(player(a).name)} has beaten</h3><p>${ba.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
-        <div><h3>${esc(player(b).name)} has beaten</h3><p>${bb.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
+        <div><h3>${esc(A.name)} has beaten here</h3><p>${ba.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
+        <div><h3>${esc(B.name)} has beaten here</h3><p>${bb.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
       </div>`;
   }
-  return `<h2>Head-to-head</h2><p class="lead">Compare any two players' numbers at this tournament.</p>
+  return `<h2>Head-to-head</h2><p class="lead">Compare any two players: their ratings, their numbers at this tournament, and their record against each other.</p>
     <datalist id="plist">${playerOptions()}</datalist>
-    <div class="toolbar">${pick("h2hA", a)}<span class="note">v</span>${pick("h2hB", b)}<button class="btn primary" id="h2hGo">Compare</button></div>
+    <div class="h2h-pick">
+      <div>${playerSelect("h2hSelA", a)}${search("h2hA", a)}</div>
+      <span class="note">v</span>
+      <div>${playerSelect("h2hSelB", b)}${search("h2hB", b)}</div>
+      <button class="btn primary" id="h2hGo">Compare</button>
+    </div>
     ${body}`;
 }
 
@@ -1162,6 +1242,7 @@ async function route() {
   const param = rest.length ? decodeURIComponent(rest.join("/")) : null;
   const fn = VIEWS[view] || renderToday;
   if (view === "players" || view === "player") await loadProfiles();
+  if (view === "h2h") await loadH2H();
   state.view = view;
   document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.view === (view === "player" ? "players" : view)));
   const keepScroll = window.scrollY;
@@ -1204,7 +1285,7 @@ document.addEventListener("click", e => {
     return;
   }
   if (t.id === "h2hGo") {
-    const a = pidByName($("#h2hA").value), b = pidByName($("#h2hB").value);
+    const a = pidByName($("#h2hA").value) || $("#h2hSelA").value, b = pidByName($("#h2hB").value) || $("#h2hSelB").value;
     if (a && b) location.hash = `#/h2h/${a}/${b}`;
     return;
   }
@@ -1218,6 +1299,13 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("keydown", e => {
   if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-pick]")) { e.preventDefault(); e.target.click(); }
+});
+document.addEventListener("change", e => {
+  if (e.target.id !== "h2hSelA" && e.target.id !== "h2hSelB") return;
+  const side = e.target.id.slice(-1), p = player(e.target.value);
+  $(`#h2h${side}`).value = p ? p.name : "";
+  const a = $("#h2hSelA").value, b = $("#h2hSelB").value;
+  if (a && b && a !== b) location.hash = `#/h2h/${a}/${b}`;
 });
 document.addEventListener("input", e => {
   if (e.target.id === "psearch") {

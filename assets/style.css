@@ -297,3 +297,14 @@ table.odds td.oddsbar { width: 22%; min-width: 80px; }
 .tag.bad { background: color-mix(in srgb, #d0453a 18%, transparent); color: var(--text-primary); }
 
 .badge.est { text-transform: none; letter-spacing: 0; }
+
+/* ---------- head-to-head ---------- */
+.h2h-pick { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; margin: 0 0 16px; }
+.h2h-pick > div { display: flex; flex-direction: column; gap: 6px; flex: 1 1 220px; max-width: 320px; }
+.h2h-pick .psel, .h2h-pick input { width: 100%; min-width: 0; }
+.psel { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; color: var(--text-primary); font: inherit; }
+.h2h-pick > .note { align-self: center; }
+table.cmp tr.sub td { text-align: center; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); padding-top: 14px; }
+.h2h-record { display: flex; align-items: baseline; justify-content: center; gap: 10px; margin: 4px 0 10px; }
+.h2h-record .big { font-size: 2rem; font-weight: 800; }
+.h2h-record .vs { font-size: 1.4rem; color: var(--text-secondary); }
