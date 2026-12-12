@@ -22,6 +22,10 @@ on:
         type: choice
         options: [auto, always, never]
         default: auto
+      save_players:
+        description: "Debugging: player ids whose article wikitext is saved to data/wiki/raw (comma-separated)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -59,6 +63,8 @@ jobs:
         if: steps.window.outputs.active == 'true'
         continue-on-error: true
         working-directory: scripts
+        env:
+          SAVE_PLAYER_WIKITEXT: ${{ inputs.save_players }}
         run: python fetch_wikipedia.py --profiles "${{ inputs.profiles || 'auto' }}"
 
       - name: Sportradar

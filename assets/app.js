@@ -18,7 +18,7 @@ const FLAGS = {
   ROU: "🇷🇴", BUL: "🇧🇬", UKR: "🇺🇦", GIB: "🇬🇮", AUS: "🇦🇺", NZL: "🇳🇿", USA: "🇺🇸", CAN: "🇨🇦", BRA: "🇧🇷", ARG: "🇦🇷",
   JPN: "🇯🇵", CHN: "🇨🇳", HKG: "🇭🇰", PHI: "🇵🇭", IND: "🇮🇳", BHR: "🇧🇭", RSA: "🇿🇦", KEN: "🇰🇪", SGP: "🇸🇬", THA: "🇹🇭",
   MAS: "🇲🇾", KOR: "🇰🇷", TPE: "🇹🇼", ISR: "🇮🇱", GUY: "🇬🇾", JAM: "🇯🇲", MEX: "🇲🇽", UZB: "🇺🇿", KAZ: "🇰🇿", BIH: "🇧🇦",
-  LUX: "🇱🇺", MLT: "🇲🇹", CYP: "🇨🇾", TUR: "🇹🇷", IDN: "🇮🇩", VIE: "🇻🇳", PER: "🇵🇪", CHI: "🇨🇱", COL: "🇨🇴", ZAF: "🇿🇦",
+  MAC: "🇲🇴", FRO: "🇫🇴", LUX: "🇱🇺", MLT: "🇲🇹", CYP: "🇨🇾", TUR: "🇹🇷", IDN: "🇮🇩", VIE: "🇻🇳", PER: "🇵🇪", CHI: "🇨🇱", COL: "🇨🇴", ZAF: "🇿🇦",
 };
 
 const state = { site: null, profiles: null, byId: {}, players: {}, view: null };
@@ -368,6 +368,18 @@ function age(dob) {
   if (now.getMonth() + 1 < m || (now.getMonth() + 1 === m && now.getDate() < d)) a--;
   return a;
 }
+/* Latest season-end PDC ranking from the performance timeline, e.g. "4 (2026)". */
+function seasonRank(prof) {
+  const tl = prof.timeline;
+  if (!tl) return null;
+  const row = tl.rows.find(r => /ranking/i.test(r.event));
+  if (!row) return null;
+  for (let i = row.results.length - 1; i >= 0; i--) {
+    const v = String(row.results[i] || "").trim();
+    if (/^\d+$/.test(v)) return `${v} (end of ${esc(tl.years[i])})`;
+  }
+  return null;
+}
 function resClass(v) {
   const s = String(v || "").trim().toUpperCase();
   if (s === "W") return "res-W";
@@ -383,7 +395,7 @@ function renderPlayer(pid) {
   const facts = [
     ["Country", p.country ? `${flag(p.country)}${esc(p.country)}` : null],
     ["Seed", p.seed],
-    ["World ranking", prof.current_rank],
+    ["PDC ranking", prof.current_rank ?? seasonRank(prof)],
     ["Age", age(prof.birth_date) !== null ? `${age(prof.birth_date)} (born ${niceDate(prof.birth_date, { day: "numeric", month: "short", year: "numeric" })})` : null],
     ["Hometown", esc(prof.hometown || prof.birth_place || "") || null],
     ["Darts", esc(prof.darts || "") || null],
@@ -406,10 +418,11 @@ function renderPlayer(pid) {
   }).join("");
   let timeline = "";
   if (prof.timeline && prof.timeline.rows && prof.timeline.rows.length) {
-    const tl = prof.timeline;
+    const from = Math.max(0, prof.timeline.years.length - 10); // the last 10 seasons
+    const tl = { years: prof.timeline.years.slice(from), rows: prof.timeline.rows.map(r => ({ event: r.event, results: r.results.slice(from) })).filter(r => r.results.some(Boolean)) };
     const yrs = tl.years;
     timeline = `<h3>Year by year in the majors</h3><div class="table-wrap"><table class="tl"><thead><tr><th>Tournament</th>${yrs.map(y => `<th class="num">${esc(y)}</th>`).join("")}</tr></thead><tbody>
-      ${tl.rows.map(r => `<tr class="${/world championship/i.test(r.event) ? "wc" : ""}"><td>${esc(r.event)}</td>${r.results.map(v => `<td class="res ${resClass(v)}">${esc(v || "")}</td>`).join("")}</tr>`).join("")}
+      ${tl.rows.filter(r => !/ranking/i.test(r.event)).map(r => `<tr class="${/world championship/i.test(r.event) ? "wc" : ""}"><td>${esc(r.event)}</td>${r.results.map(v => `<td class="res ${resClass(v)}">${esc(v || "")}</td>`).join("")}</tr>`).join("")}
       </tbody></table></div><p class="note">W = won, F/RU = runner-up, SF/QF = semi/quarter-final, nR = round reached, DNQ = did not qualify, DNP = did not play. From the Wikipedia performance timeline.</p>`;
   }
   const img = prof.thumbnail ? `<img src="${esc(prof.thumbnail)}" alt="${esc(p.name)}">` : "";
@@ -419,7 +432,7 @@ function renderPlayer(pid) {
   return `<p><a href="#/players">← All players</a></p>
     <div class="profile">
       <div class="pfcard">${img}<div class="pad">
-        <h2>${esc(p.name)}</h2>${prof.nickname ? `<p class="nick">“${esc(prof.nickname.replace(/^["“]|["”]$/g, ""))}”</p>` : `<p class="nick"></p>`}
+        <h2>${esc(p.name)}</h2>${prof.nickname ? `<p class="nick">“${esc(prof.nickname.split(",")[0].replace(/^["“]|["”]$/g, "").trim())}”</p>` : `<p class="nick"></p>`}
         <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
         ${wikiUrl ? `<p class="note" style="margin-top:12px"><a href="${wikiUrl}">Full profile on Wikipedia</a></p>` : ""}
       </div>${credit}</div>
