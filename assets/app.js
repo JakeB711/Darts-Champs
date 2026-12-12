@@ -12,7 +12,7 @@ const ORDER = []; // match ids in bracket order: R1-1 … F-1
 ROUNDS.forEach(r => { for (let i = 1; i <= ROUND_SIZE[r]; i++) ORDER.push(`${r}-${i}`); });
 
 const FLAGS = {
-  ENG: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", SCO: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", WAL: "🏴󠁧󠁢󠁷󠁬󠁳󠁿", NIR: "🇬🇧", IRL: "🇮🇪", NED: "🇳🇱", BEL: "🇧🇪", GER: "🇩🇪", AUT: "🇦🇹", SUI: "🇨🇭",
+  ENG: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", SCO: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", WAL: "🏴󠁧󠁢󠁷󠁬󠁳󠁿", IRL: "🇮🇪", NED: "🇳🇱", BEL: "🇧🇪", GER: "🇩🇪", AUT: "🇦🇹", SUI: "🇨🇭",
   POL: "🇵🇱", CZE: "🇨🇿", SVK: "🇸🇰", HUN: "🇭🇺", CRO: "🇭🇷", SRB: "🇷🇸", SLO: "🇸🇮", LTU: "🇱🇹", LAT: "🇱🇻", EST: "🇪🇪",
   FIN: "🇫🇮", SWE: "🇸🇪", NOR: "🇳🇴", DEN: "🇩🇰", ISL: "🇮🇸", FRA: "🇫🇷", ESP: "🇪🇸", POR: "🇵🇹", ITA: "🇮🇹", GRE: "🇬🇷",
   ROU: "🇷🇴", BUL: "🇧🇬", UKR: "🇺🇦", GIB: "🇬🇮", AUS: "🇦🇺", NZL: "🇳🇿", USA: "🇺🇸", CAN: "🇨🇦", BRA: "🇧🇷", ARG: "🇦🇷",
@@ -49,7 +49,9 @@ function ago(isoTs) {
   return new Date(isoTs).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 }
 function player(pid) { return state.players[pid] || null; }
-function flag(code) { return FLAGS[code] ? `<span class="flag" title="${esc(code)}">${FLAGS[code]}</span>` : (code ? `<span class="flag note">${esc(code)}</span>` : ""); }
+/* No emoji exists for Northern Ireland. Draw the Ulster Banner, the flag the PDC and Wikipedia use for NI players. */
+const ULSTER = `<svg class="flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><path d="M13 0h4v20h-4zM0 8h30v4H0z" fill="#cc0000"/><path d="M15 5.2l1.4 2.4h2.8l-1.4 2.4 1.4 2.4h-2.8L15 14.8l-1.4-2.4h-2.8l1.4-2.4-1.4-2.4h2.8z" fill="#fff" stroke="#cc0000" stroke-width=".4"/><path d="M14.1 8.3h1.6v3.3h-1.6z" fill="#cc0000"/><rect x=".5" y=".5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.25)"/></svg>`;
+function flag(code) { if (code === "NIR") return `<span class="flag" title="Northern Ireland" role="img" aria-label="Northern Ireland">${ULSTER}</span>`; return FLAGS[code] ? `<span class="flag" title="${esc(code)}">${FLAGS[code]}</span>` : (code ? `<span class="flag note">${esc(code)}</span>` : ""); }
 function pname(pid, { link = true, seed = true, flagOn = true } = {}) {
   const p = player(pid);
   if (!p) return `<span class="note">TBD</span>`;

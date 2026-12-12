@@ -99,6 +99,7 @@ input[type="search"], input[type="text"] { background: var(--surface-2); border:
 .row .avg { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); font-size: 0.85rem; }
 .seed { color: var(--text-muted); font-size: 0.78rem; margin-right: 3px; font-variant-numeric: tabular-nums; }
 .flag { margin-right: 4px; }
+.flag-svg { width: 1.15em; height: 0.77em; vertical-align: -0.05em; border-radius: 1px; }
 .statline { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 0.78rem; color: var(--text-secondary); }
 .statline b { color: var(--text-primary); font-variant-numeric: tabular-nums; }
 
