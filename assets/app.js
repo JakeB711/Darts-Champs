@@ -461,7 +461,7 @@ function storylines(day) {
   const before = all.filter(m => m.status === "done" && m.date && m.date < day);
   const prevBestAvg = Math.max(0, ...before.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has));
   const name = pid => pname(pid);
-  const seedTxt = pid => { const p = player(pid); return p && p.seed ? `No. ${p.seed} seed ` : ""; };
+  const seedTxt = () => ""; // the seed already shows next to the name
   let dayBest = null;
   for (const m of dayMs) {
     const ft = FIRST_TO[m.round] || 3;
@@ -519,7 +519,8 @@ function storylinesHtml(day) {
   if (!st.length) return "";
   const show = st.slice(0, 6);
   return `<section class="stories"><h3>Storylines</h3><ul>${show.map(x => `<li${x.m ? ` data-match="${x.m.id}"` : ""}><span class="tag ${x.cls}">${esc(x.tag)}</span> <span>${x.html}</span></li>`).join("")}</ul>
-    ${st.length > show.length ? `<details><summary class="note">${st.length - show.length} more</summary><ul>${st.slice(6).map(x => `<li${x.m ? ` data-match="${x.m.id}"` : ""}><span class="tag ${x.cls}">${esc(x.tag)}</span> <span>${x.html}</span></li>`).join("")}</ul></details>` : ""}</section>`;
+    ${st.length > show.length ? `<details><summary class="note">${st.length - show.length} more</summary><ul>${st.slice(6).map(x => `<li${x.m ? ` data-match="${x.m.id}"` : ""}><span class="tag ${x.cls}">${esc(x.tag)}</span> <span>${x.html}</span></li>`).join("")}</ul></details>` : ""}
+    ${st.some(x => /Debut|First win/.test(x.tag)) ? `<p class="note">Debuts and first wins count World Championships from 2018 on.</p>` : ""}</section>`;
 }
 
 function renderToday(param) {
