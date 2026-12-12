@@ -426,7 +426,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''11''' || [[James Wade]] 83.34 || {{dart score|0|3}} || '''[[Beau Greaves]]''' 94.81 || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
-| '''12''' || [[Gabriel Clemens]] ||  || [[Mal Cuming]] ||  ||  ||  ||  || 
+| '''12''' || [[Gabriel Clemens]] ||  || [[Mal Cuming]] || {{dart score|3|0}} ||  ||  ||  || 
 |}
 {{hidden end}}
 
