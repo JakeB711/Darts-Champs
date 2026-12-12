@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-12T23:15:25Z",
+ "fetched_at": "2026-12-12T23:25:59Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391195192,
+ "revid": 1391197187,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -372,7 +372,7 @@
      "wiki": "Gabriel Clemens",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 89.86,
      "bold": false
     },
     {
@@ -380,13 +380,13 @@
      "wiki": "Mal Cuming",
      "country": "AUS",
      "seed": null,
-     "avg": null,
+     "avg": 92.18,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -404,6 +404,10 @@
     [
      3,
      1
+    ],
+    [
+     5,
+     3
     ]
    ],
    "date": "2026-12-12",
@@ -2272,7 +2276,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Gabriel Clemens",
+     "wiki": "Gabriel Clemens",
+     "country": "GER",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

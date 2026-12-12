@@ -312,7 +312,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|Kam Weng Cheng|MAC}}'''
 * '''{{flagathlete|Derek Coulson|WAL}}'''
 * '''{{flagathlete|[[Cam Crabtree]]|ENG}}'''
-* '''{{flagathlete|[[Mal Cuming]]|AUS}}'''
+*{{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
 * '''{{flagathlete|[[Cor Dekker]]|NOR}}'''
 * '''{{flagathlete|Jack Drayton|ENG}}'''
 * '''{{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}}'''
@@ -426,7 +426,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''11''' || [[James Wade]] 83.34 || {{dart score|0|3}} || '''[[Beau Greaves]]''' 94.81 || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
-| '''12''' || [[Gabriel Clemens]] ||  || [[Mal Cuming]] || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || 
+| '''12''' || '''[[Gabriel Clemens]]''' 89.86 || {{dart score|3|2}} || [[Mal Cuming]] 92.18 || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
 |}
 {{hidden end}}
 
@@ -1360,11 +1360,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team02 = {{PDCFlag|Beau Greaves|avg=94.81}}
 | RD1-score02= 3
 | RD1-seed03 = &nbsp;
-| RD1-team03 = {{PDCFlag|Gabriel Clemens|avg=}}
-| RD1-score03=
+| RD1-team03 = {{PDCFlag|Gabriel Clemens|avg=89.86}}
+| RD1-score03= 3
 | RD1-seed04 = Q
-| RD1-team04 = {{PDCFlag|Mal Cuming|avg=}}
-| RD1-score04=
+| RD1-team04 = {{PDCFlag|Mal Cuming|avg=92.18}}
+| RD1-score04= 2
 | RD1-seed05 = 25
 | RD1-team05 = {{PDCFlag|Cameron Menzies|avg=88.57}}
 | RD1-score05= 0
@@ -1405,8 +1405,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed01 = &nbsp;
 | RD2-team01 = {{PDCFlag|Beau Greaves|avg=}}
 | RD2-score01=
-| RD2-seed02 =
-| RD2-team02 = {{PDCFlag||avg=}}
+| RD2-seed02 = &nbsp;
+| RD2-team02 = {{PDCFlag|Gabriel Clemens|avg=}}
 | RD2-score02=
 | RD2-seed03 = Q
 | RD2-team03 = {{PDCFlag|Jack Drayton|avg=}}
