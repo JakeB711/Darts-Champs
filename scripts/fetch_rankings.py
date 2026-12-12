@@ -1,4 +1,4 @@
-"""Explore: which Wikipedia modules hold the PDC Order of Merit data. Prints what it finds."""
+"""Explore: dump the Order of Merit data modules."""
 from __future__ import annotations
 
 from common import DATA
@@ -8,16 +8,16 @@ OUT = DATA / "wiki" / "raw"
 
 
 def main():
-    for prefix in ("DartsRankings", "PDC", "Darts"):
-        data = api({"action": "query", "list": "allpages", "apnamespace": "828", "apprefix": prefix, "aplimit": "100"})
-        titles = [p["title"] for p in data.get("query", {}).get("allpages", [])]
-        print(f"modules {prefix}*: {titles}")
-    data = api({"action": "query", "list": "allpages", "apnamespace": "10", "apprefix": "PDC", "aplimit": "100"})
-    print("templates PDC*:", [p["title"] for p in data.get("query", {}).get("allpages", [])])
-    data = api({"action": "query", "list": "allpages", "apnamespace": "0", "apprefix": "2026 PDC", "aplimit": "100"})
-    print("articles 2026 PDC*:", [p["title"] for p in data.get("query", {}).get("allpages", [])])
-    data = api({"action": "query", "list": "allpages", "apnamespace": "0", "apprefix": "2026 Players Championship", "aplimit": "100"})
-    print("articles 2026 Players Championship*:", [p["title"] for p in data.get("query", {}).get("allpages", [])])
+    titles = ["Module:DartsRankings/data/PDC Rankings", "Module:DartsRankings/data/PDC Pro Tour Rankings",
+              "Module:DartsRankings/data/PDC Euro Tour Rankings", "Module:DartsRankings/data/PDC Rankings/doc"]
+    data = api({"action": "query", "prop": "revisions", "rvprop": "content|timestamp", "rvslots": "main", "titles": "|".join(titles)})
+    for p in data["query"]["pages"]:
+        rev = (p.get("revisions") or [{}])[0]
+        text = rev.get("slots", {}).get("main", {}).get("content", "")
+        print(f"===== {p['title']} ({rev.get('timestamp')}, {len(text)} chars)")
+        print(text[:2500])
+        print("..... tail:")
+        print(text[-600:])
 
 
 if __name__ == "__main__":
