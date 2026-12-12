@@ -70,7 +70,7 @@ def is_our_event(summary: dict, scfg: dict, meta: dict) -> bool:
         return season.get("id") == meta["season_id"]
     name = " ".join([ctx.get("competition", {}).get("name", ""), season.get("name", ""),
                      ctx.get("category", {}).get("name", "")]).lower()
-    want = [w.lower() for w in scfg.get("season_name_match", ["world championship"])]
+    want = [w.lower() for w in scfg.get("season_name_match", ["world", "championship"])]
     if not all(w in name for w in want):
         return False
     return "women" not in name and "youth" not in name and "wdf" not in name and "bdo" not in name
@@ -109,6 +109,13 @@ def trim(summary: dict) -> dict:
 def fetch_day(day: str, key: str, scfg: dict, meta: dict, budget: Budget) -> bool:
     data = get(f"schedules/{day}/summaries.json", key, scfg.get("access_level", "trial"), budget)
     ours = [s for s in data.get("summaries", []) if is_our_event(s, scfg, meta)]
+    seen = sorted({" | ".join([(s.get("sport_event", {}).get("sport_event_context", {}).get(k) or {}).get("name", "")
+                               for k in ("category", "competition", "season")]) for s in data.get("summaries", [])})
+    meta.setdefault("seen_competitions", {})[day] = seen[:40]
+    print(f"sportradar: {day}: {len(data.get('summaries', []))} events in the feed from {len(seen)} competitions")
+    if not ours:
+        for n in seen[:15]:
+            print(f"  seen: {n}")
     if ours and not meta.get("season_id"):
         sid = ours[0]["sport_event"]["sport_event_context"]["season"]["id"]
         meta["season_id"] = sid
