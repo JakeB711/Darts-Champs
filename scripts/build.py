@@ -205,7 +205,7 @@ def build():
             profiles[pid] = prof
             players[pid]["rank"] = profile_rank(prof)
 
-    oom = apply_order_of_merit(players) if wiki_on else None
+    oom = apply_order_of_merit(config, players, (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {})) if wiki_on else None
     model = apply_model(config, players, matches)
     market = apply_market(config, players, matches) if source_enabled(config, "odds") else None
 
@@ -290,22 +290,78 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
     return {"provider": store.get("provider", "OddsPapi"), "matches": n}
 
 
-def apply_order_of_merit(players: dict) -> dict | None:
-    """Each player's Order of Merit rank and prize money (rolling two years), from Wikipedia's copy."""
+DROP_STAGE = {1: "R1", 3: "R2", 5: "R3", 7: "R4", 9: "QF", 10: "SF", 11: "F"}
+
+
+def banked(p: dict, pm: dict) -> int:
+    """Prize money a player is guaranteed at this tournament so far (as the site shows it)."""
+    if not pm.get("R1"):
+        return 0
+    if p.get("status") == "champion":
+        return pm.get("W", 0)
+    if p.get("status") == "out":
+        return pm.get(p.get("eliminated_in"), 0)
+    return pm.get(ROUND_KEYS[min(p.get("won", 0), len(ROUND_KEYS) - 1)], 0)
+
+
+def dropping_off(config: dict) -> dict:
+    """What each player earned at the same event two years ago: it leaves the Order of Merit when this one ends."""
+    cfg = config["tournament"].get("order_of_merit_drop") or {}
+    hist = (read_json(DATA / "elo" / "history.json", {}) or {}).get("articles", {})
+    ev = hist.get(cfg.get("article", ""))
+    if not ev or not cfg.get("prize"):
+        return {}
+    best: dict = {}
+    for m in ev.get("matches", []):
+        key = DROP_STAGE.get(m.get("stage"))
+        if not key:
+            continue
+        for side in (0, 1):
+            k = m["k"][side]
+            won_final = key == "F" and m["score"][side] > m["score"][1 - side]
+            stage = "W" if won_final else key
+            order = ROUND_KEYS + ["W"]
+            if k not in best or order.index(stage) > order.index(best[k]):
+                best[k] = stage
+    return {k: cfg["prize"].get(st, 0) for k, st in best.items()}
+
+
+def apply_order_of_merit(config: dict, players: dict, prize_money: dict) -> dict | None:
+    """Order of Merit rank and prize money (rolling two years), from Wikipedia's copy, plus a projection:
+    the money banked here added, and the same event two years ago taken off, as the PDC does when it ends."""
     oom = read_json(DATA / "wiki" / "order_of_merit.json", {}) or {}
     rows = oom.get("rankings") or []
     if not rows:
         return None
-    by_key = {name_key(r["name"]): r for r in rows}
+    drop = dropping_off(config)
+    proj = {name_key(r["name"]): {"name": r["name"], "money": r["money"] - drop.get(name_key(r["name"]), 0)} for r in rows}
     n = 0
-    for p in players.values():
-        r = by_key.get(name_key(p["name"])) or next((x for x in rows if names_match(x["name"], p["name"])), None)
+    pid_key = {}
+    for pid, p in players.items():
+        r = next((x for x in rows if name_key(x["name"]) == name_key(p["name"])), None) or \
+            next((x for x in rows if names_match(x["name"], p["name"])), None)
+        k = name_key(r["name"]) if r else name_key(p["name"])
+        pid_key[pid] = k
         if r:
             p["oom_rank"], p["oom_money"] = r["rank"], r["money"]
             p["rank"] = r["rank"]  # more current than the infobox
             n += 1
-    print(f"build: Order of Merit for {n} players (updated {oom.get('updated')})")
-    return {"updated": oom.get("updated"), "source_url": oom.get("source_url"), "players": n}
+        cur = proj.setdefault(k, {"name": p["name"], "money": -drop.get(k, 0)})
+        cur["money"] += banked(p, prize_money)
+        p["oom_drop"] = drop.get(k, 0)
+    ordered = sorted(proj.values(), key=lambda x: -x["money"])
+    rank, prev = 0, None
+    for i, x in enumerate(ordered):
+        if x["money"] != prev:
+            rank, prev = i + 1, x["money"]
+        x["rank"] = rank
+    for pid, p in players.items():
+        x = proj[pid_key[pid]]
+        if x["money"] > 0:
+            p["oom_proj_money"], p["oom_proj_rank"] = x["money"], x["rank"]
+    print(f"build: Order of Merit for {n} players (updated {oom.get('updated')}); {len(drop)} players have money dropping off")
+    return {"updated": oom.get("updated"), "source_url": oom.get("source_url"), "players": n,
+            "drop_event": (config["tournament"].get("order_of_merit_drop") or {}).get("label") if drop else None}
 
 
 def write_h2h(events: list[dict], key_of: dict):

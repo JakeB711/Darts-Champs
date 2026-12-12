@@ -308,3 +308,6 @@ table.cmp tr.sub td { text-align: center; font-size: 0.75rem; font-weight: 700; 
 .h2h-record { display: flex; align-items: baseline; justify-content: center; gap: 10px; margin: 4px 0 10px; }
 .h2h-record .big { font-size: 2rem; font-weight: 800; }
 .h2h-record .vs { font-size: 1.4rem; color: var(--text-secondary); }
+.mv { font-size: 0.72rem; font-weight: 600; margin-left: 2px; }
+.mv.up { color: var(--accent); }
+.mv.down { color: #d0453a; }

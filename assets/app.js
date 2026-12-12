@@ -132,7 +132,7 @@ function shockOf(day) {
 }
 
 /* ------------------------------------------------------------------ prize money */
-const money = v => v >= 1e6 ? `£${(v / 1e6).toFixed(2).replace(/\.?0+$/, "")}m` : v >= 10000 ? `£${Math.round(v / 1000)}k` : `£${Math.round(v).toLocaleString("en-GB")}`;
+const money = v => v >= 999500 ? `£${(v / 1e6).toFixed(2).replace(/\.?0+$/, "")}m` : v >= 10000 ? `£${Math.round(v / 1000)}k` : `£${Math.round(v).toLocaleString("en-GB")}`;
 /* What a player has banked so far, and what one more win would make it. */
 function prize(pid) {
   const pm = state.site.prize_money || {};
@@ -464,6 +464,12 @@ const LB_COLS = [
   { k: "prize", label: "Prize money", money: true, title: "Banked so far: the prize for going out at the player's current stage" },
 ];
 const lb = { round: "all", sort: "avg", asc: false };
+function rankMove(p) {
+  if (!has(p.oom_proj_rank)) return "";
+  if (!has(p.oom_rank)) return ` <span class="mv up" title="New to the Order of Merit">new</span>`;
+  const d = p.oom_rank - p.oom_proj_rank;
+  return d > 0 ? ` <span class="mv up" title="Up ${d}">▲${d}</span>` : d < 0 ? ` <span class="mv down" title="Down ${-d}">▼${-d}</span>` : "";
+}
 function renderPrizeTable(seg) {
   const pm = state.site.prize_money || {};
   const oom = state.site.order_of_merit;
@@ -472,12 +478,14 @@ function renderPrizeTable(seg) {
   const rows = list.map(({ p, pz }, i) => `<tr class="${p.status === "out" ? "out" : ""}"><td class="rank">${i + 1}</td><td>${pname(p.id)}</td>
       <td class="num"><b>${has(pz.banked) ? money(pz.banked) : "–"}</b></td>
       <td class="num">${pz.next ? money(pz.next) : "–"}</td>
-      ${oom ? `<td class="num">${has(p.oom_money) ? money(p.oom_money) : "–"}</td><td class="num">${has(p.oom_rank) ? p.oom_rank : "–"}</td>` : ""}</tr>`).join("");
+      ${oom ? `<td class="num">${has(p.oom_money) ? money(p.oom_money) : "–"}</td><td class="num">${has(p.oom_rank) ? p.oom_rank : "–"}</td>
+      <td class="num">${has(p.oom_proj_money) ? money(p.oom_proj_money) : "–"}</td><td class="num">${has(p.oom_proj_rank) ? `${p.oom_proj_rank}${rankMove(p)}` : "–"}</td>` : ""}</tr>`).join("");
   return `<h2>Leaderboards</h2><p class="lead">Prize money: what each player has banked at this tournament${oom ? ", next to their Order of Merit" : ""}.</p>
     <div class="toolbar">${seg}</div>
     <div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>Player</th><th class="num" title="Guaranteed so far at this tournament">This tournament</th><th class="num" title="What one more win would take it to">With one more win</th>
-      ${oom ? `<th class="num" title="Prize money from ranking events over the last two years">Order of Merit (2 years)</th><th class="num">OoM rank</th>` : ""}</tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="note">This tournament: ${pm.W ? `${money(pm.W)} to the winner, ${money(pm.R1 || 0)} for losing in the first round` : ""}. A player banks the next round's money as soon as they win.${oom ? ` The Order of Merit is the PDC's ranking by prize money from ranking events over a rolling two years, not this calendar year. Figures as of ${esc(oom.updated || "the latest update")}, from Wikipedia's copy of the ${oom.source_url ? `<a href="${esc(oom.source_url)}">official table</a>` : "official table"}. They don't include this tournament until the PDC updates them.` : ""}</p>`;
+      ${oom ? `<th class="num" title="Prize money from ranking events over the last two years">Order of Merit (2 years)</th><th class="num">OoM rank</th>
+      <th class="num" title="Order of Merit if the tournament ended now: this tournament's money added, ${esc(oom.drop_event || "the same event two years ago")} taken off">Projected</th><th class="num">Projected rank</th>` : ""}</tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="note">This tournament: ${pm.W ? `${money(pm.W)} to the winner, ${money(pm.R1 || 0)} for losing in the first round` : ""}. A player banks the next round's money as soon as they win.${oom ? ` The Order of Merit is the PDC's ranking by prize money from ranking events over a rolling two years, not this calendar year. Figures as of ${esc(oom.updated || "the latest update")}, from Wikipedia's copy of the ${oom.source_url ? `<a href="${esc(oom.source_url)}">official table</a>` : "official table"}. They don't include this tournament until the PDC updates them. Projected is the Order of Merit if the tournament ended now: the money banked here added, and ${esc(oom.drop_event || "the same event two years ago")} taken off, because it falls out of the two-year window when this one finishes. Arrows show the move from the current rank. Players outside the published table are ranked on this tournament's money alone.` : ""}</p>`;
 }
 function renderLeaders() {
   const tots = Object.values(playerTotals(lb.round === "prize" ? "all" : lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA, prize: lb.round === "all" ? (prize(r.pid) || {}).banked : null }));
@@ -583,6 +591,7 @@ function renderPlayer(pid) {
   if (od && p.status !== "out") kpis.push(["Title chance", `${oddsPct(od.W)}<span class="note"> · <a href="#/odds">odds</a></span>`]);
   const pz = prize(pid);
   if (has(p.oom_money)) kpis.push(["Order of Merit", `#${p.oom_rank} · ${money(p.oom_money)}<span class="note"> over two years</span>`]);
+  if (has(p.oom_proj_rank)) kpis.push(["Projected Order of Merit", `#${p.oom_proj_rank}${rankMove(p)} · ${money(p.oom_proj_money)}<span class="note"> if it ended now</span>`]);
   if (pz) kpis.push(["Prize money here", `${money(pz.banked)}${pz.next ? `<span class="note"> · ${money(pz.next)} with one more win</span>` : ""}`]);
   const mrows = ms.map(m => {
     const side = m.p.indexOf(pid), opp = m.p[1 - side];

@@ -26,7 +26,11 @@ def parse(text: str) -> dict:
     start = text.find("data.rankings")
     end = text.find("rankingsOld", start)
     body = text[start:end if end > 0 else None]
-    rows = [{"name": n, "rank": int(r), "money": int(m.replace(",", ""))} for n, r, m in ROW.findall(body)]
+    rows = []
+    for n, r, m in ROW.findall(body):
+        if rows and int(r) < rows[-1]["rank"]:
+            break  # the previous week's table starts again from 1
+        rows.append({"name": n, "rank": int(r), "money": int(m.replace(",", ""))})
     d = DATE.search(text)
     u = URL.search(text)
     return {"updated": f"{d.group(1)} {d.group(2)} {d.group(3)}" if d else None,
