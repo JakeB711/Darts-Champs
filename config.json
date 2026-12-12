@@ -1,0 +1,36 @@
+{
+  "tournament": {
+    "name": "PDC World Darts Championship 2026/27",
+    "short_name": "PDC World Championship",
+    "venue": "Alexandra Palace, London",
+    "start_date": "2026-12-11",
+    "end_date": "2027-01-03",
+    "timezone": "Europe/London",
+    "players": 128,
+    "rounds": [
+      {"key": "R1", "name": "First round", "best_of_sets": 5},
+      {"key": "R2", "name": "Second round", "best_of_sets": 5},
+      {"key": "R3", "name": "Third round", "best_of_sets": 7},
+      {"key": "R4", "name": "Fourth round", "best_of_sets": 7},
+      {"key": "QF", "name": "Quarter-finals", "best_of_sets": 9},
+      {"key": "SF", "name": "Semi-finals", "best_of_sets": 11},
+      {"key": "F",  "name": "Final", "best_of_sets": 13}
+    ]
+  },
+  "sources": {
+    "wikipedia": {
+      "enabled": true,
+      "article": "2027 PDC World Darts Championship",
+      "fallback_articles": ["2026–27 PDC World Darts Championship"],
+      "fetch_player_profiles": true
+    },
+    "sportradar": {
+      "enabled": true,
+      "access_level": "trial",
+      "season_id": "",
+      "season_name_match": ["world championship", "2027"],
+      "request_cap_30_days": 900,
+      "play_hours_uk": [12, 23]
+    }
+  }
+}

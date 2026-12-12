@@ -1,0 +1,779 @@
+/* PDC World Championship dashboard. Plain JavaScript, no build step.
+   Reads data/site.json (results, draw, stats) and data/profiles.json (player pages). */
+"use strict";
+
+const ROUNDS = ["R1", "R2", "R3", "R4", "QF", "SF", "F"];
+const ROUND_NAME = { R1: "First round", R2: "Second round", R3: "Third round", R4: "Fourth round", QF: "Quarter-finals", SF: "Semi-finals", F: "Final" };
+const ROUND_SHORT = { R1: "R1", R2: "R2", R3: "R3", R4: "R4", QF: "QF", SF: "SF", F: "Final" };
+const ROUND_SIZE = { R1: 64, R2: 32, R3: 16, R4: 8, QF: 4, SF: 2, F: 1 };
+const PICK_POINTS = { R1: 1, R2: 2, R3: 4, R4: 8, QF: 16, SF: 32, F: 64 };
+const PICKS_KEY = "pdcwc2027-picks-v1";
+const ORDER = []; // match ids in bracket order: R1-1 … F-1
+ROUNDS.forEach(r => { for (let i = 1; i <= ROUND_SIZE[r]; i++) ORDER.push(`${r}-${i}`); });
+
+const FLAGS = {
+  ENG: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", SCO: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", WAL: "🏴󠁧󠁢󠁷󠁬󠁳󠁿", NIR: "🇬🇧", IRL: "🇮🇪", NED: "🇳🇱", BEL: "🇧🇪", GER: "🇩🇪", AUT: "🇦🇹", SUI: "🇨🇭",
+  POL: "🇵🇱", CZE: "🇨🇿", SVK: "🇸🇰", HUN: "🇭🇺", CRO: "🇭🇷", SRB: "🇷🇸", SLO: "🇸🇮", LTU: "🇱🇹", LAT: "🇱🇻", EST: "🇪🇪",
+  FIN: "🇫🇮", SWE: "🇸🇪", NOR: "🇳🇴", DEN: "🇩🇰", ISL: "🇮🇸", FRA: "🇫🇷", ESP: "🇪🇸", POR: "🇵🇹", ITA: "🇮🇹", GRE: "🇬🇷",
+  ROU: "🇷🇴", BUL: "🇧🇬", UKR: "🇺🇦", GIB: "🇬🇮", AUS: "🇦🇺", NZL: "🇳🇿", USA: "🇺🇸", CAN: "🇨🇦", BRA: "🇧🇷", ARG: "🇦🇷",
+  JPN: "🇯🇵", CHN: "🇨🇳", HKG: "🇭🇰", PHI: "🇵🇭", IND: "🇮🇳", BHR: "🇧🇭", RSA: "🇿🇦", KEN: "🇰🇪", SGP: "🇸🇬", THA: "🇹🇭",
+  MAS: "🇲🇾", KOR: "🇰🇷", TPE: "🇹🇼", ISR: "🇮🇱", GUY: "🇬🇾", JAM: "🇯🇲", MEX: "🇲🇽", UZB: "🇺🇿", KAZ: "🇰🇿", BIH: "🇧🇦",
+  LUX: "🇱🇺", MLT: "🇲🇹", CYP: "🇨🇾", TUR: "🇹🇷", IDN: "🇮🇩", VIE: "🇻🇳", PER: "🇵🇪", CHI: "🇨🇱", COL: "🇨🇴", ZAF: "🇿🇦",
+};
+
+const state = { site: null, profiles: null, byId: {}, players: {}, view: null };
+
+/* ------------------------------------------------------------------ helpers */
+const $ = (sel, el = document) => el.querySelector(sel);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = (v, d = 2) => (v === null || v === undefined || Number.isNaN(v)) ? "–" : Number(v).toFixed(d);
+const sum = a => a.reduce((x, y) => x + y, 0);
+const mean = a => a.length ? sum(a) / a.length : null;
+const has = v => v !== null && v !== undefined && v !== "";
+
+function ukToday() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+function niceDate(iso, opts = { weekday: "long", day: "numeric", month: "long" }) {
+  if (!iso) return "";
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+}
+function ago(isoTs) {
+  if (!isoTs) return "never";
+  const mins = Math.round((Date.now() - new Date(isoTs).getTime()) / 60000);
+  if (mins < 1) return "just now";
+  if (mins < 60) return `${mins} min ago`;
+  const h = Math.round(mins / 60);
+  if (h < 48) return `${h} h ago`;
+  return new Date(isoTs).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+}
+function player(pid) { return state.players[pid] || null; }
+function flag(code) { return FLAGS[code] ? `<span class="flag" title="${esc(code)}">${FLAGS[code]}</span>` : (code ? `<span class="flag note">${esc(code)}</span>` : ""); }
+function pname(pid, { link = true, seed = true, flagOn = true } = {}) {
+  const p = player(pid);
+  if (!p) return `<span class="note">TBD</span>`;
+  const s = seed && p.seed ? `<span class="seed">(${p.seed})</span>` : "";
+  const n = link ? `<a href="#/player/${encodeURIComponent(p.id)}">${esc(p.name)}</a>` : esc(p.name);
+  return `${flagOn ? flag(p.country) : ""}${s}${n}`;
+}
+function stat(m, side, key) { return m.stats && m.stats[side] ? m.stats[side][key] : undefined; }
+const SR_ACTIVE = () => !!(state.site && state.site.sources.sportradar && state.site.sources.sportradar.enabled && state.site.sources.sportradar.active);
+
+/* ------------------------------------------------------------------ data */
+async function load() {
+  const bust = `?t=${Math.floor(Date.now() / 60000)}`; // GitHub Pages caches for 10 min; refresh at most each minute
+  const res = await fetch(`data/site.json${bust}`);
+  if (!res.ok) throw new Error("site.json not found");
+  const site = await res.json();
+  state.site = site;
+  state.players = site.players || {};
+  state.byId = {};
+  for (const m of site.matches) {
+    m.stats = m.stats || [{}, {}];
+    m.score = m.score || [null, null];
+    state.byId[m.id] = m;
+  }
+  // Fill any gaps so the bracket always has 127 matches.
+  for (const id of ORDER) {
+    if (!state.byId[id]) {
+      const [r, i] = id.split("-");
+      state.byId[id] = { id, round: r, index: Number(i) - 1, p: [null, null], score: [null, null], winner: null, status: "tbd", stats: [{}, {}] };
+    }
+  }
+}
+async function loadProfiles() {
+  if (state.profiles) return state.profiles;
+  try {
+    const res = await fetch(`data/profiles.json?t=${Math.floor(Date.now() / 3600000)}`);
+    state.profiles = res.ok ? await res.json() : {};
+  } catch { state.profiles = {}; }
+  return state.profiles;
+}
+const M = id => state.byId[id];
+const allMatches = () => ORDER.map(M);
+const done = () => allMatches().filter(m => m.status === "done");
+
+/* Per-player tournament totals, optionally for one round. */
+function playerTotals(roundFilter = "all") {
+  const t = {};
+  for (const m of done()) {
+    if (roundFilter !== "all" && m.round !== roundFilter) continue;
+    m.p.forEach((pid, side) => {
+      if (!pid) return;
+      const r = t[pid] || (t[pid] = { pid, played: 0, won: 0, avgs: [], best: null, n180: 0, n140: 0, n100: 0, coHi: null, co100: 0, coPcts: [], coN: 0, legsF: 0, legsA: 0, has: {} });
+      r.played++;
+      if (m.winner === side) r.won++;
+      const s = m.stats[side] || {};
+      if (has(s.avg)) { r.avgs.push(s.avg); r.best = Math.max(r.best ?? 0, s.avg); }
+      for (const [k, f] of [["n180", "n180"], ["n140", "n140"], ["n100", "n100"], ["co_100", "co100"], ["co_n", "coN"]]) {
+        if (has(s[k])) { r[f] += s[k]; r.has[f] = true; }
+      }
+      if (has(s.co_hi)) r.coHi = Math.max(r.coHi ?? 0, s.co_hi);
+      if (has(s.co_pct)) r.coPcts.push(s.co_pct);
+      for (const st of m.sets || []) {
+        if (Number.isInteger(st[side]) && Number.isInteger(st[1 - side])) { r.legsF += st[side]; r.legsA += st[1 - side]; }
+      }
+    });
+  }
+  for (const r of Object.values(t)) {
+    r.avg = mean(r.avgs);
+    r.coPct = mean(r.coPcts);
+  }
+  return t;
+}
+
+/* ------------------------------------------------------------------ chrome */
+function renderTopbar() {
+  const s = state.site;
+  const d = done();
+  const avgs = d.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has);
+  const n180 = sum(d.flatMap(m => [stat(m, 0, "n180") || 0, stat(m, 1, "n180") || 0]));
+  const items = [
+    ["Round", ROUND_NAME[s.current_round] || "–"],
+    ["Matches played", `${d.length}<span class="note"> / 127</span>`],
+    ["Tournament avg", avgs.length ? fmt(mean(avgs)) : "–"],
+  ];
+  if (SR_ACTIVE()) items.push(["180s", n180]);
+  const champ = Object.values(state.players).find(p => p.status === "champion");
+  if (champ) items.unshift(["Champion", esc(champ.name)]);
+  $("#topbar").innerHTML = items.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+}
+
+function renderFooter() {
+  const s = state.site.sources;
+  const parts = [];
+  if (s.wikipedia && s.wikipedia.enabled) {
+    parts.push(`Draw, results, averages and player profiles from <a href="${esc(s.wikipedia.url || "https://en.wikipedia.org")}">Wikipedia</a>, available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.`);
+  }
+  if (SR_ACTIVE()) parts.push(`Match statistics from Sportradar.`);
+  $("#footer").innerHTML = `
+    <p>Data updated ${esc(ago(state.site.generated_at))} · checked every 30 minutes during play.</p>
+    <p>${parts.join(" ")}</p>
+    <p>Unofficial fan site. Not affiliated with or endorsed by the PDC. <a href="https://github.com/jakeb711/darts-champs">Source on GitHub</a>.</p>`;
+}
+
+/* ------------------------------------------------------------------ match detail modal */
+function openMatch(id) {
+  const m = M(id);
+  if (!m || (!m.p[0] && !m.p[1])) return;
+  const rows = [["avg", "3-dart average", 2, "max"], ["n180", "180s", 0, "max"], ["n140", "140+", 0, "max"], ["n100", "100+", 0, "max"],
+    ["co_pct", "Checkout %", 1, "max"], ["co_hi", "Highest checkout", 0, "max"], ["co_100", "100+ checkouts", 0, "max"]];
+  const statRows = rows.filter(([k]) => has(stat(m, 0, k)) || has(stat(m, 1, k))).map(([k, label, d]) => {
+    const a = stat(m, 0, k), b = stat(m, 1, k);
+    const best = has(a) && has(b) && a !== b ? (a > b ? 0 : 1) : -1;
+    return `<tr><td class="${best === 0 ? "best" : ""}">${fmt(a, d)}${k === "co_pct" && has(a) ? "%" : ""}</td><td>${label}</td><td class="${best === 1 ? "best" : ""}">${fmt(b, d)}${k === "co_pct" && has(b) ? "%" : ""}</td></tr>`;
+  }).join("");
+  const sets = (m.sets || []).map((s, i) => `<tr><td>${s[0] ?? ""}</td><td>Set ${i + 1}</td><td>${s[1] ?? ""}</td></tr>`).join("");
+  const scoreTxt = m.status === "scheduled" || m.status === "tbd" ? "v" : `${m.score[0] ?? 0}–${m.score[1] ?? 0}`;
+  box(`
+    <p class="note">${ROUND_NAME[m.round]}${m.date ? " · " + niceDate(m.date) : ""}${m.time ? " · " + esc(m.time) : ""}</p>
+    <div class="mhead">
+      <div class="pl">${pname(m.p[0])}</div>
+      <div class="big">${esc(scoreTxt)}</div>
+      <div class="pl">${pname(m.p[1])}</div>
+    </div>
+    ${statRows ? `<table class="cmp"><tbody>${statRows}</tbody></table>` : `<p class="note">No match statistics yet.</p>`}
+    ${sets ? `<h3>Sets (legs)</h3><table class="cmp"><tbody>${sets}</tbody></table>` : ""}
+  `);
+}
+function box(html) {
+  const modal = $("#modal");
+  modal.innerHTML = `<div class="box" role="dialog" aria-modal="true"><button class="close" aria-label="Close">×</button>${html}</div>`;
+  modal.hidden = false;
+  $(".close", modal).focus();
+}
+function closeBox() { $("#modal").hidden = true; $("#modal").innerHTML = ""; }
+document.addEventListener("click", e => {
+  if (e.target.id === "modal" || e.target.closest(".close")) closeBox();
+  else if (e.target.closest("#modal a")) closeBox();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
+
+/* ------------------------------------------------------------------ Today */
+function matchCard(m) {
+  const live = m.status === "live";
+  const badge = live ? `<span class="badge live">Live</span>` : m.status === "done" ? `<span class="badge done">Result</span>` : `<span class="badge">${esc(m.time || "TBC")}</span>`;
+  const row = side => {
+    const cls = m.winner === null || m.winner === undefined ? "" : (m.winner === side ? "win" : "lose");
+    const sc = m.status === "done" || live ? (m.score[side] ?? "") : "";
+    const avg = stat(m, side, "avg");
+    return `<div class="row ${cls}"><span class="name">${pname(m.p[side])}</span><span class="score">${esc(sc)}</span><span class="avg">${has(avg) ? fmt(avg) : ""}</span></div>`;
+  };
+  let statline = "";
+  if (m.status === "done" && SR_ACTIVE() && has(stat(m, 0, "n180"))) {
+    statline = `<div class="statline">
+      <span>180s <b>${stat(m, 0, "n180") ?? "–"}–${stat(m, 1, "n180") ?? "–"}</b></span>
+      <span>Checkout % <b>${fmt(stat(m, 0, "co_pct"), 0)}–${fmt(stat(m, 1, "co_pct"), 0)}</b></span>
+      <span>High CO <b>${stat(m, 0, "co_hi") ?? "–"}–${stat(m, 1, "co_hi") ?? "–"}</b></span></div>`;
+  }
+  return `<article class="card" data-match="${m.id}">
+    <div class="meta"><span>${ROUND_NAME[m.round]}${m.match_no ? ` · match ${m.match_no}` : ""}</span>${badge}</div>
+    ${row(0)}${row(1)}${statline}</article>`;
+}
+
+function renderToday(param) {
+  const dated = allMatches().filter(m => m.date && (m.p[0] || m.p[1]));
+  const days = [...new Set(dated.map(m => m.date))].sort();
+  const today = ukToday();
+  let day = param && days.includes(param) ? param : null;
+  if (!day) day = days.includes(today) ? today : (days.filter(d => d <= today).pop() || days[0]);
+  if (!day) {
+    return `<h2>Today</h2><p class="empty">No order of play has been published yet. Check back once the draw is out.</p>`;
+  }
+  const idx = days.indexOf(day);
+  const list = dated.filter(m => m.date === day).sort((a, b) => (a.time || "99").localeCompare(b.time || "99") || (a.match_no || 999) - (b.match_no || 999));
+  const sessions = {};
+  for (const m of list) {
+    const h = m.time ? Number(m.time.slice(0, 2)) : null;
+    const key = h === null ? "Order of play" : h < 17 ? `Afternoon session · ${m.time}` : `Evening session · ${m.time}`;
+    const k2 = h === null ? key : (h < 17 ? "a" : "e");
+    (sessions[k2] = sessions[k2] || { title: key, list: [] }).list.push(m);
+  }
+  const playedToday = list.filter(m => m.status === "done").length;
+  return `
+    <div class="toolbar">
+      <div class="day-nav">
+        <button class="btn" data-day="${days[idx - 1] || ""}" ${idx <= 0 ? "disabled" : ""} aria-label="Previous day">←</button>
+        <strong>${day === today ? "Today, " : ""}${niceDate(day)}</strong>
+        <button class="btn" data-day="${days[idx + 1] || ""}" ${idx >= days.length - 1 ? "disabled" : ""} aria-label="Next day">→</button>
+      </div>
+      <span class="note">${playedToday} of ${list.length} matches finished · updated ${esc(ago(state.site.generated_at))}</span>
+    </div>
+    ${Object.values(sessions).map(s => `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(matchCard).join("")}</div>`).join("")}
+    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Click a match for its full stats.</p>`;
+}
+
+/* ------------------------------------------------------------------ Bracket (shared by the predictor) */
+const QUARTERS = [
+  { key: "q1", label: "1st quarter", from: 0 }, { key: "q2", label: "2nd quarter", from: 1 },
+  { key: "q3", label: "3rd quarter", from: 2 }, { key: "q4", label: "4th quarter", from: 3 },
+  { key: "finals", label: "Quarter-finals to final" },
+];
+/* Which matches, by column, a bracket section shows. A quarter is 32 players: R1 to its quarter-final. */
+function sectionColumns(key) {
+  if (key === "finals") return [["QF", 0, 4], ["SF", 0, 2], ["F", 0, 1]];
+  const q = QUARTERS.find(x => x.key === key).from;
+  return [["R1", q * 16, 16], ["R2", q * 8, 8], ["R3", q * 4, 4], ["R4", q * 2, 2], ["QF", q, 1]];
+}
+function bracketGrid(key, cellFn) {
+  const cols = sectionColumns(key);
+  const rowsTotal = cols[0][2] * 2; // grid rows
+  let html = `<div class="bracket" style="grid-template-columns:repeat(${cols.length}, auto);grid-template-rows:auto repeat(${rowsTotal}, minmax(28px, auto))">`;
+  cols.forEach(([r], ci) => { html += `<div class="col-head" style="grid-column:${ci + 1};grid-row:1">${ROUND_NAME[r]}</div>`; });
+  cols.forEach(([r, start, n], ci) => {
+    const span = rowsTotal / n;
+    for (let k = 0; k < n; k++) {
+      const id = `${r}-${start + k + 1}`;
+      html += `<div style="grid-column:${ci + 1};grid-row:${2 + k * span} / span ${span};display:flex;align-items:center">${cellFn(M(id))}</div>`;
+    }
+  });
+  return html + `</div>`;
+}
+function resultCell(m) {
+  const side = s => {
+    const pid = m.p[s];
+    const cls = !pid ? "tbd" : m.winner === null || m.winner === undefined ? "" : (m.winner === s ? "win" : "lose");
+    const sc = m.status === "done" || m.status === "live" ? (m.score[s] ?? "") : "";
+    return `<div class="side ${cls}"><span class="nm">${pid ? pname(pid, { link: false }) : "TBD"}</span><span class="sc">${esc(sc)}</span></div>`;
+  };
+  return `<div class="bm ${m.status === "live" ? "live" : ""}" data-match="${m.id}" title="${esc(ROUND_NAME[m.round])}">${side(0)}${side(1)}</div>`;
+}
+function sectionPicker(cur, base) {
+  return `<div class="seg" role="group" aria-label="Bracket section">${QUARTERS.map(q => `<button aria-pressed="${q.key === cur}" data-go="${base}/${q.key}">${q.label}</button>`).join("")}</div>`;
+}
+function defaultSection() {
+  const s = state.site.current_round;
+  return ["QF", "SF", "F"].includes(s) ? "finals" : "q1";
+}
+function renderBracket(param) {
+  const key = QUARTERS.some(q => q.key === param) ? param : defaultSection();
+  const warn = state.site.bracket_order_reliable ? "" : `<p class="warn">The full draw isn't on Wikipedia yet, so matches are shown in order of play rather than draw position.</p>`;
+  return `<h2>Bracket</h2><p class="lead">All 128 players, with each winner moving on as results come in. Click a match for its stats.</p>
+    ${warn}<div class="toolbar">${sectionPicker(key, "#/bracket")}</div>
+    <div class="bracket-wrap">${bracketGrid(key, resultCell)}</div>`;
+}
+
+/* ------------------------------------------------------------------ Leaderboards */
+const LB_COLS = [
+  { k: "avg", label: "Average", d: 2, title: "Mean of the player's match 3-dart averages" },
+  { k: "best", label: "Best match avg", d: 2 },
+  { k: "n180", label: "180s", d: 0, sr: true },
+  { k: "n140", label: "140+", d: 0, sr: true },
+  { k: "n100", label: "100+", d: 0, sr: true },
+  { k: "coPct", label: "Checkout %", d: 1, sr: true },
+  { k: "coHi", label: "High checkout", d: 0, sr: true },
+  { k: "co100", label: "100+ checkouts", d: 0, sr: true },
+  { k: "legDiff", label: "Legs +/-", d: 0 },
+  { k: "played", label: "Played", d: 0 },
+  { k: "won", label: "Won", d: 0 },
+];
+const lb = { round: "all", sort: "avg", asc: false };
+function renderLeaders() {
+  const tots = Object.values(playerTotals(lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA }));
+  const cols = LB_COLS.filter(c => !c.sr || SR_ACTIVE());
+  if (!cols.some(c => c.k === lb.sort)) lb.sort = "avg";
+  const key = lb.sort;
+  tots.sort((a, b) => {
+    const va = a[key], vb = b[key];
+    if (!has(va) && !has(vb)) return 0;
+    if (!has(va)) return 1;
+    if (!has(vb)) return -1;
+    return lb.asc ? va - vb : vb - va;
+  });
+  const roundsPlayed = ROUNDS.filter(r => done().some(m => m.round === r));
+  const seg = `<div class="seg" role="group" aria-label="Round">${["all", ...roundsPlayed].map(r => `<button aria-pressed="${lb.round === r}" data-lbround="${r}">${r === "all" ? "Whole tournament" : ROUND_SHORT[r]}</button>`).join("")}</div>`;
+  if (!tots.length) return `<h2>Leaderboards</h2><p class="empty">No matches finished yet.</p>`;
+  const rows = tots.map((r, i) => {
+    const p = player(r.pid);
+    return `<tr class="${p && p.status === "out" ? "out" : ""}"><td class="rank">${i + 1}</td><td>${pname(r.pid)}</td>${cols.map(c => {
+      let v = r[c.k];
+      if (c.sr && c.k !== "coPct" && c.k !== "coHi" && !r.has[c.k]) v = null;
+      return `<td class="num">${has(v) ? (c.k === "legDiff" && v > 0 ? "+" : "") + fmt(v, c.d) : "–"}</td>`;
+    }).join("")}</tr>`;
+  }).join("");
+  return `<h2>Leaderboards</h2><p class="lead">Every player's numbers at this tournament. Click a column to sort. Greyed-out players are knocked out.</p>
+    <div class="toolbar">${seg}</div>
+    <div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>Player</th>${cols.map(c => `<th class="num ${c.k === lb.sort ? "sorted" + (lb.asc ? " asc" : "") : ""}" data-sort="${c.k}" ${c.title ? `title="${esc(c.title)}"` : ""}>${c.label}</th>`).join("")}</tr></thead>
+    <tbody>${rows}</tbody></table></div>
+    ${SR_ACTIVE() ? "" : `<p class="note">180s, checkouts and other match stats appear here when the stats feed is switched on.</p>`}`;
+}
+
+/* ------------------------------------------------------------------ Players */
+let playerQuery = "";
+function renderPlayers() {
+  const list = Object.values(state.players).sort((a, b) => {
+    const st = p => p.status === "champion" ? 0 : p.status === "in" ? 1 : 2;
+    return st(a) - st(b) || (a.seed || 999) - (b.seed || 999) || a.name.localeCompare(b.name);
+  });
+  const q = playerQuery.trim().toLowerCase();
+  const shown = q ? list.filter(p => p.name.toLowerCase().includes(q) || (p.country || "").toLowerCase() === q) : list;
+  const remaining = list.filter(p => p.status !== "out").length;
+  const card = p => {
+    const prof = (state.profiles || {})[p.id] || {};
+    const img = prof.thumbnail ? `<img class="ph" src="${esc(prof.thumbnail)}" alt="" loading="lazy">` : `<span class="ph">${esc(p.name.split(" ").map(x => x[0]).join("").slice(0, 2))}</span>`;
+    const status = p.status === "champion" ? "Champion" : p.status === "out" ? `Out in ${ROUND_SHORT[p.eliminated_in] || "?"}` : p.played ? `Through, ${p.won} win${p.won === 1 ? "" : "s"}` : "Yet to play";
+    return `<a class="pcard ${p.status === "out" ? "out" : ""}" href="#/player/${encodeURIComponent(p.id)}">${img}<span><span class="pn">${p.seed ? `<span class="seed">(${p.seed})</span>` : ""}${esc(p.name)}</span><br><span class="ps">${flag(p.country)}${esc(status)}</span></span></a>`;
+  };
+  return `<h2>Players</h2><p class="lead">${list.length} players, ${remaining} still in. Seeds first.</p>
+    <div class="toolbar"><input type="search" id="psearch" placeholder="Search players" value="${esc(playerQuery)}" aria-label="Search players"></div>
+    <div class="pgrid">${shown.map(card).join("") || `<p class="empty">No player matches “${esc(q)}”.</p>`}</div>`;
+}
+
+function age(dob) {
+  if (!dob || !/^\d{4}-\d{2}-\d{2}$/.test(dob)) return null;
+  const [y, m, d] = dob.split("-").map(Number);
+  const now = new Date();
+  let a = now.getFullYear() - y;
+  if (now.getMonth() + 1 < m || (now.getMonth() + 1 === m && now.getDate() < d)) a--;
+  return a;
+}
+function resClass(v) {
+  const s = String(v || "").trim().toUpperCase();
+  if (s === "W") return "res-W";
+  if (s === "F" || s === "RU") return "res-F";
+  if (s === "SF") return "res-SF";
+  if (s === "QF") return "res-QF";
+  return "";
+}
+function renderPlayer(pid) {
+  const p = player(pid);
+  if (!p) return `<p class="empty">Player not found. <a href="#/players">All players</a></p>`;
+  const prof = (state.profiles || {})[pid] || {};
+  const facts = [
+    ["Country", p.country ? `${flag(p.country)}${esc(p.country)}` : null],
+    ["Seed", p.seed],
+    ["World ranking", prof.current_rank],
+    ["Age", age(prof.birth_date) !== null ? `${age(prof.birth_date)} (born ${niceDate(prof.birth_date, { day: "numeric", month: "short", year: "numeric" })})` : null],
+    ["Hometown", esc(prof.hometown || prof.birth_place || "") || null],
+    ["Darts", esc(prof.darts || "") || null],
+    ["Throws", esc(prof.throws || "") || null],
+    ["Walk-on", esc(prof.walk_on || "") || null],
+  ].filter(([, v]) => has(v));
+  const ms = allMatches().filter(m => m.p.includes(pid) && (m.status !== "tbd"));
+  const t = playerTotals()[pid];
+  const kpis = t ? [
+    ["Played", t.played], ["Won", t.won], ["Average", fmt(t.avg)], ["Best match avg", fmt(t.best)],
+    ...(SR_ACTIVE() && t.has.n180 ? [["180s", t.n180], ["Checkout %", fmt(t.coPct, 1)], ["High checkout", t.coHi ?? "–"]] : []),
+  ] : [];
+  const mrows = ms.map(m => {
+    const side = m.p.indexOf(pid), opp = m.p[1 - side];
+    const res = m.status === "done" ? (m.winner === side ? "Won" : "Lost") : m.status === "live" ? "Live" : "To play";
+    const sc = m.status === "done" || m.status === "live" ? `${m.score[side] ?? ""}–${m.score[1 - side] ?? ""}` : "";
+    return `<tr data-match="${m.id}" style="cursor:pointer"><td>${ROUND_SHORT[m.round]}</td><td>${m.date ? niceDate(m.date, { day: "numeric", month: "short" }) : ""}</td><td>${pname(opp)}</td><td>${res}</td><td class="num">${sc}</td>
+      <td class="num">${fmt(stat(m, side, "avg"))}</td><td class="num">${fmt(stat(m, 1 - side, "avg"))}</td>
+      ${SR_ACTIVE() ? `<td class="num">${stat(m, side, "n180") ?? "–"}</td><td class="num">${has(stat(m, side, "co_pct")) ? fmt(stat(m, side, "co_pct"), 1) : "–"}</td>` : ""}</tr>`;
+  }).join("");
+  let timeline = "";
+  if (prof.timeline && prof.timeline.rows && prof.timeline.rows.length) {
+    const tl = prof.timeline;
+    const yrs = tl.years;
+    timeline = `<h3>Year by year in the majors</h3><div class="table-wrap"><table class="tl"><thead><tr><th>Tournament</th>${yrs.map(y => `<th class="num">${esc(y)}</th>`).join("")}</tr></thead><tbody>
+      ${tl.rows.map(r => `<tr class="${/world championship/i.test(r.event) ? "wc" : ""}"><td>${esc(r.event)}</td>${r.results.map(v => `<td class="res ${resClass(v)}">${esc(v || "")}</td>`).join("")}</tr>`).join("")}
+      </tbody></table></div><p class="note">W = won, F/RU = runner-up, SF/QF = semi/quarter-final, nR = round reached, DNQ = did not qualify, DNP = did not play. From the Wikipedia performance timeline.</p>`;
+  }
+  const img = prof.thumbnail ? `<img src="${esc(prof.thumbnail)}" alt="${esc(p.name)}">` : "";
+  const wikiUrl = prof.wiki_title ? `https://en.wikipedia.org/wiki/${encodeURIComponent(prof.wiki_title.replace(/ /g, "_"))}` : null;
+  const credit = prof.thumbnail && prof.image_file ? `<p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(prof.image_file)}">Wikimedia Commons</a></p>` : "";
+  const statusTxt = p.status === "champion" ? "World champion" : p.status === "out" ? `Knocked out in the ${ROUND_NAME[p.eliminated_in] ? ROUND_NAME[p.eliminated_in].toLowerCase() : "?"}` : "Still in";
+  return `<p><a href="#/players">← All players</a></p>
+    <div class="profile">
+      <div class="pfcard">${img}<div class="pad">
+        <h2>${esc(p.name)}</h2>${prof.nickname ? `<p class="nick">“${esc(prof.nickname.replace(/^["“]|["”]$/g, ""))}”</p>` : `<p class="nick"></p>`}
+        <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+        ${wikiUrl ? `<p class="note" style="margin-top:12px"><a href="${wikiUrl}">Full profile on Wikipedia</a></p>` : ""}
+      </div>${credit}</div>
+      <div>
+        <h3 style="margin-top:0">${statusTxt}</h3>
+        ${kpis.length ? `<dl class="kpis">${kpis.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>` : ""}
+        ${mrows ? `<div class="table-wrap"><table><thead><tr><th>Round</th><th>Date</th><th>Opponent</th><th>Result</th><th class="num">Sets</th><th class="num">Avg</th><th class="num">Opp avg</th>${SR_ACTIVE() ? `<th class="num">180s</th><th class="num">CO %</th>` : ""}</tr></thead><tbody>${mrows}</tbody></table></div>` : `<p class="note">No matches yet.</p>`}
+        ${timeline}
+      </div>
+    </div>`;
+}
+
+/* ------------------------------------------------------------------ Trends (hand-drawn SVG charts) */
+function barChart({ data, valueFmt = v => fmt(v), yMin = 0, height = 220, tipFmt }) {
+  const W = 520, H = height, pad = { l: 40, r: 10, t: 18, b: 28 };
+  const vals = data.map(d => d.v).filter(has);
+  if (!vals.length) return `<p class="note">No data yet.</p>`;
+  let max = Math.max(...vals), min = yMin === "auto" ? Math.min(...vals) : yMin;
+  if (yMin === "auto") { const span = Math.max(max - min, 1); min = Math.floor(min - span * 0.6); max = max + span * 0.2; }
+  const ticks = niceTicks(min, max, 4);
+  min = ticks[0]; max = ticks[ticks.length - 1];
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  const bw = Math.min(46, iw / data.length * 0.62);
+  const x = i => pad.l + iw * (i + 0.5) / data.length;
+  const y = v => pad.t + ih - (v - min) / (max - min) * ih;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  s += `<g class="grid">${ticks.map(t => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}"/>`).join("")}</g>`;
+  s += `<g class="axis">${ticks.map(t => `<text x="${pad.l - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}</g>`;
+  data.forEach((d, i) => {
+    const cx = x(i);
+    if (has(d.v)) {
+      const top = y(d.v), base = y(min), h = Math.max(base - top, 1);
+      const r = Math.min(4, bw / 2, h);
+      // bar with 4px rounded top, square at the baseline
+      s += `<path class="bar" data-i="${i}" d="M${cx - bw / 2},${base} V${top + r} Q${cx - bw / 2},${top} ${cx - bw / 2 + r},${top} H${cx + bw / 2 - r} Q${cx + bw / 2},${top} ${cx + bw / 2},${top + r} V${base} Z"/>`;
+      s += `<text class="val" x="${cx}" y="${top - 5}" text-anchor="middle">${valueFmt(d.v)}</text>`;
+    }
+    s += `<text class="lbl" x="${cx}" y="${H - 9}" text-anchor="middle">${esc(d.label)}</text>`;
+    s += `<rect class="hit" data-i="${i}" x="${cx - iw / data.length / 2}" y="${pad.t}" width="${iw / data.length}" height="${ih}" data-tip="${esc(tipFmt ? tipFmt(d) : `${d.label}: ${valueFmt(d.v)}`)}"/>`;
+  });
+  return s + `</svg>`;
+}
+function niceTicks(min, max, n) {
+  const span = max - min || 1;
+  const step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= step0) || 10 * mag;
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const out = [];
+  for (let v = lo; v <= hi + step / 2; v += step) out.push(Math.round(v * 100) / 100);
+  return out;
+}
+function renderTrends() {
+  const d = done();
+  if (!d.length) return `<h2>Trends</h2><p class="empty">Charts appear once the first matches are finished.</p>`;
+  const rounds = ROUNDS.filter(r => d.some(m => m.round === r));
+  const perRound = rounds.map(r => {
+    const ms = d.filter(m => m.round === r);
+    const avgs = ms.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has);
+    const n180 = SR_ACTIVE() ? sum(ms.flatMap(m => [stat(m, 0, "n180") || 0, stat(m, 1, "n180") || 0])) : null;
+    return { r, label: ROUND_SHORT[r], avg: mean(avgs), n: ms.length, n180, per: n180 !== null && ms.length ? n180 / ms.length : null };
+  });
+  const days = [...new Set(d.filter(m => m.date).map(m => m.date))].sort();
+  const perDay = days.map(day => {
+    const ms = d.filter(m => m.date === day);
+    const avgs = ms.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has);
+    return { label: niceDate(day, { day: "numeric", month: "short" }), v: mean(avgs), n: ms.length };
+  });
+  // Best match averages and closest matches by legs.
+  const perf = d.flatMap(m => [0, 1].map(s => ({ m, s, avg: stat(m, s, "avg") }))).filter(x => has(x.avg)).sort((a, b) => b.avg - a.avg).slice(0, 10);
+  const close = d.filter(m => m.sets && m.sets.length).map(m => {
+    const legs = [0, 1].map(s => sum(m.sets.map(x => Number(x[s]) || 0)));
+    return { m, legs, diff: Math.abs(legs[0] - legs[1]), total: legs[0] + legs[1] };
+  }).sort((a, b) => a.diff - b.diff || b.total - a.total).slice(0, 10);
+  const charts = [
+    `<div class="chart"><h3>Average by round</h3><p>Mean 3-dart average of every player in every finished match.</p>${barChart({ data: perRound.map(x => ({ label: x.label, v: x.avg, n: x.n })), yMin: "auto", tipFmt: x => `${x.label}: ${fmt(x.v)} average over ${x.n} matches` })}</div>`,
+  ];
+  if (SR_ACTIVE()) {
+    charts.push(`<div class="chart"><h3>180s per match, by round</h3><p>Total 180s divided by matches played. Later rounds are longer, so they have more.</p>${barChart({ data: perRound.map(x => ({ label: x.label, v: x.per, total: x.n180, n: x.n })), valueFmt: v => fmt(v, 1), tipFmt: x => `${x.label}: ${x.total} 180s in ${x.n} matches (${fmt(x.v, 1)} per match)` })}</div>`);
+  }
+  if (perDay.length > 1) {
+    charts.push(`<div class="chart"><h3>Average by day</h3><p>Mean 3-dart average of each day's finished matches.</p>${barChart({ data: perDay, yMin: "auto", valueFmt: v => fmt(v, 1), tipFmt: x => `${x.label}: ${fmt(x.v)} over ${x.n} matches` })}</div>`);
+  }
+  return `<h2>Trends</h2><p class="lead">How scoring has moved through the tournament, from ${d.length} finished matches.</p>
+    <div class="charts">${charts.join("")}</div>
+    <div class="charts" style="margin-top:14px">
+      <div><h3>Highest match averages</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>Player</th><th class="num">Avg</th><th>Opponent</th><th>Round</th></tr></thead><tbody>
+        ${perf.map((x, i) => `<tr data-match="${x.m.id}" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${pname(x.m.p[x.s])}</td><td class="num">${fmt(x.avg)}</td><td>${pname(x.m.p[1 - x.s])}</td><td>${ROUND_SHORT[x.m.round]}</td></tr>`).join("")}
+      </tbody></table></div></div>
+      <div><h3>Closest matches</h3><div class="table-wrap"><table><thead><tr><th>Match</th><th class="num">Sets</th><th class="num">Legs</th><th>Round</th></tr></thead><tbody>
+        ${close.map(x => `<tr data-match="${x.m.id}" style="cursor:pointer"><td>${pname(x.m.p[0], { link: false })} v ${pname(x.m.p[1], { link: false })}</td><td class="num">${x.m.score[0]}–${x.m.score[1]}</td><td class="num">${x.legs[0]}–${x.legs[1]}</td><td>${ROUND_SHORT[x.m.round]}</td></tr>`).join("") || `<tr><td colspan="4" class="note">Leg scores not available yet.</td></tr>`}
+      </tbody></table></div></div>
+    </div>`;
+}
+
+/* ------------------------------------------------------------------ Predictor */
+const pred = { picks: {}, name: "", shared: null, section: null };
+function loadPicks() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PICKS_KEY) || "{}");
+    pred.picks = saved.picks || {};
+    pred.name = saved.name || "";
+  } catch { pred.picks = {}; }
+}
+function savePicks() { try { localStorage.setItem(PICKS_KEY, JSON.stringify({ picks: pred.picks, name: pred.name, saved: new Date().toISOString() })); } catch { /* private mode */ } }
+
+/* The visitor's bracket: a match's winner is their pick if they made one, otherwise the real winner. */
+function predWinner(id, picks) {
+  if (picks[id]) return picks[id];
+  const m = M(id);
+  return m.status === "done" ? m.p[m.winner] : null;
+}
+function predSides(id, picks) {
+  const m = M(id);
+  const ri = ROUNDS.indexOf(m.round);
+  if (ri === 0) return [m.p[0], m.p[1]];
+  const prev = ROUNDS[ri - 1];
+  return [0, 1].map(s => predWinner(`${prev}-${2 * m.index + s + 1}`, picks));
+}
+function nextOf(id) {
+  const m = M(id);
+  const ri = ROUNDS.indexOf(m.round);
+  if (ri >= ROUNDS.length - 1) return null;
+  return `${ROUNDS[ri + 1]}-${Math.floor(m.index / 2) + 1}`;
+}
+function makePick(id, pid) {
+  const m = M(id);
+  if (m.status === "done" || m.status === "live") return; // locked
+  const old = pred.picks[id];
+  if (old === pid) { delete pred.picks[id]; clearDownstream(id, old); }
+  else { pred.picks[id] = pid; if (old) clearDownstream(id, old); }
+  savePicks();
+}
+function clearDownstream(id, pid) {
+  let n = nextOf(id);
+  while (n) {
+    if (pred.picks[n] === pid && M(n).status !== "done") delete pred.picks[n];
+    n = nextOf(n);
+  }
+}
+/* A player is out of the real tournament: a pick of them that hasn't been played yet can't come true. */
+function eliminated(pid) { const p = player(pid); return p && p.status === "out"; }
+function scorePicks(picks) {
+  let right = 0, wrong = 0, points = 0, possible = 0, open = 0;
+  for (const id of ORDER) {
+    const pk = picks[id];
+    if (!pk) continue;
+    const m = M(id);
+    if (m.status === "done") {
+      if (m.p[m.winner] === pk) { right++; points += PICK_POINTS[m.round]; } else wrong++;
+    } else {
+      open++;
+      if (!eliminated(pk)) possible += PICK_POINTS[m.round];
+    }
+  }
+  return { right, wrong, points, max: points + possible, open };
+}
+/* Share links: 2 bits per match (0 none, 1 top, 2 bottom) relative to the visitor's own bracket, base64url. */
+function encodePicks(picks) {
+  const bytes = new Uint8Array(Math.ceil(ORDER.length / 4));
+  ORDER.forEach((id, i) => {
+    const pk = picks[id];
+    if (!pk) return;
+    const sides = predSides(id, picks);
+    const v = sides[0] === pk ? 1 : sides[1] === pk ? 2 : 0;
+    bytes[i >> 2] |= v << ((i & 3) * 2);
+  });
+  let bin = "";
+  bytes.forEach(b => { bin += String.fromCharCode(b); });
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function decodePicks(code) {
+  const picks = {};
+  try {
+    const bin = atob(code.replace(/-/g, "+").replace(/_/g, "/"));
+    ORDER.forEach((id, i) => {
+      const v = (bin.charCodeAt(i >> 2) >> ((i & 3) * 2)) & 3;
+      if (!v) return;
+      const sides = predSides(id, picks);
+      const pk = sides[v - 1];
+      if (pk) picks[id] = pk;
+    });
+  } catch { /* bad link */ }
+  return picks;
+}
+function predCell(picks, readOnly) {
+  return m => {
+    const sides = predSides(m.id, picks);
+    const pk = picks[m.id];
+    const locked = m.status === "done" || m.status === "live";
+    const side = s => {
+      const pid = sides[s];
+      let cls = !pid ? "tbd" : "";
+      if (pid) {
+        if (m.status === "done") {
+          const real = m.p[m.winner];
+          if (pk === pid) cls = real === pid ? "right" : "wrong";
+          else if (!pk && real === pid) cls = "win";
+          else if (!pk) cls = "lose";
+          if (!pk && m.p[s] !== pid) cls += "";
+        } else if (pk === pid) {
+          cls = eliminated(pid) ? "picked busted" : "picked";
+        } else if (eliminated(pid) && ROUNDS.indexOf(m.round) > 0) {
+          cls = "busted";
+        }
+      }
+      if (locked || readOnly || !pid) cls += " locked";
+      const sc = m.status === "done" && m.p[s] === pid ? (m.score[s] ?? "") : "";
+      return `<div class="side ${cls}" ${!locked && !readOnly && pid ? `data-pick="${m.id}" data-pid="${esc(pid)}" role="button" tabindex="0"` : ""}><span class="nm">${pid ? pname(pid, { link: false }) : (readOnly ? "–" : "Pick earlier rounds")}</span><span class="sc">${esc(sc)}</span></div>`;
+    };
+    const tip = locked ? (m.status === "done" ? "Finished, so locked" : "In play, so locked") : "";
+    return `<div class="bm pick ${m.status === "live" ? "live" : ""}" title="${tip}">${side(0)}${side(1)}</div>`;
+  };
+}
+function renderPredict(param) {
+  loadPicks();
+  let shared = null, sec = null;
+  if (param && param.startsWith("s=")) {
+    const parts = new URLSearchParams(param);
+    shared = { picks: decodePicks(parts.get("s") || ""), name: parts.get("n") || "" };
+    sec = parts.get("v");
+  } else if (param) sec = param;
+  pred.shared = shared;
+  const key = QUARTERS.some(q => q.key === sec) ? sec : (pred.section || "q1");
+  pred.section = key;
+  const picks = shared ? shared.picks : pred.picks;
+  const sc = scorePicks(picks);
+  const champ = predWinner("F-1", picks);
+  const toPick = ORDER.filter(id => M(id).status !== "done" && M(id).status !== "live").length;
+  const made = ORDER.filter(id => picks[id] && M(id).status !== "done").length;
+  const base = shared ? `#/predict/${param.split("&v=")[0]}&v=` : "#/predict/";
+  const seg = `<div class="seg" role="group" aria-label="Bracket section">${QUARTERS.map(q => `<button aria-pressed="${q.key === key}" data-go="${base}${q.key}">${q.label}</button>`).join("")}</div>`;
+  const head = shared
+    ? `<p class="warn">You're looking at ${shared.name ? `<b>${esc(shared.name)}</b>'s` : "a shared"} bracket. <button class="btn" id="copyShared">Use these picks as mine</button> <a class="btn" href="#/predict">Back to my picks</a></p>`
+    : `<div class="toolbar"><input type="text" id="pname" placeholder="Your name (shown on shared links)" value="${esc(pred.name)}" maxlength="30" aria-label="Your name">
+        <button class="btn primary" id="share">Copy share link</button>
+        <button class="btn" id="autofill" title="Fill every open match with the higher seed, or the first player listed">Fill the rest by seeding</button>
+        <button class="btn" id="reset">Clear my picks</button><span id="shareMsg" class="note"></span></div>`;
+  return `<h2>Predictor</h2><p class="lead">Pick the winner of every match still to play, all the way to the final. Finished matches are locked. Picks are saved in this browser and score points as results come in: 1 for a first-round pick, doubling each round to 64 for the champion.</p>
+    ${head}
+    <dl class="score-box">
+      <div><dt>Points</dt><dd>${sc.points}</dd></div>
+      <div><dt>Correct picks</dt><dd>${sc.right}<span class="note"> / ${sc.right + sc.wrong}</span></dd></div>
+      <div><dt>Max possible</dt><dd>${sc.max}</dd></div>
+      <div><dt>Picks made</dt><dd>${made}<span class="note"> / ${toPick}</span></dd></div>
+    </dl>
+    ${champ ? `<div class="champion-pick">Champion: <b>${pname(champ, { link: false })}</b></div>` : ""}
+    <div class="toolbar">${seg}</div>
+    <div class="bracket-wrap">${bracketGrid(key, predCell(picks, !!shared))}</div>
+    <p class="note">Blue = your pick. Green = right, red = wrong. Struck-through names are already out, so that pick can't score.</p>`;
+}
+function autofill() {
+  for (const id of ORDER) {
+    const m = M(id);
+    if (m.status === "done" || m.status === "live" || pred.picks[id]) continue;
+    const [a, b] = predSides(id, pred.picks);
+    if (!a || !b) continue;
+    const sa = (player(a) || {}).seed || 999, sb = (player(b) || {}).seed || 999;
+    pred.picks[id] = sb < sa ? b : a;
+  }
+  savePicks();
+}
+
+/* ------------------------------------------------------------------ router and events */
+const VIEWS = { today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
+async function route() {
+  const [, view = "today", ...rest] = (location.hash || "#/today").split("/");
+  const param = rest.length ? decodeURIComponent(rest.join("/")) : null;
+  const fn = VIEWS[view] || renderToday;
+  if (view === "players" || view === "player") await loadProfiles();
+  state.view = view;
+  document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.view === (view === "player" ? "players" : view)));
+  const keepScroll = window.scrollY;
+  $("#view").innerHTML = fn(param);
+  if (view === "predict" || view === "bracket" || view === "leaders") window.scrollTo(0, keepScroll);
+  else if (!route.first) window.scrollTo(0, 0);
+  route.first = false;
+}
+route.first = true;
+function rerender() { route(); }
+
+document.addEventListener("click", e => {
+  const t = e.target;
+  const go = t.closest("[data-go]");
+  if (go) { location.hash = go.dataset.go; return; }
+  const day = t.closest("[data-day]");
+  if (day && day.dataset.day) { location.hash = `#/today/${day.dataset.day}`; return; }
+  const pick = t.closest("[data-pick]");
+  if (pick) { makePick(pick.dataset.pick, pick.dataset.pid); rerender(); return; }
+  const sort = t.closest("th[data-sort]");
+  if (sort) { if (lb.sort === sort.dataset.sort) lb.asc = !lb.asc; else { lb.sort = sort.dataset.sort; lb.asc = false; } rerender(); return; }
+  const rb = t.closest("[data-lbround]");
+  if (rb) { lb.round = rb.dataset.lbround; rerender(); return; }
+  if (t.closest("a")) return;
+  const mm = t.closest("[data-match]");
+  if (mm) { openMatch(mm.dataset.match); return; }
+  if (t.id === "share") {
+    const code = encodePicks(pred.picks);
+    const url = `${location.origin}${location.pathname}#/predict/s=${code}${pred.name ? `&n=${encodeURIComponent(pred.name)}` : ""}`;
+    const done = () => { $("#shareMsg").textContent = "Link copied."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt("Copy this link", url));
+    else prompt("Copy this link", url);
+    return;
+  }
+  if (t.id === "reset") { if (confirm("Clear all your picks?")) { pred.picks = {}; savePicks(); rerender(); } return; }
+  if (t.id === "autofill") { autofill(); rerender(); return; }
+  if (t.id === "copyShared" && pred.shared) {
+    if (!Object.keys(pred.picks).length || confirm("Replace your own picks with these?")) {
+      pred.picks = { ...pred.shared.picks }; savePicks(); location.hash = "#/predict";
+    }
+  }
+});
+document.addEventListener("keydown", e => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-pick]")) { e.preventDefault(); e.target.click(); }
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "psearch") {
+    playerQuery = e.target.value;
+    const pos = e.target.selectionStart;
+    $("#view").innerHTML = renderPlayers();
+    const inp = $("#psearch"); inp.focus(); inp.setSelectionRange(pos, pos);
+  }
+  if (e.target.id === "pname") { pred.name = e.target.value; savePicks(); }
+});
+// Chart tooltips
+document.addEventListener("pointermove", e => {
+  const tip = $("#tip");
+  const hit = e.target.closest && e.target.closest("[data-tip]");
+  document.querySelectorAll(".bar.hot").forEach(b => b.classList.remove("hot"));
+  if (!hit) { tip.hidden = true; return; }
+  const bar = hit.closest("svg").querySelector(`.bar[data-i="${hit.dataset.i}"]`);
+  if (bar) bar.classList.add("hot");
+  tip.textContent = hit.dataset.tip;
+  tip.hidden = false;
+  const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+  tip.style.left = `${x}px`; tip.style.top = `${e.clientY + 14}px`;
+});
+
+window.addEventListener("hashchange", route);
+(async function init() {
+  try {
+    await load();
+  } catch (err) {
+    $("#view").innerHTML = `<p class="empty">Couldn't load the data. Try again in a minute.</p>`;
+    console.error(err);
+    return;
+  }
+  renderTopbar(); renderFooter();
+  await route();
+  // Pick up new results without a reload while the page is open.
+  setInterval(async () => {
+    const before = state.site.generated_at;
+    try { await load(); } catch { return; }
+    if (state.site.generated_at !== before && !document.querySelector("#modal:not([hidden])") && document.activeElement?.tagName !== "INPUT") {
+      renderTopbar(); renderFooter(); route();
+    }
+  }, 5 * 60 * 1000);
+})();

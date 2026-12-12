@@ -1,0 +1,281 @@
+"""Merge every enabled source into the two files the site reads.
+
+  data/site.json      draw, results, order of play and per-match stats
+  data/profiles.json  player profiles (infobox and year-by-year timeline)
+
+Wikipedia gives the draw, results and 3-dart averages. Sportradar, when enabled and
+when it has data, adds 180s, 140+, 100+, checkout % and highest checkout.
+"""
+from __future__ import annotations
+
+import datetime as dt
+
+from common import (DATA, ROUND_KEYS, ROUND_SIZES, UK, iso, load_config, name_key, names_match, now_utc,
+                    read_json, slugify, source_enabled, write_json)
+
+SR_ROUNDS = {"round_of_128": "R1", "round_of_64": "R2", "round_of_32": "R3", "round_of_16": "R4",
+             "quarterfinal": "QF", "quarterfinals": "QF", "semifinal": "SF", "semifinals": "SF", "final": "F"}
+SR_STATS = {"average_3_darts": "avg", "scores_180s": "n180", "scores_140s_plus": "n140",
+            "scores_100s_plus": "n100", "checkout_percentage": "co_pct", "highest_checkout": "co_hi",
+            "checkouts_100s_plus": "co_100", "checkouts": "co_n"}
+
+
+def first_to(config: dict, rnd: str) -> int:
+    for r in config["tournament"]["rounds"]:
+        if r["key"] == rnd:
+            return r["best_of_sets"] // 2 + 1
+    return 3
+
+
+def empty_match(rnd: str, i: int) -> dict:
+    return {"id": f"{rnd}-{i + 1}", "round": rnd, "index": i, "p": [None, None], "score": [None, None],
+            "winner": None, "status": "tbd", "date": None, "time": None, "sets": None,
+            "stats": [{}, {}], "match_no": None}
+
+
+def build():
+    config = load_config()
+    players: dict[str, dict] = {}
+    by_id: dict[str, dict] = {}
+    matches: list[dict] = []
+    sources = {}
+
+    def player_id(p: dict | None) -> str | None:
+        if not p:
+            return None
+        pid = slugify(p["name"])
+        # Same player under a slightly different spelling: reuse the first id.
+        if pid not in players:
+            for oid, op in players.items():
+                if names_match(op["name"], p["name"]) and op.get("country", "") in ("", p.get("country", ""), None):
+                    pid = oid
+                    break
+        cur = players.setdefault(pid, {"id": pid, "name": p["name"], "country": "", "seed": None, "wiki": ""})
+        for k in ("country", "seed", "wiki"):
+            if p.get(k) and not cur.get(k):
+                cur[k] = p[k]
+        return pid
+
+    # ------------------------------------------------ Wikipedia: the skeleton
+    wiki_on = source_enabled(config, "wikipedia")
+    wiki = read_json(DATA / "wiki" / "tournament.json") if wiki_on else None
+    sources["wikipedia"] = {"enabled": wiki_on, "fetched_at": (wiki or {}).get("fetched_at"),
+                            "url": (wiki or {}).get("url"), "article": (wiki or {}).get("article")}
+    for rnd in ROUND_KEYS:
+        for i in range(ROUND_SIZES[rnd]):
+            m = empty_match(rnd, i)
+            matches.append(m)
+            by_id[m["id"]] = m
+    if wiki:
+        for wm in wiki["matches"]:
+            m = by_id.get(wm["id"])
+            if not m:
+                continue
+            m["p"] = [player_id(p) for p in wm["p"]]
+            m["score"] = wm.get("score") or [None, None]
+            m["sets"] = wm.get("sets")
+            m["date"], m["time"], m["match_no"] = wm.get("date"), wm.get("time"), wm.get("match_no")
+            for side in (0, 1):
+                p = wm["p"][side]
+                if p and p.get("avg") is not None:
+                    m["stats"][side]["avg"] = p["avg"]
+            m["_bold"] = [bool(p and p.get("bold")) for p in wm["p"]]
+            m["source"] = "wikipedia"
+
+    # ------------------------------------------------ Sportradar: stats on top
+    sr_on = source_enabled(config, "sportradar")
+    sr_days = sorted((DATA / "sportradar" / "daily").glob("*.json")) if sr_on else []
+    sr_meta = read_json(DATA / "sportradar" / "meta.json", {}) if sr_on else {}
+    sr_count = 0
+    sr_last = None
+    for f in sr_days:
+        day = read_json(f, {})
+        if day.get("fetched_at"):
+            sr_last = max(sr_last or "", day["fetched_at"])
+        for sm in day.get("matches", []):
+            comps = sm.get("competitors", [])
+            if len(comps) != 2:
+                continue
+            target, flip = find_match(matches, players, comps[0]["name"], comps[1]["name"], SR_ROUNDS.get(sm.get("round") or ""))
+            if target is None:
+                rnd = SR_ROUNDS.get(sm.get("round") or "")
+                if not rnd:
+                    continue
+                target = place_sr_match(matches, by_id, players, rnd, comps, player_id)
+                flip = False
+                if target is None:
+                    continue
+            sr_count += 1
+            sides = [comps[1], comps[0]] if flip else comps
+            for side in (0, 1):
+                if target["p"][side] is None:
+                    target["p"][side] = player_id({"name": display_name(sides[side]["name"]),
+                                                   "country": sides[side].get("country_code") or ""})
+                st = {SR_STATS[k]: v for k, v in (sides[side].get("stats") or {}).items() if k in SR_STATS}
+                target["stats"][side].update({k: v for k, v in st.items() if v is not None})
+            hs, as_ = sm.get("home_score"), sm.get("away_score")
+            if hs is not None and as_ is not None:
+                sc = [as_, hs] if flip else [hs, as_]
+                if sm.get("status") in ("closed", "ended", "live") or target["score"][0] is None:
+                    target["score"] = sc
+            if sm.get("periods"):
+                target["sets"] = [list(reversed(p)) for p in sm["periods"]] if flip else sm["periods"]
+            if sm.get("start_time"):
+                t = dt.datetime.fromisoformat(sm["start_time"].replace("Z", "+00:00")).astimezone(UK)
+                target["date"] = target["date"] or t.date().isoformat()
+                target["time"] = target["time"] or t.strftime("%H:%M")
+            target["sr_status"] = sm.get("status")
+            if sm.get("winner_id"):
+                target["sr_winner"] = 1 if (sm["winner_id"] == sides[1]["id"]) else 0
+            target["source"] = "sportradar" if target.get("source") != "wikipedia" else "wikipedia+sportradar"
+    sources["sportradar"] = {"enabled": sr_on, "active": sr_count > 0, "fetched_at": sr_last,
+                             "matches": sr_count, "requests_last_30_days": (sr_meta or {}).get("requests_last_30_days")}
+
+    # ------------------------------------------------ winners, propagation, status
+    today = now_utc().astimezone(UK).date().isoformat()
+    for ri, rnd in enumerate(ROUND_KEYS):
+        need = first_to(config, rnd)
+        for i in range(ROUND_SIZES[rnd]):
+            m = by_id[f"{rnd}-{i + 1}"]
+            if ri > 0:
+                prev = ROUND_KEYS[ri - 1]
+                for side in (0, 1):
+                    feeder = by_id[f"{prev}-{2 * i + side + 1}"]
+                    if m["p"][side] is None and feeder["winner"] is not None:
+                        m["p"][side] = feeder["p"][feeder["winner"]]
+            a, b = m["score"]
+            winner = None
+            if m.get("sr_winner") is not None and m.get("sr_status") in ("closed", "ended"):
+                winner = m["sr_winner"]
+            elif a == "w/o":
+                winner = 0
+            elif isinstance(a, int) and isinstance(b, int) and max(a, b) >= need and a != b:
+                winner = 0 if a > b else 1
+            elif m.get("_bold") and sum(m["_bold"]) == 1 and (a is not None or b is not None):
+                winner = m["_bold"].index(True)
+            m["winner"] = winner if m["p"][0] and m["p"][1] else None
+            if m["winner"] is not None:
+                m["status"] = "done"
+            elif m.get("sr_status") == "live" or (isinstance(a, int) and isinstance(b, int) and (a or b)):
+                m["status"] = "live"
+            elif m["p"][0] and m["p"][1]:
+                m["status"] = "scheduled"
+            m.pop("_bold", None); m.pop("sr_winner", None)
+
+    # ------------------------------------------------ tournament totals per player
+    for p in players.values():
+        p.update({"played": 0, "won": 0, "legs_for": 0, "legs_against": 0, "sets_for": 0, "sets_against": 0,
+                  "eliminated_in": None, "status": "in"})
+    for m in matches:
+        if m["status"] != "done":
+            continue
+        for side in (0, 1):
+            pid = m["p"][side]
+            p = players[pid]
+            p["played"] += 1
+            if m["winner"] == side:
+                p["won"] += 1
+            else:
+                p["eliminated_in"] = m["round"]
+                p["status"] = "out"
+            if isinstance(m["score"][side], int):
+                p["sets_for"] += m["score"][side]
+                p["sets_against"] += m["score"][1 - side] or 0
+            for s in m["sets"] or []:
+                if isinstance(s[side], int) and isinstance(s[1 - side], int):
+                    p["legs_for"] += s[side]; p["legs_against"] += s[1 - side]
+    final = by_id["F-1"]
+    if final["status"] == "done":
+        players[final["p"][final["winner"]]]["status"] = "champion"
+
+    wiki_profiles = (read_json(DATA / "wiki" / "players.json", {}) or {}).get("players", {}) if wiki_on else {}
+    profiles = {}
+    for pid in players:
+        prof = wiki_profiles.get(pid)
+        if prof is None:
+            # Ids can differ when spellings drift; fall back to a name match.
+            for k, v in wiki_profiles.items():
+                if names_match(k.replace("-", " "), players[pid]["name"]):
+                    prof = v
+                    break
+        if prof:
+            profiles[pid] = prof
+
+    played = [m for m in matches if m["status"] == "done"]
+    current_round = next((r for r in ROUND_KEYS if any(m["status"] != "done" for m in matches if m["round"] == r)), "F")
+    site = {
+        "generated_at": iso(now_utc()),
+        "today_uk": today,
+        "tournament": config["tournament"],
+        "sources": sources,
+        "bracket_order_reliable": bool(wiki and wiki.get("bracket_order_reliable")),
+        "current_round": current_round,
+        "matches_played": len(played),
+        "players": players,
+        "matches": [{k: v for k, v in m.items() if v not in (None, [], {}) or k in ("p", "winner", "score")}
+                    for m in matches],
+    }
+    changed = write_json(DATA / "site.json", strip_volatile_compare(site), compact=True)
+    write_json(DATA / "profiles.json", profiles, compact=True)
+    print(f"build: {len(players)} players, {len(played)} matches finished, current round {current_round}"
+          f"{' (site.json updated)' if changed else ''}")
+
+
+def strip_volatile_compare(site: dict) -> dict:
+    """Keep generated_at stable when nothing else changed, so runs without news make no commit."""
+    old = read_json(DATA / "site.json")
+    if old:
+        a = {k: v for k, v in old.items() if k not in ("generated_at", "today_uk")}
+        b = {k: v for k, v in site.items() if k not in ("generated_at", "today_uk")}
+        if a == b and old.get("today_uk") == site["today_uk"]:
+            return old
+    return site
+
+
+def display_name(sr_name: str) -> str:
+    if "," in sr_name:
+        last, _, first = sr_name.partition(",")
+        return f"{first.strip()} {last.strip()}"
+    return sr_name
+
+
+def find_match(matches, players, n1, n2, rnd):
+    for m in matches:
+        if rnd and m["round"] != rnd:
+            continue
+        if not (m["p"][0] and m["p"][1]):
+            continue
+        a, b = players[m["p"][0]]["name"], players[m["p"][1]]["name"]
+        if names_match(a, n1) and names_match(b, n2):
+            return m, False
+        if names_match(a, n2) and names_match(b, n1):
+            return m, True
+    return None, False
+
+
+def place_sr_match(matches, by_id, players, rnd, comps, player_id):
+    """Without a Wikipedia draw: R1 matches fill the first free slot; later rounds go where a player's last win leads."""
+    ri = ROUND_KEYS.index(rnd)
+    if ri == 0:
+        for i in range(ROUND_SIZES[rnd]):
+            m = by_id[f"R1-{i + 1}"]
+            if m["p"] == [None, None]:
+                return m
+        return None
+    names = [display_name(c["name"]) for c in comps]
+    prev = ROUND_KEYS[ri - 1]
+    for i in range(ROUND_SIZES[rnd]):
+        m = by_id[f"{rnd}-{i + 1}"]
+        feeders = [by_id[f"{prev}-{2 * i + 1}"], by_id[f"{prev}-{2 * i + 2}"]]
+        fnames = [[players[x]["name"] for x in f["p"] if x] for f in feeders]
+        if any(names_match(names[0], x) for x in fnames[0]) or any(names_match(names[1], x) for x in fnames[1]):
+            return m if m["p"] == [None, None] else None
+    for i in range(ROUND_SIZES[rnd]):
+        m = by_id[f"{rnd}-{i + 1}"]
+        if m["p"] == [None, None]:
+            return m
+    return None
+
+
+if __name__ == "__main__":
+    build()

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDC World Darts Championship 2026/27 dashboard</title>
+  <meta name="description" content="Unofficial fan dashboard for the 2026/27 PDC World Darts Championship: results, bracket, stats, player profiles and a bracket predictor.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23111'/><circle cx='50' cy='50' r='34' fill='%23e8e2cf'/><circle cx='50' cy='50' r='22' fill='%23c8102e'/><circle cx='50' cy='50' r='10' fill='%23138a3a'/><circle cx='50' cy='50' r='4' fill='%23c8102e'/></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="board" aria-hidden="true"></span>
+      <div>
+        <h1>World Darts Championship <span class="season">2026/27</span></h1>
+        <p class="sub">Alexandra Palace · 11 Dec – 3 Jan · unofficial fan dashboard</p>
+      </div>
+    </div>
+    <dl class="topbar" id="topbar" aria-label="Tournament so far"></dl>
+  </header>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/today" data-view="today">Today</a>
+    <a href="#/bracket" data-view="bracket">Bracket</a>
+    <a href="#/leaders" data-view="leaders">Leaderboards</a>
+    <a href="#/players" data-view="players">Players</a>
+    <a href="#/trends" data-view="trends">Trends</a>
+    <a href="#/predict" data-view="predict">Predictor</a>
+  </nav>
+  <main id="view" tabindex="-1"><p class="loading">Loading the latest results…</p></main>
+  <div id="modal" class="modal" hidden></div>
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+  <footer class="site-footer" id="footer"></footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
