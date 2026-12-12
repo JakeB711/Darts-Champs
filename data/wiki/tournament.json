@@ -1,0 +1,2797 @@
+{
+ "fetched_at": "2026-12-12T14:53:41Z",
+ "source": "wikipedia",
+ "article": "2027 PDC World Darts Championship",
+ "revid": 1391126993,
+ "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+ "licence": "CC BY-SA 4.0",
+ "matches": [
+  {
+   "id": "R1-1",
+   "round": "R1",
+   "index": 0,
+   "p": [
+    {
+     "name": "Luke Littler",
+     "wiki": "Luke Littler",
+     "country": "",
+     "seed": 1,
+     "avg": 102.1,
+     "bold": false
+    },
+    {
+     "name": "Christian Kist",
+     "wiki": "Christian Kist",
+     "country": "",
+     "seed": null,
+     "avg": 91.75,
+     "bold": false
+    }
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 3
+  },
+  {
+   "id": "R1-2",
+   "round": "R1",
+   "index": 1,
+   "p": [
+    {
+     "name": "Maik Kuivenhoven",
+     "wiki": "Maik Kuivenhoven",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Adam Sevada",
+     "wiki": "Adam Sevada",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 9
+  },
+  {
+   "id": "R1-3",
+   "round": "R1",
+   "index": 2,
+   "p": [
+    {
+     "name": "Joe Cullen",
+     "wiki": "Joe Cullen (darts player)",
+     "country": "",
+     "seed": 32,
+     "avg": 96.96,
+     "bold": false
+    },
+    {
+     "name": "Tommy Morris",
+     "wiki": "Tommy Morris",
+     "country": "",
+     "seed": null,
+     "avg": 91.54,
+     "bold": false
+    }
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 1
+  },
+  {
+   "id": "R1-4",
+   "round": "R1",
+   "index": 3,
+   "p": [
+    {
+     "name": "Scott Williams",
+     "wiki": "Scott Williams (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": 93.59,
+     "bold": false
+    },
+    {
+     "name": "Jeffrey de Zwaan",
+     "wiki": "Jeffrey de Zwaan",
+     "country": "",
+     "seed": null,
+     "avg": 85.27,
+     "bold": false
+    }
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 5
+  },
+  {
+   "id": "R1-5",
+   "round": "R1",
+   "index": 4,
+   "p": [
+    {
+     "name": "Chris Dobey",
+     "wiki": "Chris Dobey",
+     "country": "",
+     "seed": 16,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Cor Dekker",
+     "wiki": "Cor Dekker",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 16
+  },
+  {
+   "id": "R1-6",
+   "round": "R1",
+   "index": 5,
+   "p": [
+    {
+     "name": "Ian White",
+     "wiki": "Ian White (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Kam Weng Cheng",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 13
+  },
+  {
+   "id": "R1-7",
+   "round": "R1",
+   "index": 6,
+   "p": [
+    {
+     "name": "Kevin Doets",
+     "wiki": "",
+     "country": "",
+     "seed": 17,
+     "avg": null,
+     "bold": false
+    },
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R1-8",
+   "round": "R1",
+   "index": 7,
+   "p": [
+    {
+     "name": "Connor Scutt",
+     "wiki": "Connor Scutt",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Carl Wilson",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 14
+  },
+  {
+   "id": "R1-9",
+   "round": "R1",
+   "index": 8,
+   "p": [
+    {
+     "name": "James Wade",
+     "wiki": "James Wade",
+     "country": "",
+     "seed": 8,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Beau Greaves",
+     "wiki": "Beau Greaves",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 11
+  },
+  {
+   "id": "R1-10",
+   "round": "R1",
+   "index": 9,
+   "p": [
+    {
+     "name": "Gabriel Clemens",
+     "wiki": "Gabriel Clemens",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Mal Cuming",
+     "wiki": "Mal Cuming",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 12
+  },
+  {
+   "id": "R1-11",
+   "round": "R1",
+   "index": 10,
+   "p": [
+    {
+     "name": "Cameron Menzies",
+     "wiki": "Cameron Menzies",
+     "country": "",
+     "seed": 25,
+     "avg": 88.57,
+     "bold": false
+    },
+    {
+     "name": "Jack Drayton",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": 89.84,
+     "bold": false
+    }
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 6
+  },
+  {
+   "id": "R1-12",
+   "round": "R1",
+   "index": 11,
+   "p": [
+    {
+     "name": "Jeffrey de Graaf",
+     "wiki": "Jeffrey de Graaf",
+     "country": "",
+     "seed": null,
+     "avg": 94.98,
+     "bold": false
+    },
+    {
+     "name": "David Fidler",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": 86.31,
+     "bold": false
+    }
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 4
+  },
+  {
+   "id": "R1-13",
+   "round": "R1",
+   "index": 12,
+   "p": [
+    {
+     "name": "Nathan Aspinall",
+     "wiki": "Nathan Aspinall",
+     "country": "",
+     "seed": 9,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jimmy van Schie",
+     "wiki": "Jimmy van Schie",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 63
+  },
+  {
+   "id": "R1-14",
+   "round": "R1",
+   "index": 13,
+   "p": [
+    {
+     "name": "Callan Rydz",
+     "wiki": "Callan Rydz",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Kaya Baysal",
+     "wiki": "Kaya Baysal",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 7
+  },
+  {
+   "id": "R1-15",
+   "round": "R1",
+   "index": 14,
+   "p": [
+    {
+     "name": "Rob Cross",
+     "wiki": "Rob Cross",
+     "country": "",
+     "seed": 24,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Derek Coulson",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 22
+  },
+  {
+   "id": "R1-16",
+   "round": "R1",
+   "index": 15,
+   "p": [
+    {
+     "name": "Ricardo Pietreczko",
+     "wiki": "Ricardo Pietreczko",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Daniel Klose",
+     "wiki": "Daniel Klose",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 62
+  },
+  {
+   "id": "R1-17",
+   "round": "R1",
+   "index": 16,
+   "p": [
+    {
+     "name": "Luke Humphries",
+     "wiki": "Luke Humphries",
+     "country": "",
+     "seed": 4,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Owen Bates",
+     "wiki": "Owen Bates",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 39
+  },
+  {
+   "id": "R1-18",
+   "round": "R1",
+   "index": 17,
+   "p": [
+    {
+     "name": "Bradley Brooks",
+     "wiki": "Bradley Brooks",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Paul Krohne",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 45
+  },
+  {
+   "id": "R1-19",
+   "round": "R1",
+   "index": 18,
+   "p": [
+    {
+     "name": "William O’Connor",
+     "wiki": "William O'Connor (darts player)",
+     "country": "",
+     "seed": 29,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Lihao Wen",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 56
+  },
+  {
+   "id": "R1-20",
+   "round": "R1",
+   "index": 19,
+   "p": [
+    {
+     "name": "Ritchie Edhouse",
+     "wiki": "Ritchie Edhouse",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Darius Labanauskas",
+     "wiki": "Darius Labanauskas",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 42
+  },
+  {
+   "id": "R1-21",
+   "round": "R1",
+   "index": 20,
+   "p": [
+    {
+     "name": "Josh Rock",
+     "wiki": "Josh Rock",
+     "country": "",
+     "seed": 13,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Adam Gawlas",
+     "wiki": "Adam Gawlas",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 36
+  },
+  {
+   "id": "R1-22",
+   "round": "R1",
+   "index": 21,
+   "p": [
+    {
+     "name": "James Hurrell",
+     "wiki": "James Hurrell",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Charlie Manby",
+     "wiki": "Charlie Manby",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 30
+  },
+  {
+   "id": "R1-23",
+   "round": "R1",
+   "index": 22,
+   "p": [
+    {
+     "name": "Jermaine Wattimena",
+     "wiki": "Jermaine Wattimena",
+     "country": "",
+     "seed": 20,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jesus Salate",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 46
+  },
+  {
+   "id": "R1-24",
+   "round": "R1",
+   "index": 23,
+   "p": [
+    {
+     "name": "Ricky Evans",
+     "wiki": "Ricky Evans (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Darryl Pilgrim",
+     "wiki": "Darryl Pilgrim",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 48
+  },
+  {
+   "id": "R1-25",
+   "round": "R1",
+   "index": 24,
+   "p": [
+    {
+     "name": "Jonny Clayton",
+     "wiki": "Jonny Clayton",
+     "country": "",
+     "seed": 5,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Joe Hunt",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 31
+  },
+  {
+   "id": "R1-26",
+   "round": "R1",
+   "index": 25,
+   "p": [
+    {
+     "name": "Cristo Reyes",
+     "wiki": "Cristo Reyes",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Archie Self",
+     "wiki": "Archie Self",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 29
+  },
+  {
+   "id": "R1-27",
+   "round": "R1",
+   "index": 26,
+   "p": [
+    {
+     "name": "Andrew Gilding",
+     "wiki": "Andrew Gilding",
+     "country": "",
+     "seed": 28,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Lok Yin Lee",
+     "wiki": "Lok Yin Lee",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 15
+  },
+  {
+   "id": "R1-28",
+   "round": "R1",
+   "index": 27,
+   "p": [
+    {
+     "name": "Kim Huybrechts",
+     "wiki": "Kim Huybrechts",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Haruki Muramatsu",
+     "wiki": "Haruki Muramatsu",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 21
+  },
+  {
+   "id": "R1-29",
+   "round": "R1",
+   "index": 28,
+   "p": [
+    {
+     "name": "Martin Schindler",
+     "wiki": "Martin Schindler",
+     "country": "",
+     "seed": 12,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Mario Vandenbogaerde",
+     "wiki": "Mario Vandenbogaerde",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 52
+  },
+  {
+   "id": "R1-30",
+   "round": "R1",
+   "index": 29,
+   "p": [
+    {
+     "name": "Karel Sedlacek",
+     "wiki": "Karel Sedláček",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "David Munyua",
+     "wiki": "David Munyua",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 37
+  },
+  {
+   "id": "R1-31",
+   "round": "R1",
+   "index": 30,
+   "p": [
+    {
+     "name": "Krzysztof Ratajski",
+     "wiki": "Krzysztof Ratajski",
+     "country": "",
+     "seed": 21,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jim Long",
+     "wiki": "Jim Long (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 59
+  },
+  {
+   "id": "R1-32",
+   "round": "R1",
+   "index": 31,
+   "p": [
+    {
+     "name": "Sebastian Bialecki",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Christian Perez",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R1-33",
+   "round": "R1",
+   "index": 32,
+   "p": [
+    {
+     "name": "Gian van Veen",
+     "wiki": "Gian van Veen",
+     "country": "",
+     "seed": 2,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Fred Krueger",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 19
+  },
+  {
+   "id": "R1-34",
+   "round": "R1",
+   "index": 33,
+   "p": [
+    {
+     "name": "Peter Wright",
+     "wiki": "Peter Wright (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Henry Coates",
+     "wiki": "Henry Coates",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 51
+  },
+  {
+   "id": "R1-35",
+   "round": "R1",
+   "index": 34,
+   "p": [
+    {
+     "name": "Daryl Gurney",
+     "wiki": "Daryl Gurney",
+     "country": "",
+     "seed": 31,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Andras Borbely",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 26
+  },
+  {
+   "id": "R1-36",
+   "round": "R1",
+   "index": 35,
+   "p": [
+    {
+     "name": "Mensur Suljovic",
+     "wiki": "Mensur Suljović",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Stef Kosters",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 41
+  },
+  {
+   "id": "R1-37",
+   "round": "R1",
+   "index": 36,
+   "p": [
+    {
+     "name": "Danny Noppert",
+     "wiki": "Danny Noppert",
+     "country": "",
+     "seed": 15,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Brayden Hall",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 60
+  },
+  {
+   "id": "R1-38",
+   "round": "R1",
+   "index": 37,
+   "p": [
+    {
+     "name": "Justin Hood",
+     "wiki": "Justin Hood (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Daniel Larsson",
+     "wiki": "Daniel Larsson (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 25
+  },
+  {
+   "id": "R1-39",
+   "round": "R1",
+   "index": 38,
+   "p": [
+    {
+     "name": "Gary Anderson",
+     "wiki": "Gary Anderson (darts player)",
+     "country": "",
+     "seed": 18,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jurjen van der Velde",
+     "wiki": "Jurjen van der Velde",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 20
+  },
+  {
+   "id": "R1-40",
+   "round": "R1",
+   "index": 39,
+   "p": [
+    {
+     "name": "Michael Smith",
+     "wiki": "Michael Smith (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Brody Klinge",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 24
+  },
+  {
+   "id": "R1-41",
+   "round": "R1",
+   "index": 40,
+   "p": [
+    {
+     "name": "Ross Smith",
+     "wiki": "Ross Smith (darts player)",
+     "country": "",
+     "seed": 7,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Rusty-Jake Rodriguez",
+     "wiki": "Rusty-Jake Rodriguez",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 23
+  },
+  {
+   "id": "R1-42",
+   "round": "R1",
+   "index": 41,
+   "p": [
+    {
+     "name": "Rob Owen",
+     "wiki": "Rob Owen (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "David Cameron",
+     "wiki": "David Cameron (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 34
+  },
+  {
+   "id": "R1-43",
+   "round": "R1",
+   "index": 42,
+   "p": [
+    {
+     "name": "Niels Zonneveld",
+     "wiki": "Niels Zonneveld",
+     "country": "",
+     "seed": 26,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Gary Mawson",
+     "wiki": "Gary Mawson",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 10
+  },
+  {
+   "id": "R1-44",
+   "round": "R1",
+   "index": 43,
+   "p": [
+    {
+     "name": "Madars Razma",
+     "wiki": "Madars Razma",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Paolo Nebrida",
+     "wiki": "Paolo Nebrida",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 17
+  },
+  {
+   "id": "R1-45",
+   "round": "R1",
+   "index": 44,
+   "p": [
+    {
+     "name": "Stephen Bunting",
+     "wiki": "Stephen Bunting",
+     "country": "",
+     "seed": 10,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Motomu Sakai",
+     "wiki": "Motomu Sakai",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 44
+  },
+  {
+   "id": "R1-46",
+   "round": "R1",
+   "index": 45,
+   "p": [
+    {
+     "name": "Lukas Wenig",
+     "wiki": "Lukas Wenig",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Vicky Pruim",
+     "wiki": "Vicky Pruim",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 18
+  },
+  {
+   "id": "R1-47",
+   "round": "R1",
+   "index": 46,
+   "p": [
+    {
+     "name": "Dirk van Duijvenbode",
+     "wiki": "Dirk van Duijvenbode",
+     "country": "",
+     "seed": 23,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Rudie van Staden",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 43
+  },
+  {
+   "id": "R1-48",
+   "round": "R1",
+   "index": 47,
+   "p": [
+    {
+     "name": "Raymond van Barneveld",
+     "wiki": "Raymond van Barneveld",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Gemma Hayter",
+     "wiki": "Gemma Hayter (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 38
+  },
+  {
+   "id": "R1-49",
+   "round": "R1",
+   "index": 48,
+   "p": [
+    {
+     "name": "Gerwyn Price",
+     "wiki": "Gerwyn Price",
+     "country": "",
+     "seed": 3,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Raymond Smith",
+     "wiki": "Raymond Smith (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 47
+  },
+  {
+   "id": "R1-50",
+   "round": "R1",
+   "index": 49,
+   "p": [
+    {
+     "name": "Alan Soutar",
+     "wiki": "Alan Soutar",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Alexander Merkx",
+     "wiki": "Alexander Merkx",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 27
+  },
+  {
+   "id": "R1-51",
+   "round": "R1",
+   "index": 50,
+   "p": [
+    {
+     "name": "Niko Springer",
+     "wiki": "Niko Springer",
+     "country": "",
+     "seed": 30,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Tom Bissell",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 40
+  },
+  {
+   "id": "R1-52",
+   "round": "R1",
+   "index": 51,
+   "p": [
+    {
+     "name": "Brendan Dolan",
+     "wiki": "Brendan Dolan",
+     "country": "IRL",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Ryuta Arihara",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 49
+  },
+  {
+   "id": "R1-53",
+   "round": "R1",
+   "index": 52,
+   "p": [
+    {
+     "name": "Ryan Searle",
+     "wiki": "Ryan Searle (darts player)",
+     "country": "",
+     "seed": 14,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Tom Sykes",
+     "wiki": "Tom Sykes (darts player)",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 28
+  },
+  {
+   "id": "R1-54",
+   "round": "R1",
+   "index": 53,
+   "p": [
+    {
+     "name": "Mickey Mansell",
+     "wiki": "Mickey Mansell",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Cam Crabtree",
+     "wiki": "Cam Crabtree",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 53
+  },
+  {
+   "id": "R1-55",
+   "round": "R1",
+   "index": 54,
+   "p": [
+    {
+     "name": "Luke Woodhouse",
+     "wiki": "Luke Woodhouse",
+     "country": "",
+     "seed": 19,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Ben Robb",
+     "wiki": "Ben Robb",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 64
+  },
+  {
+   "id": "R1-56",
+   "round": "R1",
+   "index": 55,
+   "p": [
+    {
+     "name": "Richard Veenstra",
+     "wiki": "Richard Veenstra",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Man Lok Leung",
+     "wiki": "Man Lok Leung",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 57
+  },
+  {
+   "id": "R1-57",
+   "round": "R1",
+   "index": 56,
+   "p": [
+    {
+     "name": "Michael van Gerwen",
+     "wiki": "Michael van Gerwen",
+     "country": "",
+     "seed": 6,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jose Marques",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 55
+  },
+  {
+   "id": "R1-58",
+   "round": "R1",
+   "index": 57,
+   "p": [
+    {
+     "name": "Keane Barry",
+     "wiki": "Keane Barry",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Fallon Sherrock",
+     "wiki": "Fallon Sherrock",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 54
+  },
+  {
+   "id": "R1-59",
+   "round": "R1",
+   "index": 58,
+   "p": [
+    {
+     "name": "Ryan Joyce",
+     "wiki": "Ryan Joyce",
+     "country": "",
+     "seed": 27,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Leon Weber",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 50
+  },
+  {
+   "id": "R1-60",
+   "round": "R1",
+   "index": 59,
+   "p": [
+    {
+     "name": "Mike De Decker",
+     "wiki": "Mike De Decker",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Nitin Kumar",
+     "wiki": "Nitin Kumar",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 61
+  },
+  {
+   "id": "R1-61",
+   "round": "R1",
+   "index": 60,
+   "p": [
+    {
+     "name": "Wessel Nijman",
+     "wiki": "Wessel Nijman",
+     "country": "",
+     "seed": 11,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jamai van den Herik",
+     "wiki": "Jamai van den Herik",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 8
+  },
+  {
+   "id": "R1-62",
+   "round": "R1",
+   "index": 61,
+   "p": [
+    {
+     "name": "Max Hopp",
+     "wiki": "Max Hopp",
+     "country": "",
+     "seed": null,
+     "avg": 97.73,
+     "bold": false
+    },
+    {
+     "name": "Greg Ritchie",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": 93.94,
+     "bold": false
+    }
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "sets": null,
+   "date": "2026-12-11",
+   "match_no": 2
+  },
+  {
+   "id": "R1-63",
+   "round": "R1",
+   "index": 62,
+   "p": [
+    {
+     "name": "Damon Heta",
+     "wiki": "Damon Heta",
+     "country": "",
+     "seed": 22,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Anton Ostlund",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 32
+  },
+  {
+   "id": "R1-64",
+   "round": "R1",
+   "index": 63,
+   "p": [
+    {
+     "name": "Dave Chisnall",
+     "wiki": "Dave Chisnall",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Lisa Ashton",
+     "wiki": "Lisa Ashton",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null,
+   "match_no": 58
+  },
+  {
+   "id": "R2-1",
+   "round": "R2",
+   "index": 0,
+   "p": [
+    {
+     "name": "Luke Littler",
+     "wiki": "",
+     "country": "",
+     "seed": 1,
+     "avg": null,
+     "bold": false
+    },
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-2",
+   "round": "R2",
+   "index": 1,
+   "p": [
+    {
+     "name": "Joe Cullen",
+     "wiki": "",
+     "country": "",
+     "seed": 32,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Scott Williams",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-3",
+   "round": "R2",
+   "index": 2,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-4",
+   "round": "R2",
+   "index": 3,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-5",
+   "round": "R2",
+   "index": 4,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-6",
+   "round": "R2",
+   "index": 5,
+   "p": [
+    {
+     "name": "Jack Drayton",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jeffrey de Graaf",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-7",
+   "round": "R2",
+   "index": 6,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-8",
+   "round": "R2",
+   "index": 7,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-9",
+   "round": "R2",
+   "index": 8,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-10",
+   "round": "R2",
+   "index": 9,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-11",
+   "round": "R2",
+   "index": 10,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-12",
+   "round": "R2",
+   "index": 11,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-13",
+   "round": "R2",
+   "index": 12,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-14",
+   "round": "R2",
+   "index": 13,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-15",
+   "round": "R2",
+   "index": 14,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-16",
+   "round": "R2",
+   "index": 15,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-17",
+   "round": "R2",
+   "index": 16,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-18",
+   "round": "R2",
+   "index": 17,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-19",
+   "round": "R2",
+   "index": 18,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-20",
+   "round": "R2",
+   "index": 19,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-21",
+   "round": "R2",
+   "index": 20,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-22",
+   "round": "R2",
+   "index": 21,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-23",
+   "round": "R2",
+   "index": 22,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-24",
+   "round": "R2",
+   "index": 23,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-25",
+   "round": "R2",
+   "index": 24,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-26",
+   "round": "R2",
+   "index": 25,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-27",
+   "round": "R2",
+   "index": 26,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-28",
+   "round": "R2",
+   "index": 27,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-29",
+   "round": "R2",
+   "index": 28,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-30",
+   "round": "R2",
+   "index": 29,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-31",
+   "round": "R2",
+   "index": 30,
+   "p": [
+    null,
+    {
+     "name": "Max Hopp",
+     "wiki": "",
+     "country": "",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R2-32",
+   "round": "R2",
+   "index": 31,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-1",
+   "round": "R3",
+   "index": 0,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-2",
+   "round": "R3",
+   "index": 1,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-3",
+   "round": "R3",
+   "index": 2,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-4",
+   "round": "R3",
+   "index": 3,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-5",
+   "round": "R3",
+   "index": 4,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-6",
+   "round": "R3",
+   "index": 5,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-7",
+   "round": "R3",
+   "index": 6,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-8",
+   "round": "R3",
+   "index": 7,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-9",
+   "round": "R3",
+   "index": 8,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-10",
+   "round": "R3",
+   "index": 9,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-11",
+   "round": "R3",
+   "index": 10,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-12",
+   "round": "R3",
+   "index": 11,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-13",
+   "round": "R3",
+   "index": 12,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-14",
+   "round": "R3",
+   "index": 13,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-15",
+   "round": "R3",
+   "index": 14,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R3-16",
+   "round": "R3",
+   "index": 15,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-1",
+   "round": "R4",
+   "index": 0,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-2",
+   "round": "R4",
+   "index": 1,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-3",
+   "round": "R4",
+   "index": 2,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-4",
+   "round": "R4",
+   "index": 3,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-5",
+   "round": "R4",
+   "index": 4,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-6",
+   "round": "R4",
+   "index": 5,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-7",
+   "round": "R4",
+   "index": 6,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "R4-8",
+   "round": "R4",
+   "index": 7,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "QF-1",
+   "round": "QF",
+   "index": 0,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "QF-2",
+   "round": "QF",
+   "index": 1,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "QF-3",
+   "round": "QF",
+   "index": 2,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "QF-4",
+   "round": "QF",
+   "index": 3,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "SF-1",
+   "round": "SF",
+   "index": 0,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "SF-2",
+   "round": "SF",
+   "index": 1,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  },
+  {
+   "id": "F-1",
+   "round": "F",
+   "index": 0,
+   "p": [
+    null,
+    null
+   ],
+   "score": [
+    null,
+    null
+   ],
+   "sets": null
+  }
+ ],
+ "bracket_order_reliable": true,
+ "notes": [],
+ "bracket_blocks": 9,
+ "table_matches": 64
+}
