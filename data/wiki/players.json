@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:23:51Z",
+ "fetched_at": "2026-12-12T22:32:33Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2166,7 +2166,7 @@
   },
   "james-wade": {
    "wiki_title": "James Wade",
-   "revid": 1390983932,
+   "revid": 1391187538,
    "nickname": "\"The Machine\"",
    "birth_date": "1983-04-06",
    "birth_place": "Ash, Surrey, England",
@@ -2660,7 +2660,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1390984819,
+   "revid": 1391189974,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -2927,14 +2927,14 @@
   },
   "mal-cuming": {
    "wiki_title": "Mal Cuming",
-   "revid": 1390986121,
+   "revid": 1391190143,
    "nickname": "\"The Bull\"",
    "birth_date": "1976-01-23",
    "birth_place": "Melbourne, Australia",
    "hometown": "Perth, Australia",
    "darts": "23g Loxley Signature",
    "throws": "Right-handed",
-   "walk_on": "\"We Will Rock You\" by Queen",
+   "walk_on": "\"Working Class Man\" by Jimmy Barnes",
    "timeline": {
     "years": [
      "2023",
@@ -3135,7 +3135,7 @@
   },
   "jeffrey-de-graaf": {
    "wiki_title": "Jeffrey de Graaf",
-   "revid": 1391103576,
+   "revid": 1391190489,
    "birth_date": "1990-11-21",
    "birth_place": "Den Helder, Netherlands",
    "hometown": "Stockholm, Sweden",
@@ -3222,7 +3222,7 @@
        "DNQ",
        "QF",
        "2R",
-       ""
+       "2R"
       ]
      },
      {

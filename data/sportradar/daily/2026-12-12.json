@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "fetched_at": "2026-12-12T21:24:01Z",
+ "fetched_at": "2026-12-12T22:32:44Z",
  "matches": [
   {
    "id": "sr:sport_event:77222426",
@@ -309,7 +309,16 @@
      "country_code": null,
      "qualifier": "home",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 83.34,
+      "checkout_percentage": 30,
+      "checkouts": 3,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 120,
+      "scores_100s_plus": 11,
+      "scores_140s_plus": 9,
+      "scores_180s": 0
+     }
     },
     {
      "id": "sr:competitor:320253",
@@ -317,14 +326,23 @@
      "country_code": null,
      "qualifier": "away",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 94.81,
+      "checkout_percentage": 37.5,
+      "checkouts": 9,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 116,
+      "scores_100s_plus": 8,
+      "scores_140s_plus": 11,
+      "scores_180s": 6
+     }
     }
    ],
-   "status": "not_started",
-   "match_status": "not_started",
-   "home_score": null,
-   "away_score": null,
-   "winner_id": null,
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 0,
+   "away_score": 3,
+   "winner_id": "sr:competitor:320253",
    "periods": []
   },
   {
@@ -340,7 +358,16 @@
      "country_code": null,
      "qualifier": "home",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 110.33,
+      "checkout_percentage": 0,
+      "checkouts": 0,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 0,
+      "scores_100s_plus": 2,
+      "scores_140s_plus": 0,
+      "scores_180s": 0
+     }
     },
     {
      "id": "sr:competitor:519914",
@@ -348,13 +375,22 @@
      "country_code": null,
      "qualifier": "away",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 106.67,
+      "checkout_percentage": 0,
+      "checkouts": 0,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 0,
+      "scores_100s_plus": 2,
+      "scores_140s_plus": 0,
+      "scores_180s": 0
+     }
     }
    ],
-   "status": "not_started",
-   "match_status": "not_started",
-   "home_score": null,
-   "away_score": null,
+   "status": "live",
+   "match_status": "started",
+   "home_score": 0,
+   "away_score": 0,
    "winner_id": null,
    "periods": []
   }
