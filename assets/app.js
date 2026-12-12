@@ -62,6 +62,60 @@ function pname(pid, { link = true, seed = true, flagOn = true } = {}) {
 function stat(m, side, key) { return m.stats && m.stats[side] ? m.stats[side][key] : undefined; }
 const SR_ACTIVE = () => !!(state.site && state.site.sources.sportradar && state.site.sources.sportradar.enabled && state.site.sources.sportradar.active);
 
+/* ------------------------------------------------------------------ win probability
+   A simple model. Each player gets a rating on the 3-dart-average scale: a prior from their ranking,
+   pulled towards their averages at this tournament. The gap between ratings gives the chance of winning
+   a leg, and that is turned into sets and matches exactly. */
+const FIRST_TO = { R1: 3, R2: 3, R3: 4, R4: 4, QF: 5, SF: 6, F: 7 };
+function priorRating(pid) {
+  const p = player(pid) || {};
+  const r = p.rank || p.seed;
+  return r ? 99.5 - 2.4 * Math.log(r) : 86;
+}
+/* Rating using only matches played before `beforeId` (or all, if none given). */
+function rating(pid, beforeId) {
+  const cut = beforeId ? ORDER.indexOf(beforeId) : Infinity;
+  const avgs = [];
+  for (const m of allMatches()) {
+    if (m.status !== "done" || !m.p.includes(pid)) continue;
+    if (beforeId) {
+      const mm = M(beforeId);
+      if (ROUNDS.indexOf(m.round) >= ROUNDS.indexOf(mm.round) && ORDER.indexOf(m.id) >= cut) continue;
+      if (m.id === beforeId) continue;
+    }
+    const a = stat(m, m.p.indexOf(pid), "avg");
+    if (has(a)) avgs.push(a);
+  }
+  const prior = priorRating(pid);
+  return (prior * 2 + sum(avgs)) / (2 + avgs.length);
+}
+function race(k, p) { // chance of reaching k wins first, each point won with probability p
+  let total = 0, c = 1;
+  for (let j = 0; j < k; j++) {
+    if (j > 0) c = c * (k - 1 + j) / j;
+    total += c * Math.pow(p, k) * Math.pow(1 - p, j);
+  }
+  return total;
+}
+function winProb(a, b, round, beforeId) {
+  if (!a || !b) return null;
+  const pLeg = 1 / (1 + Math.exp(-(rating(a, beforeId) - rating(b, beforeId)) / 9));
+  const raw = race(FIRST_TO[round] || 3, race(3, pLeg));
+  // Sets aren't independent (form, nerves), so a pure race overstates favourites: keep a floor of upsets.
+  return 0.04 + 0.92 * raw;
+}
+const pct = v => `${Math.min(99, Math.max(1, Math.round(v * 100)))}%`;
+/* The finished match whose winner the model gave the lowest chance, on a given day. */
+function shockOf(day) {
+  let best = null;
+  for (const m of allMatches()) {
+    if (m.status !== "done" || m.date !== day) continue;
+    const pw = winProb(m.p[m.winner], m.p[1 - m.winner], m.round, m.id);
+    if (pw !== null && (!best || pw < best.p)) best = { m, p: pw };
+  }
+  return best && best.p < 0.45 ? best : null;
+}
+
 /* ------------------------------------------------------------------ prize money */
 const money = v => v >= 1e6 ? `£${(v / 1e6).toFixed(v % 1e6 ? 1 : 0)}m` : `£${Math.round(v / 1000)}k`;
 /* What a player has banked so far, and what one more win would make it. */
@@ -223,9 +277,15 @@ function matchCard(m) {
       <span>Checkout % <b>${fmt(stat(m, 0, "co_pct"), 0)}–${fmt(stat(m, 1, "co_pct"), 0)}</b></span>
       <span>High CO <b>${stat(m, 0, "co_hi") ?? "–"}–${stat(m, 1, "co_hi") ?? "–"}</b></span></div>`;
   }
+  let probLine = "";
+  if ((m.status === "scheduled" || m.status === "live") && m.p[0] && m.p[1]) {
+    const pa = winProb(m.p[0], m.p[1], m.round);
+    probLine = `<div class="prob" title="Chance of winning, from a simple model of ranking and averages at this tournament">
+      <span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>`;
+  }
   return `<article class="card" data-match="${m.id}">
     <div class="meta"><span>${ROUND_NAME[m.round]}${m.match_no ? ` · match ${m.match_no}` : ""}</span>${badge}</div>
-    ${row(0)}${row(1)}${statline}</article>`;
+    ${row(0)}${row(1)}${statline}${probLine}</article>`;
 }
 
 function renderToday(param) {
@@ -247,6 +307,9 @@ function renderToday(param) {
     (sessions[k2] = sessions[k2] || { title: key, list: [] }).list.push(m);
   }
   const playedToday = list.filter(m => m.status === "done").length;
+  const shock = shockOf(day);
+  const shockHtml = shock ? `<div class="shock" data-match="${shock.m.id}"><span class="badge shockb">Shock of the day</span>
+    <span>${pname(shock.m.p[shock.m.winner])} beat ${pname(shock.m.p[1 - shock.m.winner])} ${shock.m.score[shock.m.winner]}–${shock.m.score[1 - shock.m.winner]}. The model gave them a <b>${pct(shock.p)}</b> chance.</span></div>` : "";
   return `
     <div class="toolbar">
       <div class="day-nav">
@@ -256,8 +319,9 @@ function renderToday(param) {
       </div>
       <span class="note">${playedToday} of ${list.length} matches finished · updated ${esc(ago(state.site.generated_at))}</span>
     </div>
+    ${shockHtml}
     ${Object.values(sessions).map(s => `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(matchCard).join("")}</div>`).join("")}
-    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Click a match for its full stats.</p>`;
+    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from a simple model of ranking and averages at this tournament, so treat them as a guide. Click a match for its full stats.</p>`;
 }
 
 /* ------------------------------------------------------------------ Bracket (shared by the predictor) */
@@ -462,6 +526,126 @@ function renderPlayer(pid) {
         ${timeline}
       </div>
     </div>`;
+}
+
+/* ------------------------------------------------------------------ Head-to-head */
+function playerOptions() {
+  return Object.values(state.players).sort((a, b) => a.name.localeCompare(b.name)).map(p => `<option value="${esc(p.name)}"></option>`).join("");
+}
+function pidByName(name) {
+  const n = String(name || "").trim().toLowerCase();
+  const p = Object.values(state.players).find(x => x.name.toLowerCase() === n);
+  return p ? p.id : null;
+}
+function renderH2H(param) {
+  const [a0, b0] = (param || "").split("/");
+  const a = player(a0) ? a0 : null, b = player(b0) ? b0 : null;
+  const pick = (id, val) => `<input type="text" list="plist" id="${id}" value="${esc(val ? player(val).name : "")}" placeholder="Type a player's name" aria-label="Player">`;
+  let body = `<p class="empty">Pick two players to compare them.</p>`;
+  if (a && b) {
+    const ta = playerTotals()[a] || {}, tb = playerTotals()[b] || {};
+    const pa = winProb(a, b, "F");
+    const rows = [
+      ["Seed", player(a).seed, player(b).seed, "min"],
+      ["PDC ranking", player(a).rank, player(b).rank, "min"],
+      ["Matches won here", ta.won ?? 0, tb.won ?? 0, "max"],
+      ["Average here", ta.avg, tb.avg, "max", 2],
+      ["Best match average", ta.best, tb.best, "max", 2],
+      ...(SR_ACTIVE() ? [["180s", ta.has && ta.has.n180 ? ta.n180 : null, tb.has && tb.has.n180 ? tb.n180 : null, "max"],
+        ["Checkout %", ta.coPct, tb.coPct, "max", 1], ["Highest checkout", ta.coHi, tb.coHi, "max"]] : []),
+      ["Legs won–lost", ta.legsF !== undefined ? `${ta.legsF}–${ta.legsA}` : null, tb.legsF !== undefined ? `${tb.legsF}–${tb.legsA}` : null],
+      ["Prize money", (prize(a) || {}).banked, (prize(b) || {}).banked, "max", "£"],
+    ].map(([label, va, vb, better, d]) => {
+      const show = v => !has(v) ? "–" : d === "£" ? money(v) : typeof v === "number" ? fmt(v, d || 0) : esc(v);
+      let best = -1;
+      if (better && typeof va === "number" && typeof vb === "number" && va !== vb) best = (better === "max") === (va > vb) ? 0 : 1;
+      return `<tr><td class="${best === 0 ? "best" : ""}">${show(va)}</td><td>${label}</td><td class="${best === 1 ? "best" : ""}">${show(vb)}</td></tr>`;
+    }).join("");
+    const beaten = pid => allMatches().filter(m => m.status === "done" && m.p[m.winner] === pid).map(m => `${pname(m.p[1 - m.winner], { flagOn: false })} <span class="note">(${ROUND_SHORT[m.round]}, ${m.score[m.winner]}–${m.score[1 - m.winner]})</span>`);
+    const ba = beaten(a), bb = beaten(b);
+    const met = allMatches().find(m => m.p.includes(a) && m.p.includes(b));
+    body = `
+      <div class="mhead h2h-head">
+        <div class="pl">${pname(a)}</div><div class="big">v</div><div class="pl">${pname(b)}</div>
+      </div>
+      <div class="prob big-prob" title="If they met in a best-of-13 final"><span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>
+      <p class="note" style="text-align:center">Chance of winning if they met in the final, from the simple model.${met ? ` They ${met.status === "done" ? "met" : "are drawn to meet"} in the ${ROUND_NAME[met.round].toLowerCase()}.` : ""}</p>
+      <table class="cmp"><tbody>${rows}</tbody></table>
+      <div class="charts" style="margin-top:16px">
+        <div><h3>${esc(player(a).name)} has beaten</h3><p>${ba.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
+        <div><h3>${esc(player(b).name)} has beaten</h3><p>${bb.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
+      </div>`;
+  }
+  return `<h2>Head-to-head</h2><p class="lead">Compare any two players' numbers at this tournament.</p>
+    <datalist id="plist">${playerOptions()}</datalist>
+    <div class="toolbar">${pick("h2hA", a)}<span class="note">v</span>${pick("h2hB", b)}<button class="btn primary" id="h2hGo">Compare</button></div>
+    ${body}`;
+}
+
+/* ------------------------------------------------------------------ Records */
+function lineChart(series, { height = 240, yLabel = "" } = {}) {
+  const W = 560, H = height, pad = { l: 48, r: 90, t: 14, b: 30 };
+  const maxX = Math.max(...series.map(s => s.values.length), 2);
+  const maxY = Math.max(...series.flatMap(s => s.values), 1);
+  const ticks = niceTicks(0, maxY, 4); const top = ticks[ticks.length - 1];
+  const x = i => pad.l + (W - pad.l - pad.r) * i / (maxX - 1);
+  const y = v => pad.t + (H - pad.t - pad.b) * (1 - v / top);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(yLabel)}">`;
+  svg += `<g class="grid">${ticks.map(t => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}"/>`).join("")}</g>`;
+  svg += `<g class="axis">${ticks.map(t => `<text x="${pad.l - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}
+    <text x="${pad.l}" y="${H - 8}">Match 1</text><text x="${x(maxX - 1)}" y="${H - 8}" text-anchor="end">Match ${maxX}</text></g>`;
+  series.forEach((s, si) => {
+    if (!s.values.length) return;
+    const d = s.values.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+    svg += `<path d="${d}" fill="none" stroke="var(--series-${si + 1})" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const li = s.values.length - 1;
+    svg += `<circle cx="${x(li)}" cy="${y(s.values[li])}" r="4" fill="var(--series-${si + 1})" stroke="var(--surface-1)" stroke-width="2"/>`;
+    svg += `<text class="val" x="${x(li) + 8}" y="${y(s.values[li]) + 4}">${esc(s.label)}: ${s.values[li]}</text>`;
+  });
+  // hover targets: one per match index
+  for (let i = 0; i < maxX; i++) {
+    const tip = series.map(s => s.values[i] !== undefined ? `${s.label}: ${s.values[i]}` : null).filter(Boolean).join(" · ");
+    svg += `<rect class="hit" x="${x(i) - (W - pad.l - pad.r) / maxX / 2}" y="${pad.t}" width="${(W - pad.l - pad.r) / maxX}" height="${H - pad.t - pad.b}" data-tip="After match ${i + 1}: ${esc(tip)}"/>`;
+  }
+  return svg + `</svg>`;
+}
+function renderRecords() {
+  const d = done().slice().sort((a, b) => (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || "") || (a.match_no || 0) - (b.match_no || 0));
+  const hist = state.site.history || [];
+  const best = (key, d0 = 2) => {
+    let r = null;
+    for (const m of d) for (const s of [0, 1]) {
+      const v = stat(m, s, key);
+      if (has(v) && (!r || v > r.v)) r = { v, m, s };
+    }
+    return r ? `<b>${fmt(r.v, d0)}</b> ${pname(r.m.p[r.s])} <span class="note">v ${pname(r.m.p[1 - r.s], { flagOn: false })}, ${ROUND_SHORT[r.m.round]}</span>` : "–";
+  };
+  const past = hist[hist.length - 1];
+  const pastRec = (rec, d0 = 0) => rec ? `${fmt(rec.value, d0)} <span class="note">${esc(rec.player)} v ${esc(rec.opponent)}, ${esc(rec.round)}</span>` : "–";
+  let running = [], total = 0;
+  for (const m of d) { total += (stat(m, 0, "n180") || 0) + (stat(m, 1, "n180") || 0); running.push(total); }
+  const avgs = d.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has);
+  const nine = state.site.nine_darters || [];
+  const rows = [
+    ["Highest match average", best("avg"), past ? pastRec(past.best_avg, 2) : "–"],
+    ...(SR_ACTIVE() ? [
+      ["Most 180s by a player in a match", best("n180", 0), past ? pastRec(past.best_180) : "–"],
+      ["Highest checkout", best("co_hi", 0), past ? pastRec(past.best_co) : "–"],
+      ["Total 180s", `<b>${total}</b> <span class="note">after ${d.length} matches</span>`, past ? `${past.total_180} <span class="note">(${past.running_180[d.length - 1] ?? past.total_180} after ${Math.min(d.length, past.matches)} matches)</span>` : "–"],
+    ] : []),
+    ["Tournament average", avgs.length ? `<b>${fmt(mean(avgs))}</b>` : "–", past && past.avg ? fmt(past.avg) : "–"],
+    ["Nine-darters", nine.length ? nine.map(n => `<b>${esc(n.player || "?")}</b>`).join(", ") : "None yet", "–"],
+  ];
+  const upTo = Math.max(running.length, 2);
+  const chart = SR_ACTIVE() && past ? `<div class="chart narrow"><h3>Running count of 180s</h3><p>This year against ${esc(past.name.replace(/^PDC /, ""))}, match by match, up to the same point.</p>
+    ${lineChart([{ label: "This year", values: running }, { label: past.year || "Last year", values: past.running_180.slice(0, upTo) }], { yLabel: "180s" })}
+    <p class="legend"><span class="key k1"></span>This year <span class="key k2"></span>${esc(past.year || "Last year")}</p></div>` : "";
+  return `<h2>Records</h2><p class="lead">The tournament's best so far${past ? `, against ${esc(past.name.replace(/^PDC /, ""))}` : ""}.</p>
+    <div class="table-wrap"><table><thead><tr><th>Record</th><th>This year</th><th>${past ? esc(past.year || "Last year") : "Last year"}</th></tr></thead>
+    <tbody>${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table></div>
+    ${nine.length ? `<ul class="note">${nine.map(n => `<li>${esc(n.text)}</li>`).join("")}</ul>` : ""}
+    <div class="charts" style="margin-top:14px">${chart}</div>
+    ${past ? `<p class="note">Previous edition from Sportradar match data.</p>` : ""}`;
 }
 
 /* ------------------------------------------------------------------ Trends (hand-drawn SVG charts) */
@@ -715,7 +899,7 @@ function autofill() {
 }
 
 /* ------------------------------------------------------------------ router and events */
-const VIEWS = { today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
+const VIEWS = { h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
 async function route() {
   const [, view = "today", ...rest] = (location.hash || "#/today").split("/");
   const param = rest.length ? decodeURIComponent(rest.join("/")) : null;
@@ -760,6 +944,11 @@ document.addEventListener("click", e => {
     const done = () => { $("#shareMsg").textContent = "Link copied."; };
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt("Copy this link", url));
     else prompt("Copy this link", url);
+    return;
+  }
+  if (t.id === "h2hGo") {
+    const a = pidByName($("#h2hA").value), b = pidByName($("#h2hB").value);
+    if (a && b) location.hash = `#/h2h/${a}/${b}`;
     return;
   }
   if (t.id === "reset") { if (confirm("Clear all your picks?")) { pred.picks = {}; savePicks(); rerender(); } return; }

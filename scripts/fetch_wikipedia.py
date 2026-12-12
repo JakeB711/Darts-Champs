@@ -590,6 +590,18 @@ def prize_money(text: str) -> dict:
     return out
 
 
+def nine_darters(text: str) -> list[dict]:
+    """Sentences in the Summary that mention a nine-dart finish, with the player named in them."""
+    sec = wt.section(text, r"^summary$") or ""
+    out = []
+    for para in wt.clean(sec).split("\n"):
+        for sentence in re.split(r"(?<=[.!?])\s+", para):
+            if re.search(r"nine[- ]dart|9[- ]dart|nine[- ]darter", sentence, re.I):
+                names = [lbl for tgt, lbl in wt.links(sentence) if not re.match(r"(?i)(nine|set|leg|three-dart)", tgt)]
+                out.append({"player": wt.plain(names[0]) if names else "", "text": wt.plain(sentence)[:300]})
+    return out
+
+
 # ---------------------------------------------------------------- player articles
 
 INFOBOX_KEYS = {
@@ -765,6 +777,7 @@ def main():
 
     t = build_tournament(text, config)
     t["prize_money"] = prize_money(text)
+    t["nine_darters"] = nine_darters(text)
     if not args.from_file:
         resolve_players(t["matches"])
     for m in t["matches"]:
