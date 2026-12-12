@@ -330,7 +330,11 @@ def apply_order_of_merit(config: dict, players: dict, prize_money: dict) -> dict
     """Order of Merit rank and prize money (rolling two years), from Wikipedia's copy, plus a projection:
     the money banked here added, and the same event two years ago taken off, as the PDC does when it ends."""
     oom = read_json(DATA / "wiki" / "order_of_merit.json", {}) or {}
-    rows = oom.get("rankings") or []
+    rows = []
+    for r in oom.get("rankings") or []:
+        if rows and r["rank"] < rows[-1]["rank"]:
+            break  # a second (older) table follows the current one
+        rows.append(r)
     if not rows:
         return None
     drop = dropping_off(config)
