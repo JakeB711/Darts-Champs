@@ -762,7 +762,7 @@ function nextOf(id) {
 }
 function makePick(id, pid) {
   const m = M(id);
-  if (m.status === "done" || m.status === "live") return; // locked
+  if (m.status === "done") return; // locked
   const old = pred.picks[id];
   if (old === pid) { delete pred.picks[id]; clearDownstream(id, old); }
   else { pred.picks[id] = pid; if (old) clearDownstream(id, old); }
@@ -824,7 +824,7 @@ function predCell(picks, readOnly) {
   return m => {
     const sides = predSides(m.id, picks);
     const pk = picks[m.id];
-    const locked = m.status === "done" || m.status === "live";
+    const locked = m.status === "done";
     const side = s => {
       const pid = sides[s];
       let cls = !pid ? "tbd" : "";
@@ -845,16 +845,23 @@ function predCell(picks, readOnly) {
       const sc = m.status === "done" && m.p[s] === pid ? (m.score[s] ?? "") : "";
       return `<div class="side ${cls}" ${!locked && !readOnly && pid ? `data-pick="${m.id}" data-pid="${esc(pid)}" role="button" tabindex="0"` : ""}><span class="nm">${pid ? pname(pid, { link: false }) : (readOnly ? "–" : "Pick earlier rounds")}</span><span class="sc">${esc(sc)}</span></div>`;
     };
-    const tip = locked ? (m.status === "done" ? "Finished, so locked" : "In play, so locked") : "";
+    const tip = locked ? "Finished, so locked" : m.status === "live" ? "In play: picks still open until it finishes" : "";
     return `<div class="bm pick ${m.status === "live" ? "live" : ""}" title="${tip}">${side(0)}${side(1)}</div>`;
   };
 }
 function renderPredict(param) {
   loadPicks();
+  if (param === "league") return renderLeague();
+  if (param && param.startsWith("lg=")) {
+    const n = addToLeague(parseBracketLinks(`#/predict/${param}`));
+    leagueMsg.text = n ? `Added ${n} bracket${n > 1 ? "s" : ""} from the league link.` : "Your league already has these brackets.";
+    history.replaceState(null, "", "#/predict/league");
+    const html = renderLeague(); leagueMsg.text = ""; return html;
+  }
   let shared = null, sec = null;
   if (param && param.startsWith("s=")) {
     const parts = new URLSearchParams(param);
-    shared = { picks: decodePicks(parts.get("s") || ""), name: parts.get("n") || "" };
+    shared = { picks: decodePicks(parts.get("s") || ""), name: parts.get("n") || "", code: parts.get("s") || "" };
     sec = parts.get("v");
   } else if (param) sec = param;
   pred.shared = shared;
@@ -863,16 +870,16 @@ function renderPredict(param) {
   const picks = shared ? shared.picks : pred.picks;
   const sc = scorePicks(picks);
   const champ = predWinner("F-1", picks);
-  const toPick = ORDER.filter(id => M(id).status !== "done" && M(id).status !== "live").length;
+  const toPick = ORDER.filter(id => M(id).status !== "done").length;
   const made = ORDER.filter(id => picks[id] && M(id).status !== "done").length;
   const base = shared ? `#/predict/${param.split("&v=")[0]}&v=` : "#/predict/";
   const seg = `<div class="seg" role="group" aria-label="Bracket section">${QUARTERS.map(q => `<button aria-pressed="${q.key === key}" data-go="${base}${q.key}">${q.label}</button>`).join("")}</div>`;
   const head = shared
-    ? `<p class="warn">You're looking at ${shared.name ? `<b>${esc(shared.name)}</b>'s` : "a shared"} bracket. <button class="btn" id="copyShared">Use these picks as mine</button> <a class="btn" href="#/predict">Back to my picks</a></p>`
+    ? `<p class="warn">You're looking at ${shared.name ? `<b>${esc(shared.name)}</b>'s` : "a shared"} bracket. <button class="btn primary" id="addShared">Add to my friends league</button> <button class="btn" id="copyShared">Use these picks as mine</button> <a class="btn" href="#/predict">Back to my picks</a></p>`
     : `<div class="toolbar"><input type="text" id="pname" placeholder="Your name (shown on shared links)" value="${esc(pred.name)}" maxlength="30" aria-label="Your name">
         <button class="btn primary" id="share">Copy share link</button>
         <button class="btn" id="autofill" title="Fill every open match with the higher seed, or the first player listed">Fill the rest by seeding</button>
-        <button class="btn" id="reset">Clear my picks</button><span id="shareMsg" class="note"></span></div>`;
+        <button class="btn" id="reset">Clear my picks</button><a class="btn" href="#/predict/league">Friends league</a><span id="shareMsg" class="note"></span></div>`;
   return `<h2>Predictor</h2><p class="lead">Pick the winner of every match still to play, all the way to the final. Finished matches are locked. Picks are saved in this browser and score points as results come in: 1 for a first-round pick, doubling each round to 64 for the champion.</p>
     ${head}
     <dl class="score-box">
@@ -886,10 +893,104 @@ function renderPredict(param) {
     <div class="bracket-wrap">${bracketGrid(key, predCell(picks, !!shared))}</div>
     <p class="note">Blue = your pick. Green = right, red = wrong. Struck-through names are already out, so that pick can't score.</p>`;
 }
+/* ------------------------------------------------------------------ Friends league (kept in this browser, no signup) */
+const LEAGUE_KEY = "pdcwc2027-league-v1";
+function loadLeague() { try { return JSON.parse(localStorage.getItem(LEAGUE_KEY) || "[]").filter(e => e && e.code); } catch { return []; } }
+function saveLeague(l) { try { localStorage.setItem(LEAGUE_KEY, JSON.stringify(l)); } catch { /* private mode */ } }
+const b64url = s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64url = s => decodeURIComponent(escape(atob(s.replace(/-/g, "+").replace(/_/g, "/"))));
+/* Pull every bracket out of pasted text: share links, or a league link holding several. */
+function parseBracketLinks(text) {
+  const out = [];
+  const lg = /lg=([A-Za-z0-9_-]+)/.exec(text || "");
+  if (lg) { try { for (const [name, code] of JSON.parse(unb64url(lg[1]))) if (code) out.push({ name: String(name || "").slice(0, 30), code: String(code) }); } catch { /* bad link */ } }
+  const re = /[#&/?]s=([A-Za-z0-9_-]+)(?:&n=([^&\s#]*))?/g;
+  let m;
+  while ((m = re.exec(text || ""))) {
+    let name = "";
+    try { name = decodeURIComponent((m[2] || "").replace(/\+/g, " ")); } catch { name = m[2] || ""; }
+    out.push({ name: name.slice(0, 30), code: m[1] });
+  }
+  return out;
+}
+function addToLeague(entries) {
+  const league = loadLeague();
+  const mine = encodePicks(pred.picks);
+  let added = 0;
+  for (const e of entries) {
+    if (e.code === mine) continue;
+    const same = league.find(x => x.code === e.code || (e.name && x.name.toLowerCase() === e.name.toLowerCase()));
+    if (same) { same.code = e.code; if (e.name) same.name = e.name; continue; } // a newer link from the same friend replaces the old one
+    league.push({ name: e.name || `Friend ${league.length + 1}`, code: e.code, added: new Date().toISOString() });
+    added++;
+  }
+  saveLeague(league);
+  return added;
+}
+function leagueLink() {
+  const rows = [[pred.name || "", encodePicks(pred.picks)], ...loadLeague().map(e => [e.name, e.code])];
+  return `${location.origin}${location.pathname}#/predict/lg=${b64url(JSON.stringify(rows))}`;
+}
+const leagueMsg = { text: "" };
+function renderLeague() {
+  loadPicks();
+  const league = loadLeague();
+  const rows = [{ name: pred.name || "You", me: true, picks: pred.picks, code: encodePicks(pred.picks) },
+    ...league.map((e, i) => ({ ...e, i, picks: decodePicks(e.code) }))]
+    .map(r => ({ ...r, sc: scorePicks(r.picks), champ: predWinner("F-1", r.picks) }))
+    .sort((a, b) => b.sc.points - a.sc.points || b.sc.max - a.sc.max || b.sc.right - a.sc.right || a.name.localeCompare(b.name));
+  let rank = 0, prev = null;
+  const body = rows.map((r, n) => {
+    if (!prev || r.sc.points !== prev.sc.points) rank = n + 1;
+    prev = r;
+    const view = r.me ? "#/predict" : `#/predict/s=${r.code}&n=${encodeURIComponent(r.name)}`;
+    return `<tr class="${r.me ? "me" : ""}"><td class="rank">${rank}</td>
+      <td><a href="${view}">${esc(r.name)}</a>${r.me ? ` <span class="note">(you)</span>` : ""}</td>
+      <td class="num"><b>${r.sc.points}</b></td><td class="num">${r.sc.right}<span class="note">/${r.sc.right + r.sc.wrong}</span></td><td class="num">${r.sc.max}</td>
+      <td>${r.champ ? pname(r.champ, { link: false }) : `<span class="note">–</span>`}</td>
+      <td>${r.me ? "" : `<button class="btn small" data-unleague="${r.i}" aria-label="Remove ${esc(r.name)}">Remove</button>`}</td></tr>`;
+  }).join("");
+  return `<h2>Friends league</h2>
+    <p class="lead">Compare your bracket with friends. Ask them to copy their share link on the Predictor tab, then paste the links here. No signup: the league is kept in this browser, and a newer link from the same friend replaces the old one.</p>
+    <div class="toolbar"><a class="btn" href="#/predict">← My bracket</a></div>
+    <div class="league-add">
+      <label for="leaguePaste" class="note">Paste one or more share links, or a league link</label>
+      <textarea id="leaguePaste" rows="3" placeholder="https://…#/predict/s=…&amp;n=Sam"></textarea>
+      <div class="toolbar"><button class="btn primary" id="leagueAdd">Add to league</button>
+        <button class="btn" id="leagueCopy" ${league.length ? "" : "disabled"}>Copy league link</button>
+        <span id="leagueMsg" class="note">${esc(leagueMsg.text)}</span></div>
+    </div>
+    <div class="table-wrap"><table class="league"><thead><tr><th>#</th><th>Name</th><th class="num">Points</th><th class="num">Correct</th><th class="num">Max possible</th><th>Champion pick</th><th></th></tr></thead>
+      <tbody>${body}</tbody></table></div>
+    ${league.length ? "" : `<p class="note">Only your bracket so far. Add a friend's link above to start the table.</p>`}
+    <p class="note">Points: 1 for a first-round pick, doubling each round to 64 for the champion. A league link holds everyone's brackets, so one person can build the league and send it to the group chat.</p>`;
+}
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.id === "leagueAdd") {
+    const found = parseBracketLinks($("#leaguePaste").value);
+    const n = found.length ? addToLeague(found) : 0;
+    leagueMsg.text = !found.length ? "No share links found in that text." : n ? `Added ${n} bracket${n > 1 ? "s" : ""}.` : "Updated. Those brackets were already in your league.";
+    rerender(); leagueMsg.text = "";
+  } else if (t.id === "leagueCopy") {
+    const url = leagueLink();
+    const done = () => { $("#leagueMsg").textContent = "League link copied."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt("Copy this link", url));
+    else prompt("Copy this link", url);
+  } else if (t.closest("[data-unleague]")) {
+    const i = +t.closest("[data-unleague]").dataset.unleague;
+    const l = loadLeague(); l.splice(i, 1); saveLeague(l); rerender();
+  } else if (t.id === "addShared" && pred.shared) {
+    const n = addToLeague([{ name: pred.shared.name, code: pred.shared.code }]);
+    leagueMsg.text = n ? `Added ${pred.shared.name || "this bracket"} to your league.` : "Updated in your league.";
+    location.hash = "#/predict/league";
+  }
+});
+
 function autofill() {
   for (const id of ORDER) {
     const m = M(id);
-    if (m.status === "done" || m.status === "live" || pred.picks[id]) continue;
+    if (m.status === "done" || pred.picks[id]) continue;
     const [a, b] = predSides(id, pred.picks);
     if (!a || !b) continue;
     const sa = (player(a) || {}).seed || 999, sb = (player(b) || {}).seed || 999;

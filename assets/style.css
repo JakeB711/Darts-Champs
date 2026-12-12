@@ -277,3 +277,11 @@ td a:hover { text-decoration: underline; }
 .legend { display: flex; gap: 14px; align-items: center; font-size: 0.8rem; color: var(--text-secondary); margin: 6px 0 0; }
 .legend .key { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
 .legend .k1 { background: var(--series-1); } .legend .k2 { background: var(--series-2); }
+
+/* ---------- friends league ---------- */
+.btn.small { padding: 3px 8px; font-size: 0.8rem; }
+.btn[disabled] { opacity: .5; cursor: default; }
+.league-add { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; margin: 0 0 16px; max-width: 720px; }
+.league-add textarea { display: block; width: 100%; margin: 6px 0 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--text-primary); font: inherit; font-size: 0.85rem; resize: vertical; }
+.league-add .toolbar { margin: 0; }
+table.league tr.me td { background: color-mix(in srgb, var(--accent) 10%, transparent); }
