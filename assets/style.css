@@ -285,3 +285,13 @@ td a:hover { text-decoration: underline; }
 .league-add textarea { display: block; width: 100%; margin: 6px 0 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--text-primary); font: inherit; font-size: 0.85rem; resize: vertical; }
 .league-add .toolbar { margin: 0; }
 table.league tr.me td { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+
+/* ---------- title odds ---------- */
+table.odds td.oddsbar { width: 22%; min-width: 80px; }
+.oddsbar span { display: block; height: 8px; border-radius: 0 4px 4px 0; background: var(--accent); }
+
+/* ---------- model v market ---------- */
+.mkt { margin-top: 4px; font-size: 0.75rem; text-align: center; }
+.tag { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 1px 6px; border-radius: 4px; background: var(--surface-2); color: var(--text-secondary); }
+.tag.good { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--text-primary); }
+.tag.bad { background: color-mix(in srgb, #d0453a 18%, transparent); color: var(--text-primary); }

@@ -63,9 +63,10 @@ function stat(m, side, key) { return m.stats && m.stats[side] ? m.stats[side][ke
 const SR_ACTIVE = () => !!(state.site && state.site.sources.sportradar && state.site.sources.sportradar.enabled && state.site.sources.sportradar.active);
 
 /* ------------------------------------------------------------------ win probability
-   A simple model. Each player gets a rating on the 3-dart-average scale: a prior from their ranking,
-   pulled towards their averages at this tournament. The gap between ratings gives the chance of winning
-   a leg, and that is turned into sets and matches exactly. */
+   With an Elo model in site.json (scripts/elo.py), its ratings and pre-match chances are used.
+   Otherwise, a fallback: each player gets a rating on the 3-dart-average scale, a prior from their
+   ranking pulled towards their averages at this tournament. Either way, the gap between ratings gives
+   the chance of winning a leg, and that is turned into sets and matches exactly. */
 const FIRST_TO = { R1: 3, R2: 3, R3: 4, R4: 4, QF: 5, SF: 6, F: 7 };
 function priorRating(pid) {
   const p = player(pid) || {};
@@ -97,8 +98,22 @@ function race(k, p) { // chance of reaching k wins first, each point won with pr
   }
   return total;
 }
+const ELO = () => state.site && state.site.model && state.site.model.kind === "elo" ? state.site.model : null;
 function winProb(a, b, round, beforeId) {
   if (!a || !b) return null;
+  const mdl = ELO();
+  if (mdl) {
+    const m = beforeId ? M(beforeId) : null;
+    if (m && has(m.p_pre) && m.p[0] === a) return m.p_pre;
+    if (m && has(m.p_pre) && m.p[1] === a) return 1 - m.p_pre;
+    const ra = (player(a) || {}).rating, rb = (player(b) || {}).rating;
+    if (has(ra) && has(rb)) {
+      const pl = 1 / (1 + Math.pow(10, -(ra - rb) / mdl.S));
+      const f = mdl.upset_floor || 0;
+      const damp = has(mdl.sets_damp) ? mdl.sets_damp : 1;
+      return f / 2 + (1 - f) * race(FIRST_TO[round] || 3, race(3, 0.5 + damp * (pl - 0.5)));
+    }
+  }
   const pLeg = 1 / (1 + Math.exp(-(rating(a, beforeId) - rating(b, beforeId)) / 9));
   const raw = race(FIRST_TO[round] || 3, race(3, pLeg));
   // Sets aren't independent (form, nerves), so a pure race overstates favourites: keep a floor of upsets.
@@ -258,6 +273,10 @@ document.addEventListener("click", e => {
   if (e.target.id === "modal" || e.target.closest(".close")) closeBox();
   else if (e.target.closest("#modal a")) closeBox();
 });
+document.addEventListener("click", e => {
+  const sc = e.target.closest("[data-scroll]");
+  if (sc) { e.preventDefault(); const el = document.getElementById(sc.dataset.scroll); if (el) el.scrollIntoView({ behavior: "smooth" }); }
+});
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
 
 /* ------------------------------------------------------------------ Today */
@@ -280,8 +299,8 @@ function matchCard(m) {
   let probLine = "";
   if ((m.status === "scheduled" || m.status === "live") && m.p[0] && m.p[1]) {
     const pa = winProb(m.p[0], m.p[1], m.round);
-    probLine = `<div class="prob" title="Chance of winning, from a simple model of ranking and averages at this tournament">
-      <span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>`;
+    probLine = `<div class="prob" title="${ELO() ? "Chance of winning, from Elo ratings built on past PDC results and form at this tournament" : "Chance of winning, from a simple model of ranking and averages at this tournament"}">
+      <span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>${m.market && has(m.market.p) ? `<div class="mkt note">Bookmakers: ${pct(m.market.p)}–${pct(1 - m.market.p)}</div>` : ""}`;
   }
   return `<article class="card" data-match="${m.id}">
     <div class="meta"><span>${ROUND_NAME[m.round]}${m.match_no ? ` · match ${m.match_no}` : ""}</span>${badge}</div>
@@ -321,7 +340,7 @@ function renderToday(param) {
     </div>
     ${shockHtml}
     ${Object.values(sessions).map(s => `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(matchCard).join("")}</div>`).join("")}
-    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from a simple model of ranking and averages at this tournament, so treat them as a guide. Click a match for its full stats.</p>`;
+    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from ${ELO() ? `Elo ratings built on past PDC results plus form at this tournament (<a href="#/odds">how it works</a>)` : "a simple model of ranking and averages at this tournament"}, so treat them as a guide. Click a match for its full stats.</p>`;
 }
 
 /* ------------------------------------------------------------------ Bracket (shared by the predictor) */
@@ -489,6 +508,8 @@ function renderPlayer(pid) {
     ["Played", t.played], ["Won", t.won], ["Average", fmt(t.avg)], ["Best match avg", fmt(t.best)],
     ...(SR_ACTIVE() && t.has.n180 ? [["180s", t.n180], ["Checkout %", fmt(t.coPct, 1)], ["High checkout", t.coHi ?? "–"]] : []),
   ] : [];
+  const od = (state.site.odds || {})[pid];
+  if (od && p.status !== "out") kpis.push(["Title chance", `${oddsPct(od.W)}<span class="note"> · <a href="#/odds">odds</a></span>`]);
   const pz = prize(pid);
   if (pz) kpis.push(["Prize money", `${money(pz.banked)}${pz.next ? `<span class="note"> · ${money(pz.next)} with one more win</span>` : ""}`]);
   const mrows = ms.map(m => {
@@ -569,7 +590,7 @@ function renderH2H(param) {
         <div class="pl">${pname(a)}</div><div class="big">v</div><div class="pl">${pname(b)}</div>
       </div>
       <div class="prob big-prob" title="If they met in a best-of-13 final"><span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>
-      <p class="note" style="text-align:center">Chance of winning if they met in the final, from the simple model.${met ? ` They ${met.status === "done" ? "met" : "are drawn to meet"} in the ${ROUND_NAME[met.round].toLowerCase()}.` : ""}</p>
+      <p class="note" style="text-align:center">Chance of winning if they met in the final, from the ${ELO() ? `<a href="#/odds">Elo model</a>` : "simple model"}.${met ? ` They ${met.status === "done" ? "met" : "are drawn to meet"} in the ${ROUND_NAME[met.round].toLowerCase()}.` : ""}</p>
       <table class="cmp"><tbody>${rows}</tbody></table>
       <div class="charts" style="margin-top:16px">
         <div><h3>${esc(player(a).name)} has beaten</h3><p>${ba.join("<br>") || `<span class="note">No wins yet.</span>`}</p></div>
@@ -580,6 +601,86 @@ function renderH2H(param) {
     <datalist id="plist">${playerOptions()}</datalist>
     <div class="toolbar">${pick("h2hA", a)}<span class="note">v</span>${pick("h2hB", b)}<button class="btn primary" id="h2hGo">Compare</button></div>
     ${body}`;
+}
+
+/* ------------------------------------------------------------------ Title odds */
+const oddsPct = v => !v ? "–" : v < 0.005 ? "<1%" : v > 0.995 && v < 1 ? ">99%" : `${Math.round(v * 100)}%`;
+function renderOdds() {
+  const mdl = ELO(), odds = state.site.odds;
+  if (!mdl || !odds) return `<h2>Title odds</h2><p class="empty">The Elo model hasn't run yet. Odds appear after the next data update.</p>`;
+  const cols = ROUNDS.slice(1);
+  const rows = Object.entries(odds).filter(([pid]) => player(pid) && player(pid).status !== "out")
+    .sort((a, b) => (b[1].W || 0) - (a[1].W || 0) || (b[1].F || 0) - (a[1].F || 0) || (player(b[0]).rating || 0) - (player(a[0]).rating || 0));
+  const top = rows.length ? rows[0][1].W || 0 : 0;
+  const hasScoring = rows.some(([pid]) => has(player(pid).scoring));
+  const body = rows.map(([pid, o], i) => `<tr><td class="rank">${i + 1}</td><td>${pname(pid)}</td>
+      <td class="num">${has(player(pid).elo) ? player(pid).elo : "–"}</td>
+      ${hasScoring ? `<td class="num">${has(player(pid).scoring) ? fmt(player(pid).scoring) : "–"}</td>` : ""}
+      ${cols.map(r => `<td class="num">${o[r] === 1 ? "✓" : oddsPct(o[r])}</td>`).join("")}
+      <td class="num"><b>${oddsPct(o.W)}</b></td>
+      <td class="oddsbar"><span style="width:${top ? Math.max(1, (o.W || 0) / top * 100) : 0}%"></span></td></tr>`).join("");
+  const bt = mdl.backtest || {};
+  const btRows = Object.entries(bt).map(([title, r]) => r && r.elo && r.old_model ? `<tr><td>${esc(title.replace(/ PDC World Darts Championship/, " World Championship"))}</td>
+      <td class="num">${r.elo.n}</td><td class="num">${Math.round(r.elo.accuracy * 100)}%</td><td class="num">${Math.round(r.old_model.accuracy * 100)}%</td>
+      <td class="num">${r.elo.brier.toFixed(3)}</td><td class="num">${r.old_model.brier.toFixed(3)}</td></tr>` : "").join("");
+  return `<h2>Title odds</h2>
+    <p class="lead">Each player's chance of reaching each round and of winning the title, from ${mdl.sim_runs.toLocaleString("en-GB")} simulations of the rest of the tournament. They update after every match.${state.site.market ? ` <a href="#/odds" data-scroll="market">Compare with the bookmakers ↓</a>` : ""}</p>
+    <div class="table-wrap"><table class="odds"><thead><tr><th>#</th><th>Player</th><th class="num" title="Rating from past PDC results and scoring, updated through this tournament">Rating</th>${hasScoring ? `<th class="num" title="Long-run 3-dart average, weighted to recent matches">Scoring</th>` : ""}
+      ${cols.map(r => `<th class="num" title="Reaches the ${esc(ROUND_NAME[r].toLowerCase())}">${r === "F" ? "Final" : ROUND_SHORT[r]}</th>`).join("")}<th class="num">Wins</th><th></th></tr></thead>
+      <tbody>${body}</tbody></table></div>
+    <h3>How it works</h3>
+    <p>Every player has an Elo rating built from ${mdl.history_matches.toLocaleString("en-GB")} knockout matches at ${mdl.history_events} PDC majors and European Tour events since ${mdl.history_from}, taken from Wikipedia. Winning more legs or sets than expected against a strong opponent raises a rating, and losing to a weaker one lowers it.${hasScoring ? ` Each player also has a scoring rating: their 3-dart average across those matches, weighted towards recent ones. A player who is throwing well but losing close games still gets credit for it.` : ""} At this tournament, results and averages keep moving the ratings, with a little extra for form against the field.</p>
+    <p>The rating gap gives the chance of winning a leg. From that the model works out sets, then matches, for each round's length. The simulation then plays the remaining bracket many times. ${mdl.players_with_history < Object.keys(state.players).length ? `${Object.keys(state.players).length - mdl.players_with_history} players have no past results in the data, mostly qualifiers, so they start from a lower default rating.` : ""}</p>
+    ${btRows ? `<h3>How well it predicts</h3><p class="note">Tested on past World Championships the model didn't see while it was tuned. Each match is predicted before it is played. A lower Brier score is better (0.25 is a coin flip).</p>
+    <div class="table-wrap"><table><thead><tr><th>Tournament</th><th class="num">Matches</th><th class="num">Winner picked (Elo)</th><th class="num">Winner picked (old model)</th><th class="num">Brier (Elo)</th><th class="num">Brier (old model)</th></tr></thead><tbody>${btRows}</tbody></table></div>
+    ${mdl.backtest_all ? `<p class="note">Across all ${mdl.backtest_all.elo.n.toLocaleString("en-GB")} matches at every event since then, the model picks the winner ${Math.round(mdl.backtest_all.elo.accuracy * 100)}% of the time (Brier ${mdl.backtest_all.elo.brier.toFixed(3)}).</p>` : ""}` : ""}
+    ${renderMarket()}`;
+}
+
+/* ------------------------------------------------------------------ Model v market */
+const pts = v => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(Math.round(v * 100))}`;
+function modelP(m) {
+  if (m.status === "done" && has(m.p_pre)) return m.p_pre;
+  return winProb(m.p[0], m.p[1], m.round);
+}
+function renderMarket() {
+  if (!state.site.market) return "";
+  const ms = allMatches().filter(m => m.market && has(m.market.p) && m.p[0] && m.p[1]);
+  if (!ms.length) return "";
+  const upcoming = ms.filter(m => m.status !== "done").sort((a, b) => (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || ""));
+  const finished = ms.filter(m => m.status === "done").sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || ""));
+  const row = m => {
+    const mk = m.market.p, md = modelP(m);
+    if (!has(md)) return "";
+    // Show it from the side of the player the model rates higher than the market does.
+    const s = md >= mk ? 0 : 1;
+    const mkS = s ? 1 - mk : mk, mdS = s ? 1 - md : md, gap = mdS - mkS;
+    const res = m.status === "done" ? (m.winner === s ? `<span class="tag good">Won</span>` : `<span class="tag bad">Lost</span>`) : (m.status === "live" ? `<span class="tag">Live</span>` : "");
+    return `<tr data-match="${m.id}" style="cursor:pointer"><td>${ROUND_SHORT[m.round]}</td><td>${pname(m.p[s])} <span class="note">v ${pname(m.p[1 - s], { flagOn: false, link: false })}</span></td>
+      <td class="num">${pct(mkS)}</td><td class="num">${pct(mdS)}</td>
+      <td class="num">${Math.abs(gap) >= 0.1 ? `<b>${pts(gap)}</b>` : pts(gap)}</td><td>${res}</td></tr>`;
+  };
+  const head = `<thead><tr><th>Round</th><th>Player the model likes more</th><th class="num">Bookmakers</th><th class="num">Model</th><th class="num" title="Model minus bookmakers, in percentage points">Gap</th><th></th></tr></thead>`;
+  // Running scorecard on finished matches: who forecast better so far?
+  let bm = 0, bk = 0, n = 0, disagree = 0, modelRight = 0;
+  for (const m of finished) {
+    const md = modelP(m), mk = m.market.p, y = m.winner === 0 ? 1 : 0;
+    if (!has(md)) continue;
+    n++; bm += (md - y) ** 2; bk += (mk - y) ** 2;
+    if ((md > 0.5) !== (mk > 0.5)) { disagree++; if ((md > 0.5) === (y === 1)) modelRight++; }
+  }
+  const score = n ? `<dl class="score-box">
+      <div><dt>Finished matches compared</dt><dd>${n}</dd></div>
+      <div><dt>Brier: model</dt><dd>${(bm / n).toFixed(3)}</dd></div>
+      <div><dt>Brier: bookmakers</dt><dd>${(bk / n).toFixed(3)}</dd></div>
+      <div><dt>Picked different winners</dt><dd>${disagree}<span class="note">${disagree ? ` · model right ${modelRight}` : ""}</span></dd></div>
+    </dl>` : "";
+  return `<h3 id="market">Model v bookmakers</h3>
+    <p>Bookmakers' chance for each match, with their margin taken out, next to the model's. The gap shows where the two disagree most. Prices come from ${esc(state.site.market.provider)}, using Pinnacle or the Betfair exchange where they have a price, otherwise the median of several UK bookmakers. They are taken a few times a day, and the last one before the start is kept.</p>
+    <p class="warn">This is a comparison, not betting advice. Betting markets are hard to beat and the model hasn't been shown to beat them: the scorecard below is how it's doing so far. A lower Brier score is better. 18+ only. Please gamble responsibly: <a href="https://www.begambleaware.org/">BeGambleAware.org</a>.</p>
+    ${score}
+    ${upcoming.length ? `<h4>Still to play</h4><div class="table-wrap"><table>${head}<tbody>${upcoming.map(row).join("")}</tbody></table></div>` : ""}
+    ${finished.length ? `<h4>Finished</h4><div class="table-wrap"><table>${head}<tbody>${finished.map(row).join("")}</tbody></table></div>` : ""}`;
 }
 
 /* ------------------------------------------------------------------ Records */
@@ -1000,7 +1101,7 @@ function autofill() {
 }
 
 /* ------------------------------------------------------------------ router and events */
-const VIEWS = { h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
+const VIEWS = { odds: renderOdds, h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
 async function route() {
   const [, view = "today", ...rest] = (location.hash || "#/today").split("/");
   const param = rest.length ? decodeURIComponent(rest.join("/")) : null;

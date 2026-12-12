@@ -22,6 +22,10 @@ on:
         type: choice
         options: [auto, always, never]
         default: auto
+      backtest:
+        description: "Elo model: re-run the backtest on past World Championships"
+        type: boolean
+        default: false
       save_players:
         description: "Debugging: player ids whose article wikitext is saved to data/wiki/raw (comma-separated)"
         type: string
@@ -74,6 +78,22 @@ jobs:
         env:
           SPORTRADAR_API_KEY: ${{ secrets.SPORTRADAR_API_KEY }}
         run: python fetch_sportradar.py ${{ inputs.backfill && '--backfill' || '' }}
+
+      - name: Bookmaker odds
+        if: steps.window.outputs.active == 'true'
+        continue-on-error: true
+        working-directory: scripts
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python fetch_odds.py
+
+      - name: Past results for the Elo model
+        if: steps.window.outputs.active == 'true'
+        continue-on-error: true
+        working-directory: scripts
+        run: |
+          python fetch_history_wiki.py
+          if [ "${{ inputs.backtest }}" = "true" ] || [ ! -f ../data/elo/backtest.json ]; then python backtest.py; fi
 
       - name: Build site data
         if: steps.window.outputs.active == 'true'

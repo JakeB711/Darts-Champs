@@ -12,6 +12,7 @@ import datetime as dt
 
 from common import (DATA, ROUND_KEYS, ROUND_SIZES, UK, iso, load_config, name_key, names_match, now_utc,
                     read_json, slugify, source_enabled, write_json)
+import elo as elo_mod
 
 SR_ROUNDS = {"round_of_128": "R1", "round_of_64": "R2", "round_of_32": "R3", "round_of_16": "R4",
              "quarterfinal": "QF", "quarterfinals": "QF", "semifinal": "SF", "semifinals": "SF", "final": "F"}
@@ -202,6 +203,9 @@ def build():
             profiles[pid] = prof
             players[pid]["rank"] = profile_rank(prof)
 
+    model = apply_model(config, players, matches)
+    market = apply_market(config, players, matches) if source_enabled(config, "odds") else None
+
     played = [m for m in matches if m["status"] == "done"]
     current_round = next((r for r in ROUND_KEYS if any(m["status"] != "done" for m in matches if m["round"] == r)), "F")
     site = {
@@ -215,6 +219,9 @@ def build():
         "nine_darters": ((wiki or {}).get("nine_darters") or []) + config["tournament"].get("nine_darters", []),
         "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
+        "model": model,
+        "market": market,
+        "odds": (model or {}).pop("odds", None),
         "players": players,
         "matches": [{k: v for k, v in m.items() if v not in (None, [], {}) or k in ("p", "winner", "score")}
                     for m in matches],
@@ -223,6 +230,124 @@ def build():
     write_json(DATA / "profiles.json", profiles, compact=True)
     print(f"build: {len(players)} players, {len(played)} matches finished, current round {current_round}"
           f"{' (site.json updated)' if changed else ''}")
+
+
+BOOK_NAMES = {"pinnacle": "Pinnacle", "betfair-ex": "the Betfair exchange"}
+
+
+def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | None:
+    """Bookmakers' view of each match, with the margin taken out.
+
+    Uses a sharp book (Pinnacle, then the Betfair exchange) when it has a price, otherwise the
+    median across the bookmakers fetched. Adds m["market"] = {"p": side 0's chance, "src", "at"}."""
+    store = read_json(DATA / "odds" / "matches.json", {}) or {}
+    fixtures = store.get("fixtures") or {}
+    if not fixtures:
+        return None
+    sharp = config["sources"]["odds"].get("sharp", [])
+    n = 0
+    for m in matches:
+        a, b = m["p"]
+        if not a or not b:
+            continue
+        na, nb = players[a]["name"], players[b]["name"]
+        for f in fixtures.values():
+            fa, fb = f.get("p") or [None, None]
+            if not f.get("books") or not fa or not fb:
+                continue
+            if names_match(fa, na) and names_match(fb, nb):
+                flip = False
+            elif names_match(fa, nb) and names_match(fb, na):
+                flip = True
+            else:
+                continue
+            fair = {}
+            for book, (pa, pb) in f["books"].items():
+                ia, ib = 1 / pa, 1 / pb
+                fair[book] = ia / (ia + ib)
+            src = next((bk for bk in sharp if bk in fair), None)
+            if src:
+                p, label = fair[src], BOOK_NAMES.get(src, src)
+            else:
+                vals = sorted(fair.values())
+                mid = len(vals) // 2
+                p = vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2
+                label = f"the median of {len(vals)} bookmakers"
+            m["market"] = {"p": round(1 - p if flip else p, 3), "src": label, "at": f.get("fetched")}
+            n += 1
+            break
+    print(f"build: bookmaker prices for {n} matches")
+    return {"provider": store.get("provider", "OddsPapi"), "matches": n}
+
+
+def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None:
+    """Elo ratings from past PDC events plus this tournament's results and form.
+
+    Adds to each player: elo (from results), rating (elo + form, used for predictions).
+    Adds to each finished match: p_pre (side 0's chance before it started); to each match still to
+    finish with both players known: p_now. Returns the model summary and the title odds."""
+    mcfg = config.get("model", {})
+    if not mcfg.get("enabled", True):
+        return None
+    events = elo_mod.history_events()
+    if not events:
+        print("build: no past results for the Elo model yet (run fetch_history_wiki.py)")
+        return None
+    params = elo_mod.Params.from_dict(mcfg.get("elo"))
+    elo = elo_mod.run_history(params, events)
+    key_of = {}
+    for pid, p in players.items():
+        k = name_key(p["name"])
+        if k not in elo.rating:
+            k = next((hk for hk, nm in elo.names.items() if names_match(nm, p["name"])), k)
+        key_of[pid] = k
+    form = elo_mod.Form(params)
+    ft = {r: first_to(config, r) for r in ROUND_KEYS}
+    done = sorted((m for m in matches if m["status"] == "done"),
+                  key=lambda m: (m.get("date") or "9", m.get("time") or "", m.get("match_no") or 0,
+                                 ROUND_KEYS.index(m["round"]), m["index"]))
+    for m in done:
+        ka, kb = key_of[m["p"][0]], key_of[m["p"][1]]
+        ra, rb = elo.strength(ka) + form.bonus(ka), elo.strength(kb) + form.bonus(kb)
+        m["p_pre"] = round(elo.match_prob(ra, rb, "sets", ft[m["round"]]), 3)
+        sa, sb = m["score"]
+        if isinstance(sa, int) and isinstance(sb, int):
+            elo.update(ka, kb, sa, sb, "sets", ra, rb)
+        for side, k in ((0, ka), (1, kb)):
+            a = (m.get("stats") or [{}, {}])[side].get("avg")
+            form.add(k, a)
+            elo.observe_avg(k, a)
+    rating = {}
+    known = 0
+    for pid, p in players.items():
+        k = key_of[pid]
+        known += k in elo.played
+        p["elo"] = round(elo.strength(k))  # results and scoring combined, before form
+        p["scoring"] = round(elo.scoring(k), 2)
+        rating[pid] = elo.strength(k) + form.bonus(k)
+        p["rating"] = round(rating[pid], 1)
+
+    def prob(a, b, rnd):
+        return elo.match_prob(rating[a], rating[b], "sets", ft[rnd])
+
+    for m in matches:
+        if m["status"] != "done" and m["p"][0] and m["p"][1]:
+            m["p_now"] = round(prob(m["p"][0], m["p"][1], m["round"]), 3)
+    order = [m["id"] for r in ROUND_KEYS for m in sorted((x for x in matches if x["round"] == r), key=lambda x: x["index"])]
+    sim_matches = {m["id"]: {"round": m["round"], "index": m["index"], "p": m["p"],
+                             "winner": m["winner"] if m["status"] == "done" else None} for m in matches}
+    runs = int(mcfg.get("sim_runs", 10000))
+    reach = elo_mod.simulate(order, sim_matches, rating, prob, runs=runs)
+    odds = {pid: {k: v for k, v in d.items() if k != "R1"} for pid, d in reach.items()}
+    bt = read_json(DATA / "elo" / "backtest.json", {}) or {}
+    n_hist = sum(len(e["matches"]) for e in events)
+    print(f"build: Elo from {n_hist} past matches in {len(events)} events; {known}/{len(players)} players have history; "
+          f"{runs} simulations")
+    return {"kind": "elo", "S": params.S, "upset_floor": params.upset_floor, "sets_damp": params.sets_damp, "sim_runs": runs,
+            "history_matches": n_hist, "history_events": len(events),
+            "history_from": events[0]["year"], "history_to": events[-1]["year"],
+            "players_with_history": known, "backtest": bt.get("tests"),
+            "backtest_all": bt.get("all_events_after_tuning"), "odds": odds}
 
 
 def profile_rank(prof: dict):
