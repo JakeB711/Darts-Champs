@@ -707,7 +707,14 @@ async function route() {
   state.view = view;
   document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.view === (view === "player" ? "players" : view)));
   const keepScroll = window.scrollY;
+  // Keep the bracket's sideways scroll when the same section is redrawn (e.g. after a pick),
+  // so on a phone the later rounds stay in view.
+  const wrap = $(".bracket-wrap");
+  const keepX = wrap && route.lastHash === location.hash ? wrap.scrollLeft : 0;
+  route.lastHash = location.hash;
   $("#view").innerHTML = fn(param);
+  const wrap2 = $(".bracket-wrap");
+  if (wrap2 && keepX) wrap2.scrollLeft = keepX;
   if (view === "predict" || view === "bracket" || view === "leaders") window.scrollTo(0, keepScroll);
   else if (!route.first) window.scrollTo(0, 0);
   route.first = false;
