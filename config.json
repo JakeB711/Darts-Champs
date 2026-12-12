@@ -33,5 +33,10 @@
       "request_cap_30_days": 900,
       "play_hours_uk": [12, 23]
     }
+  },
+  "model": {
+    "enabled": true,
+    "sim_runs": 10000,
+    "elo": {"K": 8, "S": 400, "init": 1450, "new_k": 2, "new_n": 10, "form": 4, "form_shrink": 2, "upset_floor": 0.12, "sets_damp": 1.0}
   }
 }

@@ -180,6 +180,14 @@ def parse_player(raw: str) -> dict | None:
             if country:
                 break
     for t in wt.templates(text):
+        if t.name.lower().startswith("#invoke") and t.params.get("1", "").strip().lower() in ("pdcflag", "dartsflag"):
+            # {{#invoke:DartsRankings|PDCFlag|Name|avg=..}}: shift the positional params down by one.
+            params = {k: v for k, v in t.params.items() if not k.isdigit()}
+            for k, v in t.params.items():
+                if k.isdigit() and int(k) > 1:
+                    params[str(int(k) - 1)] = v
+            t.params = params
+            t.name = "PDCFlag"
         if t.params.get("avg") is not None or t.params.get("txt") is not None or t.name.lower() in ("pdcflag", "dartsflag"):
             name = wt.plain(t.get("txt", "1"))
             if not name:
