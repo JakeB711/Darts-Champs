@@ -121,6 +121,8 @@ h3 { font-size: 1rem; margin: 24px 0 8px; }
 .btn { border: 1px solid var(--line); background: var(--surface-2); padding: 7px 12px; border-radius: 8px; cursor: pointer; }
 .btn:hover { background: var(--surface-3); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+a.btn { text-decoration: none; color: var(--text-primary); display: inline-block; }
+a.btn.primary { color: var(--accent-ink); }
 input[type="search"], input[type="text"] { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; color: var(--text-primary); min-width: 200px; }
 
 /* ---------- match cards (Today) ---------- */

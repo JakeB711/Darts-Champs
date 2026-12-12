@@ -512,7 +512,7 @@ function renderPlayer(pid) {
   const wikiUrl = prof.wiki_title ? `https://en.wikipedia.org/wiki/${encodeURIComponent(prof.wiki_title.replace(/ /g, "_"))}` : null;
   const credit = prof.thumbnail && prof.image_file ? `<p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(prof.image_file)}">Wikimedia Commons</a></p>` : "";
   const statusTxt = p.status === "champion" ? "World champion" : p.status === "out" ? `Knocked out in the ${ROUND_NAME[p.eliminated_in] ? ROUND_NAME[p.eliminated_in].toLowerCase() : "?"}` : "Still in";
-  return `<p><a href="#/players">← All players</a></p>
+  return `<p class="toolbar" style="justify-content:space-between"><a href="#/players">← All players</a><button class="btn" data-card="${esc(pid)}">Share player card</button></p>
     <div class="profile">
       <div class="pfcard">${img}<div class="pad">
         <h2>${esc(p.name)}</h2>${prof.nickname ? `<p class="nick">“${esc(prof.nickname.split(",")[0].replace(/^["“]|["”]$/g, "").trim())}”</p>` : `<p class="nick"></p>`}
@@ -983,6 +983,158 @@ document.addEventListener("pointermove", e => {
   tip.hidden = false;
   const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
   tip.style.left = `${x}px`; tip.style.top = `${e.clientY + 14}px`;
+});
+
+/* ------------------------------------------------------------------ Player card image */
+const COUNTRY_NAMES = {"ENG": "England", "SCO": "Scotland", "WAL": "Wales", "NIR": "Northern Ireland", "IRL": "Ireland", "NED": "Netherlands", "BEL": "Belgium", "GER": "Germany", "AUT": "Austria", "SUI": "Switzerland", "POL": "Poland", "CZE": "Czech Republic", "SVK": "Slovakia", "HUN": "Hungary", "CRO": "Croatia", "SRB": "Serbia", "SLO": "Slovenia", "LTU": "Lithuania", "LAT": "Latvia", "EST": "Estonia", "FIN": "Finland", "SWE": "Sweden", "NOR": "Norway", "DEN": "Denmark", "ISL": "Iceland", "FRA": "France", "ESP": "Spain", "POR": "Portugal", "ITA": "Italy", "GRE": "Greece", "ROU": "Romania", "BUL": "Bulgaria", "UKR": "Ukraine", "GIB": "Gibraltar", "AUS": "Australia", "NZL": "New Zealand", "USA": "United States", "CAN": "Canada", "BRA": "Brazil", "ARG": "Argentina", "JPN": "Japan", "CHN": "China", "HKG": "Hong Kong", "PHI": "Philippines", "IND": "India", "BHR": "Bahrain", "RSA": "South Africa", "KEN": "Kenya", "SGP": "Singapore", "THA": "Thailand", "MAS": "Malaysia", "KOR": "South Korea", "TPE": "Chinese Taipei", "ISR": "Israel", "GUY": "Guyana", "JAM": "Jamaica", "MEX": "Mexico", "UZB": "Uzbekistan", "KAZ": "Kazakhstan", "BIH": "Bosnia and Herzegovina", "LUX": "Luxembourg", "MLT": "Malta", "CYP": "Cyprus", "TUR": "Turkey", "IDN": "Indonesia", "VIE": "Vietnam", "PER": "Peru", "CHI": "Chile", "COL": "Colombia", "FRO": "Faroe Islands", "MDA": "Moldova", "GEO": "Georgia", "ARM": "Armenia", "MGL": "Mongolia", "MAC": "Macau", "NEP": "Nepal", "PAK": "Pakistan", "SRI": "Sri Lanka", "URU": "Uruguay", "VEN": "Venezuela"};
+function loadImg(src) {
+  return new Promise(res => {
+    if (!src) return res(null);
+    const im = new Image();
+    im.crossOrigin = "anonymous";
+    im.onload = () => res(im);
+    im.onerror = () => res(null);
+    im.src = src;
+    setTimeout(() => res(null), 6000);
+  });
+}
+function fitText(ctx, text, maxW, size, weight = 800) {
+  let s = size;
+  do { ctx.font = `${weight} ${s}px ${CARD_FONT}`; s -= 2; } while (ctx.measureText(text).width > maxW && s > 20);
+}
+const CARD_FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+function roundRect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x, y, w, h, r) : ctx.rect(x, y, w, h); }
+async function drawCard(pid, withPhoto = true) {
+  const p = player(pid), prof = (state.profiles || {})[pid] || {};
+  const t = playerTotals()[pid];
+  const W = 1080, H = 1350, c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  const ctx = c.getContext("2d");
+  // background
+  const g = ctx.createLinearGradient(0, 0, W, H);
+  g.addColorStop(0, "#2b0f63"); g.addColorStop(1, "#123a8f");
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = "#2fd27a"; ctx.fillRect(0, 0, W, 14); ctx.fillRect(0, H - 14, W, 14);
+  // dartboard rings, faint, top right
+  ctx.save(); ctx.globalAlpha = 0.07; ctx.strokeStyle = "#fff";
+  for (let r = 60; r < 520; r += 70) { ctx.lineWidth = r % 140 ? 18 : 6; ctx.beginPath(); ctx.arc(W - 40, 120, r, 0, Math.PI * 2); ctx.stroke(); }
+  ctx.restore();
+  ctx.textBaseline = "alphabetic";
+  ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.font = `600 34px ${CARD_FONT}`;
+  ctx.fillText("World Darts Championship", 72, 104);
+  const tw = ctx.measureText("World Darts Championship ").width;
+  ctx.fillStyle = "#2fd27a"; ctx.fillText("2026/27", 72 + tw, 104);
+  // photo or initials
+  const px = 72, py = 160, ps = 300;
+  const im = withPhoto ? await loadImg(prof.thumbnail) : null;
+  ctx.save(); roundRect(ctx, px, py, ps, ps, 28); ctx.clip();
+  if (im) {
+    const s = Math.max(ps / im.width, ps / im.height);
+    const iw = im.width * s, ih = im.height * s;
+    ctx.drawImage(im, px + (ps - iw) / 2, py + Math.min(0, (ps - ih) / 4), iw, ih);
+  } else {
+    ctx.fillStyle = "rgba(255,255,255,.12)"; ctx.fillRect(px, py, ps, ps);
+    ctx.fillStyle = "#fff"; ctx.font = `800 120px ${CARD_FONT}`; ctx.textAlign = "center";
+    ctx.fillText(p.name.split(/\s+/).map(w => w[0]).slice(0, 2).join(""), px + ps / 2, py + ps / 2 + 42);
+    ctx.textAlign = "left";
+  }
+  ctx.restore();
+  ctx.strokeStyle = "#2fd27a"; ctx.lineWidth = 6; roundRect(ctx, px, py, ps, ps, 28); ctx.stroke();
+  // name block
+  const nx = px + ps + 44, nw = W - nx - 60;
+  const parts = p.name.split(/\s+/);
+  const first = parts.length > 1 ? parts.slice(0, -1).join(" ") : "", last = parts[parts.length - 1];
+  ctx.fillStyle = "#fff";
+  fitText(ctx, first, nw, 54, 600); ctx.fillText(first, nx, py + 70);
+  fitText(ctx, last.toUpperCase(), nw, 92); ctx.fillText(last.toUpperCase(), nx, py + 160);
+  const nick = prof.nickname ? prof.nickname.split(",")[0].replace(/^["“]|["”]$/g, "").trim() : "";
+  if (nick) { ctx.fillStyle = "#2fd27a"; fitText(ctx, `“${nick}”`, nw, 40, 600); ctx.fillText(`“${nick}”`, nx, py + 214); }
+  ctx.fillStyle = "rgba(255,255,255,.8)"; ctx.font = `500 32px ${CARD_FONT}`;
+  const sub = [COUNTRY_NAMES[p.country] || p.country, p.seed ? `Seed ${p.seed}` : null].filter(Boolean).join("  ·  ");
+  ctx.fillText(sub, nx, py + 274);
+  // status pill
+  const statusTxt = p.status === "champion" ? "WORLD CHAMPION" : p.status === "out" ? `OUT IN THE ${(ROUND_NAME[p.eliminated_in] || "").toUpperCase()}` : "STILL IN";
+  ctx.font = `800 30px ${CARD_FONT}`;
+  const sw = ctx.measureText(statusTxt).width + 48;
+  ctx.fillStyle = p.status === "out" ? "rgba(255,255,255,.16)" : "#2fd27a";
+  roundRect(ctx, 72, 510, sw, 58, 29); ctx.fill();
+  ctx.fillStyle = p.status === "out" ? "#fff" : "#06210f"; ctx.fillText(statusTxt, 96, 550);
+  const pz = prize(pid);
+  if (pz) {
+    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.font = `600 30px ${CARD_FONT}`; ctx.textAlign = "right";
+    ctx.fillText(`Prize money ${money(pz.banked)}`, W - 72, 550); ctx.textAlign = "left";
+  }
+  // stat tiles
+  const tiles = t ? [
+    ["Average", fmt(t.avg)], ["Best match avg", fmt(t.best)], ["Won–lost", `${t.won}–${t.played - t.won}`],
+    ...(SR_ACTIVE() && t.has.n180 ? [["180s", String(t.n180)], ["Checkout %", fmt(t.coPct, 1)], ["High checkout", String(t.coHi ?? "–")]] : []),
+  ] : [];
+  const cols = 3, tw2 = (W - 144 - 2 * 24) / cols, th = 150;
+  tiles.forEach(([k, v], i) => {
+    const x = 72 + (i % cols) * (tw2 + 24), y = 610 + Math.floor(i / cols) * (th + 24);
+    ctx.fillStyle = "rgba(255,255,255,.09)"; roundRect(ctx, x, y, tw2, th, 20); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.font = `600 26px ${CARD_FONT}`; ctx.fillText(k.toUpperCase(), x + 26, y + 46);
+    ctx.fillStyle = "#fff"; ctx.font = `800 64px ${CARD_FONT}`; ctx.fillText(v, x + 26, y + 120);
+  });
+  if (!tiles.length) { ctx.fillStyle = "rgba(255,255,255,.8)"; ctx.font = `500 34px ${CARD_FONT}`; ctx.fillText("First match still to come.", 72, 680); }
+  // results
+  let y = 610 + Math.ceil(tiles.length / cols) * (th + 24) + 40;
+  const ms = allMatches().filter(m => m.p.includes(pid) && m.status === "done");
+  ctx.font = `600 30px ${CARD_FONT}`;
+  for (const m of ms.slice(-4)) {
+    const s = m.p.indexOf(pid), won = m.winner === s;
+    ctx.fillStyle = won ? "#2fd27a" : "#ff8a8a"; ctx.font = `800 30px ${CARD_FONT}`;
+    ctx.fillText(won ? "W" : "L", 72, y);
+    ctx.fillStyle = "#fff"; ctx.font = `600 30px ${CARD_FONT}`;
+    const opp = player(m.p[1 - s]);
+    const line = `${ROUND_SHORT[m.round]}  ${m.score[s]}–${m.score[1 - s]} v ${opp ? opp.name : "?"}`;
+    ctx.fillText(line, 118, y);
+    const a = stat(m, s, "avg");
+    if (has(a)) { ctx.textAlign = "right"; ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.fillText(`avg ${fmt(a)}`, W - 72, y); ctx.textAlign = "left"; }
+    y += 52;
+  }
+  const nx2 = allMatches().find(m => m.p.includes(pid) && (m.status === "scheduled" || m.status === "live") && m.p[0] && m.p[1]);
+  if (nx2 && p.status !== "out") {
+    const opp = player(nx2.p[1 - nx2.p.indexOf(pid)]);
+    const when = nx2.date ? niceDate(nx2.date, { weekday: "short", day: "numeric", month: "short" }) : "";
+    y = Math.max(y + 10, tiles.length ? 0 : 760);
+    ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.font = `600 26px ${CARD_FONT}`; ctx.fillText("NEXT", 72, y);
+    ctx.fillStyle = "#fff"; ctx.font = `700 38px ${CARD_FONT}`;
+    fitText(ctx, `${ROUND_NAME[nx2.round]} v ${opp ? opp.name : "?"}`, W - 144, 38, 700);
+    ctx.fillText(`${ROUND_NAME[nx2.round]} v ${opp ? opp.name : "?"}`, 72, y + 50);
+    if (when) { ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.font = `500 30px ${CARD_FONT}`; ctx.fillText(`${when}${nx2.time ? `, ${nx2.time}` : ""}`, 72, y + 94); }
+  }
+  // footer
+  ctx.fillStyle = "rgba(255,255,255,.7)"; ctx.font = `500 26px ${CARD_FONT}`;
+  ctx.fillText(`${location.host}${location.pathname}`.replace(/\/$/, ""), 72, H - 56);
+  ctx.textAlign = "right";
+  ctx.fillText(`Unofficial fan dashboard${im ? " · Photo: Wikimedia Commons" : ""}`, W - 72, H - 56);
+  ctx.textAlign = "left";
+  return c;
+}
+function canvasBlob(c) { return new Promise((res, rej) => { try { c.toBlob(b => b ? res(b) : rej(new Error("empty")), "image/png"); } catch (e) { rej(e); } }); }
+async function openCard(pid) {
+  const p = player(pid);
+  if (!p) return;
+  box(`<h3 style="margin-top:0">Player card</h3><p class="note">Making the image…</p>`);
+  let c = await drawCard(pid), blob;
+  try { blob = await canvasBlob(c); } catch { c = await drawCard(pid, false); blob = await canvasBlob(c); } // photo blocked by the browser
+  const url = URL.createObjectURL(blob);
+  const fname = `${pid}-world-championship-card.png`;
+  const file = typeof File === "function" ? new File([blob], fname, { type: "image/png" }) : null;
+  const canShare = file && navigator.canShare && navigator.canShare({ files: [file] });
+  box(`<h3 style="margin-top:0">${esc(p.name)} card</h3>
+    <img src="${url}" alt="Player card for ${esc(p.name)}" style="width:100%;border-radius:10px;display:block">
+    <div class="toolbar" style="margin-top:12px">
+      ${canShare ? `<button class="btn primary" id="cardShare">Share</button>` : ""}
+      <a class="btn ${canShare ? "" : "primary"}" href="${url}" download="${fname}">Download image</a>
+    </div>`);
+  const sh = $("#cardShare");
+  if (sh) sh.onclick = () => navigator.share({ files: [file], title: `${p.name} at the World Darts Championship` }).catch(() => {});
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-card]");
+  if (b) openCard(b.dataset.card);
 });
 
 function themeNow() { return document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
