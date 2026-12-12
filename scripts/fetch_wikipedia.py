@@ -566,6 +566,30 @@ def _place_extra(matches: list[dict], t: dict):
         return
 
 
+PRIZE_ROWS = [("winner", "W"), ("runner", "F"), ("semi", "SF"), ("quarter", "QF"), ("fourth", "R4"),
+              ("third", "R3"), ("second", "R2"), ("first", "R1"), ("last 16", "R4"), ("last 32", "R3"),
+              ("last 64", "R2"), ("last 128", "R1")]
+
+
+def prize_money(text: str) -> dict:
+    """{'W': 1000000, 'F': 400000, 'SF': ..., 'R1': 15000}: what a player earns for going out in each round."""
+    sec = wt.section(text, r"prize money")
+    out = {}
+    for tb in wt.tables(sec):
+        for row in tb.rows:
+            cells = [wt.plain(c.raw) for c in row]
+            label = (cells[0] if cells else "").lower()
+            money = next((c for c in reversed(cells) if "£" in c), "")
+            amount = re.sub(r"[^\d]", "", money)
+            if not amount:
+                continue
+            for word, key in PRIZE_ROWS:
+                if word in label and key not in out:
+                    out[key] = int(amount)
+                    break
+    return out
+
+
 # ---------------------------------------------------------------- player articles
 
 INFOBOX_KEYS = {
@@ -740,6 +764,7 @@ def main():
         (OUT / "raw" / "tournament.wiki").write_text(text, encoding="utf-8")
 
     t = build_tournament(text, config)
+    t["prize_money"] = prize_money(text)
     if not args.from_file:
         resolve_players(t["matches"])
     for m in t["matches"]:

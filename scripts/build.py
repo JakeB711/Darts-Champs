@@ -210,6 +210,7 @@ def build():
         "sources": sources,
         "bracket_order_reliable": bool(wiki and wiki.get("bracket_order_reliable")),
         "current_round": current_round,
+        "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
         "players": players,
         "matches": [{k: v for k, v in m.items() if v not in (None, [], {}) or k in ("p", "winner", "score")}

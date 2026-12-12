@@ -62,6 +62,20 @@ function pname(pid, { link = true, seed = true, flagOn = true } = {}) {
 function stat(m, side, key) { return m.stats && m.stats[side] ? m.stats[side][key] : undefined; }
 const SR_ACTIVE = () => !!(state.site && state.site.sources.sportradar && state.site.sources.sportradar.enabled && state.site.sources.sportradar.active);
 
+/* ------------------------------------------------------------------ prize money */
+const money = v => v >= 1e6 ? `£${(v / 1e6).toFixed(v % 1e6 ? 1 : 0)}m` : `£${Math.round(v / 1000)}k`;
+/* What a player has banked so far, and what one more win would make it. */
+function prize(pid) {
+  const pm = state.site.prize_money || {};
+  const p = player(pid);
+  if (!p || !pm.R1) return null;
+  if (p.status === "champion") return { banked: pm.W, next: null };
+  if (p.status === "out") return { banked: pm[p.eliminated_in] || 0, next: null };
+  const r = ROUNDS[Math.min(p.won, ROUNDS.length - 1)];
+  const nextKey = p.won + 1 < ROUNDS.length ? ROUNDS[p.won + 1] : "W";
+  return { banked: pm[r], next: pm[nextKey] };
+}
+
 /* ------------------------------------------------------------------ data */
 async function load() {
   const bust = `?t=${Math.floor(Date.now() / 60000)}`; // GitHub Pages caches for 10 min; refresh at most each minute
@@ -309,10 +323,11 @@ const LB_COLS = [
   { k: "legDiff", label: "Legs +/-", d: 0 },
   { k: "played", label: "Played", d: 0 },
   { k: "won", label: "Won", d: 0 },
+  { k: "prize", label: "Prize money", money: true, title: "Banked so far: the prize for going out at the player's current stage" },
 ];
 const lb = { round: "all", sort: "avg", asc: false };
 function renderLeaders() {
-  const tots = Object.values(playerTotals(lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA }));
+  const tots = Object.values(playerTotals(lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA, prize: lb.round === "all" ? (prize(r.pid) || {}).banked : null }));
   const cols = LB_COLS.filter(c => !c.sr || SR_ACTIVE());
   if (!cols.some(c => c.k === lb.sort)) lb.sort = "avg";
   const key = lb.sort;
@@ -331,7 +346,7 @@ function renderLeaders() {
     return `<tr class="${p && p.status === "out" ? "out" : ""}"><td class="rank">${i + 1}</td><td>${pname(r.pid)}</td>${cols.map(c => {
       let v = r[c.k];
       if (c.sr && c.k !== "coPct" && c.k !== "coHi" && !r.has[c.k]) v = null;
-      return `<td class="num">${has(v) ? (c.k === "legDiff" && v > 0 ? "+" : "") + fmt(v, c.d) : "–"}</td>`;
+      return `<td class="num">${has(v) ? (c.money ? money(v) : (c.k === "legDiff" && v > 0 ? "+" : "") + fmt(v, c.d)) : "–"}</td>`;
     }).join("")}</tr>`;
   }).join("");
   return `<h2>Leaderboards</h2><p class="lead">Every player's numbers at this tournament. Click a column to sort. Greyed-out players are knocked out.</p>
@@ -410,6 +425,8 @@ function renderPlayer(pid) {
     ["Played", t.played], ["Won", t.won], ["Average", fmt(t.avg)], ["Best match avg", fmt(t.best)],
     ...(SR_ACTIVE() && t.has.n180 ? [["180s", t.n180], ["Checkout %", fmt(t.coPct, 1)], ["High checkout", t.coHi ?? "–"]] : []),
   ] : [];
+  const pz = prize(pid);
+  if (pz) kpis.push(["Prize money", `${money(pz.banked)}${pz.next ? `<span class="note"> · ${money(pz.next)} with one more win</span>` : ""}`]);
   const mrows = ms.map(m => {
     const side = m.p.indexOf(pid), opp = m.p[1 - side];
     const res = m.status === "done" ? (m.winner === side ? "Won" : "Lost") : m.status === "live" ? "Live" : "To play";
@@ -779,6 +796,19 @@ document.addEventListener("pointermove", e => {
   tip.style.left = `${x}px`; tip.style.top = `${e.clientY + 14}px`;
 });
 
+function themeNow() { return document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+function themeIcon() { const b = $("#themeBtn"); if (b) b.textContent = themeNow() === "dark" ? "☀" : "☾"; }
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  themeIcon();
+  try { localStorage.setItem("pdcwc-theme", t); } catch { /* private mode */ }
+}
+document.addEventListener("click", e => {
+  if (!e.target.closest("#themeBtn")) return;
+  setTheme(themeNow() === "dark" ? "light" : "dark");
+});
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
 window.addEventListener("hashchange", route);
 (async function init() {
   try {
@@ -788,7 +818,7 @@ window.addEventListener("hashchange", route);
     console.error(err);
     return;
   }
-  renderTopbar(); renderFooter();
+  renderTopbar(); renderFooter(); themeIcon();
   await route();
   // Pick up new results without a reload while the page is open.
   setInterval(async () => {

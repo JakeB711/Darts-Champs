@@ -1,0 +1,16 @@
+{
+  "name": "World Darts Championship 2026/27 dashboard",
+  "short_name": "Darts WC",
+  "description": "Unofficial fan dashboard: results, bracket, stats and a bracket predictor.",
+  "start_url": "./#/today",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e0c22",
+  "theme_color": "#2b0f63",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
