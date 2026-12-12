@@ -200,6 +200,7 @@ def build():
                     break
         if prof:
             profiles[pid] = prof
+            players[pid]["rank"] = profile_rank(prof)
 
     played = [m for m in matches if m["status"] == "done"]
     current_round = next((r for r in ROUND_KEYS if any(m["status"] != "done" for m in matches if m["round"] == r)), "F")
@@ -210,6 +211,9 @@ def build():
         "sources": sources,
         "bracket_order_reliable": bool(wiki and wiki.get("bracket_order_reliable")),
         "current_round": current_round,
+        "history": history_summary() if sr_on else [],
+        "nine_darters": ((wiki or {}).get("nine_darters") or []) + config["tournament"].get("nine_darters", []),
+        "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
         "players": players,
         "matches": [{k: v for k, v in m.items() if v not in (None, [], {}) or k in ("p", "winner", "score")}
@@ -219,6 +223,56 @@ def build():
     write_json(DATA / "profiles.json", profiles, compact=True)
     print(f"build: {len(players)} players, {len(played)} matches finished, current round {current_round}"
           f"{' (site.json updated)' if changed else ''}")
+
+
+def profile_rank(prof: dict):
+    """Current PDC ranking, or the latest season-end ranking from the performance timeline."""
+    if isinstance(prof.get("current_rank"), int):
+        return prof["current_rank"]
+    tl = prof.get("timeline") or {}
+    for row in tl.get("rows", []):
+        if "ranking" in row["event"].lower():
+            for v in reversed(row["results"]):
+                if str(v).strip().isdigit():
+                    return int(v)
+    return None
+
+
+def history_summary() -> list[dict]:
+    """Totals and records for past editions (from Sportradar), for the records page."""
+    hist = read_json(DATA / "sportradar" / "history.json", {}) or {}
+    out = []
+    for sid, ed in hist.get("editions", {}).items():
+        ms = [m for m in ed.get("matches", []) if m.get("status") in ("closed", "ended")]
+        if not ms:
+            continue
+        ms.sort(key=lambda m: m.get("start_time") or "")
+        running, total, avgs = [], 0, []
+        best_avg = best_180 = best_co = None
+        for m in ms:
+            c = m.get("competitors", [])
+            n = 0
+            for i, comp in enumerate(c):
+                st = comp.get("stats") or {}
+                n += st.get("scores_180s") or 0
+                opp = display_name(c[1 - i]["name"]) if len(c) == 2 else ""
+                who = display_name(comp["name"])
+                rnd = SR_ROUNDS.get(m.get("round") or "", "")
+                if st.get("average_3_darts"):
+                    avgs.append(st["average_3_darts"])
+                    if not best_avg or st["average_3_darts"] > best_avg["value"]:
+                        best_avg = {"value": st["average_3_darts"], "player": who, "opponent": opp, "round": rnd}
+                if st.get("highest_checkout") and (not best_co or st["highest_checkout"] > best_co["value"]):
+                    best_co = {"value": st["highest_checkout"], "player": who, "opponent": opp, "round": rnd}
+                if st.get("scores_180s") is not None and (not best_180 or st["scores_180s"] > best_180["value"]):
+                    best_180 = {"value": st["scores_180s"], "player": who, "opponent": opp, "round": rnd}
+            total += n
+            running.append(total)
+        out.append({"name": ed.get("name"), "year": ed.get("year"), "matches": len(ms), "total_180": total,
+                    "avg": round(sum(avgs) / len(avgs), 2) if avgs else None, "best_avg": best_avg,
+                    "best_180": best_180, "best_co": best_co, "running_180": running})
+    out.sort(key=lambda e: e.get("year") or "")
+    return out
 
 
 def strip_volatile_compare(site: dict) -> dict:

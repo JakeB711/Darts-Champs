@@ -7,6 +7,7 @@
     "end_date": "2027-01-03",
     "timezone": "Europe/London",
     "players": 128,
+    "prize_money": {"W": 1000000, "F": 400000, "SF": 200000, "QF": 100000, "R4": 60000, "R3": 35000, "R2": 25000, "R1": 15000},
     "rounds": [
       {"key": "R1", "name": "First round", "best_of_sets": 5},
       {"key": "R2", "name": "Second round", "best_of_sets": 5},

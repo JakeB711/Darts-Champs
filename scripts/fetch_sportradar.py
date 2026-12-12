@@ -116,6 +116,8 @@ def fetch_day(day: str, key: str, scfg: dict, meta: dict, budget: Budget) -> boo
     if not ours:
         for n in seen[:15]:
             print(f"  seen: {n}")
+    if ours and not meta.get("competition_id"):
+        meta["competition_id"] = ours[0]["sport_event"]["sport_event_context"].get("competition", {}).get("id")
     if ours and not meta.get("season_id"):
         sid = ours[0]["sport_event"]["sport_event_context"]["season"]["id"]
         meta["season_id"] = sid
@@ -136,10 +138,47 @@ def day_is_done(day: str) -> bool:
     return all(m.get("status") in ("closed", "ended", "cancelled", "postponed") for m in saved["matches"])
 
 
+def fetch_history(key: str, scfg: dict, meta: dict, budget: Budget, editions: int = 3):
+    """Past World Championships from the same competition, for the records page. Fetched once and kept:
+    about 1 request for the season list and 1 per edition."""
+    path = OUT / "history.json"
+    hist = read_json(path, {}) or {}
+    comp = meta.get("competition_id")
+    if not comp:
+        print("sportradar: history needs the competition id, found on the first daily fetch")
+        return
+    level = scfg.get("access_level", "trial")
+    if not hist.get("seasons_list"):
+        data = get(f"competitions/{comp}/seasons.json", key, level, budget)
+        hist["seasons_list"] = [{"id": x.get("id"), "name": x.get("name"), "year": x.get("year"),
+                                 "start_date": x.get("start_date")} for x in data.get("seasons", [])]
+    today = now_utc().date().isoformat()
+    past = [x for x in hist["seasons_list"] if x["id"] != meta.get("season_id") and (x.get("start_date") or "9") < today]
+    past.sort(key=lambda x: x.get("start_date") or "", reverse=True)
+    hist.setdefault("editions", {})
+    for season in past[:editions]:
+        if hist["editions"].get(season["id"], {}).get("complete"):
+            continue
+        matches, start = [], 0
+        while True:
+            data = get(f"seasons/{season['id']}/summaries.json?start={start}&limit=100", key, level, budget)
+            batch = data.get("summaries", [])
+            matches += [trim(x) for x in batch]
+            if len(batch) < 100 or start >= 1000:
+                break
+            start += 100
+        hist["editions"][season["id"]] = {"name": season["name"], "year": season.get("year"),
+                                          "start_date": season.get("start_date"), "matches": matches, "complete": True}
+        print(f"sportradar: history: {season['name']}: {len(matches)} matches")
+    hist["fetched_at"] = iso(now_utc())
+    write_json(path, hist, compact=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="fetch one date (YYYY-MM-DD) whatever the schedule says")
     ap.add_argument("--backfill", action="store_true", help="fetch every past tournament day not saved as finished")
+    ap.add_argument("--history", action="store_true", help="fetch past editions for the records page if not saved yet")
     args = ap.parse_args()
 
     config = load_config()
@@ -189,6 +228,10 @@ def main():
     try:
         for d in days:
             fetch_day(d, key, scfg, meta, budget)
+        hist = read_json(OUT / "history.json", {}) or {}
+        incomplete = not hist.get("editions") or any(not e.get("complete") for e in hist["editions"].values())
+        if args.history or (meta.get("competition_id") and incomplete):
+            fetch_history(key, scfg, meta, budget)
         meta.pop("auth_failed_at", None)
     except RuntimeError as e:
         print(f"sportradar: {e}", file=sys.stderr)
