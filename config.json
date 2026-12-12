@@ -25,6 +25,17 @@
       "fallback_articles": ["2026–27 PDC World Darts Championship"],
       "fetch_player_profiles": true
     },
+    "odds": {
+      "enabled": true,
+      "provider": "OddsPapi",
+      "tournament_match": ["world", "championship"],
+      "bookmakers": ["pinnacle", "betfair-ex", "bet365", "paddypower", "williamhill", "skybet", "betfred", "unibet"],
+      "sharp": ["pinnacle", "betfair-ex"],
+      "request_cap_30_days": 1500,
+      "fixtures_every_hours": 3,
+      "odds_every_hours": 4,
+      "hours_ahead": 12
+    },
     "sportradar": {
       "enabled": true,
       "access_level": "trial",

@@ -79,6 +79,14 @@ jobs:
           SPORTRADAR_API_KEY: ${{ secrets.SPORTRADAR_API_KEY }}
         run: python fetch_sportradar.py ${{ inputs.backfill && '--backfill' || '' }}
 
+      - name: Bookmaker odds
+        if: steps.window.outputs.active == 'true'
+        continue-on-error: true
+        working-directory: scripts
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python fetch_odds.py
+
       - name: Past results for the Elo model
         if: steps.window.outputs.active == 'true'
         continue-on-error: true

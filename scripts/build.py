@@ -204,6 +204,7 @@ def build():
             players[pid]["rank"] = profile_rank(prof)
 
     model = apply_model(config, players, matches)
+    market = apply_market(config, players, matches) if source_enabled(config, "odds") else None
 
     played = [m for m in matches if m["status"] == "done"]
     current_round = next((r for r in ROUND_KEYS if any(m["status"] != "done" for m in matches if m["round"] == r)), "F")
@@ -219,6 +220,7 @@ def build():
         "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
         "model": model,
+        "market": market,
         "odds": (model or {}).pop("odds", None),
         "players": players,
         "matches": [{k: v for k, v in m.items() if v not in (None, [], {}) or k in ("p", "winner", "score")}
@@ -228,6 +230,54 @@ def build():
     write_json(DATA / "profiles.json", profiles, compact=True)
     print(f"build: {len(players)} players, {len(played)} matches finished, current round {current_round}"
           f"{' (site.json updated)' if changed else ''}")
+
+
+BOOK_NAMES = {"pinnacle": "Pinnacle", "betfair-ex": "the Betfair exchange"}
+
+
+def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | None:
+    """Bookmakers' view of each match, with the margin taken out.
+
+    Uses a sharp book (Pinnacle, then the Betfair exchange) when it has a price, otherwise the
+    median across the bookmakers fetched. Adds m["market"] = {"p": side 0's chance, "src", "at"}."""
+    store = read_json(DATA / "odds" / "matches.json", {}) or {}
+    fixtures = store.get("fixtures") or {}
+    if not fixtures:
+        return None
+    sharp = config["sources"]["odds"].get("sharp", [])
+    n = 0
+    for m in matches:
+        a, b = m["p"]
+        if not a or not b:
+            continue
+        na, nb = players[a]["name"], players[b]["name"]
+        for f in fixtures.values():
+            fa, fb = f.get("p") or [None, None]
+            if not f.get("books") or not fa or not fb:
+                continue
+            if names_match(fa, na) and names_match(fb, nb):
+                flip = False
+            elif names_match(fa, nb) and names_match(fb, na):
+                flip = True
+            else:
+                continue
+            fair = {}
+            for book, (pa, pb) in f["books"].items():
+                ia, ib = 1 / pa, 1 / pb
+                fair[book] = ia / (ia + ib)
+            src = next((bk for bk in sharp if bk in fair), None)
+            if src:
+                p, label = fair[src], BOOK_NAMES.get(src, src)
+            else:
+                vals = sorted(fair.values())
+                mid = len(vals) // 2
+                p = vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2
+                label = f"the median of {len(vals)} bookmakers"
+            m["market"] = {"p": round(1 - p if flip else p, 3), "src": label, "at": f.get("fetched")}
+            n += 1
+            break
+    print(f"build: bookmaker prices for {n} matches")
+    return {"provider": store.get("provider", "OddsPapi"), "matches": n}
 
 
 def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None:
