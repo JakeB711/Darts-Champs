@@ -235,7 +235,38 @@ function renderFooter() {
   $("#footer").innerHTML = `
     <p>Data updated ${esc(ago(state.site.generated_at))} · checked every 30 minutes during play.</p>
     <p>${parts.join(" ")}</p>
-    <p>Unofficial fan site. Not affiliated with or endorsed by the PDC. <a href="https://github.com/jakeb711/darts-champs">Source on GitHub</a>.</p>`;
+    <p>Unofficial fan site. Not affiliated with or endorsed by the PDC. <a href="#/about">About and credits</a> · <a href="https://github.com/jakeb711/darts-champs">Source on GitHub</a>.</p>`;
+}
+
+/* ------------------------------------------------------------------ About and credits */
+function renderAbout() {
+  const s = state.site.sources || {};
+  const wurl = (s.wikipedia && s.wikipedia.url) || "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship";
+  return `<h2>About and credits</h2>
+    <div class="about">
+    <section class="msec"><h3>What this is</h3>
+      <p>An unofficial fan dashboard for the PDC World Darts Championship at Alexandra Palace. It is not affiliated with, endorsed by or connected to the Professional Darts Corporation, Sportradar, Wikipedia or any broadcaster or bookmaker. Names of players and events are used only to describe them.</p>
+      <p>The data updates about every 30 minutes during play. Results can lag the TV by up to half an hour.</p></section>
+
+    <section class="msec"><h3>Where the data comes from</h3>
+      <ul>
+        <li><b>Draw, results, set scores, averages, player profiles and past results</b> come from <a href="https://en.wikipedia.org/">Wikipedia</a> (this year's article: <a href="${esc(wurl)}">${esc((s.wikipedia && s.wikipedia.article) || "PDC World Darts Championship")}</a>; past results from the articles on PDC majors and European Tour events since 2018). Wikipedia text is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0</a> licence. Credit goes to the Wikipedia contributors; see each article's history for the authors. Data adapted from Wikipedia is shared under the same licence. It's published in this site's <a href="https://github.com/jakeb711/darts-champs/tree/main/data">data folder</a>.</li>
+        <li><b>Order of Merit</b> figures come from Wikipedia's copy of the PDC's ranking table, under the same licence.</li>
+        <li><b>Player photos</b> come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. Each player page links to the photo's own page, which gives its author and licence.</li>
+        <li><b>Match statistics</b> (180s, checkouts, 100+ and 140+ scores, and averages where Wikipedia has none) come from Sportradar.</li>
+        <li><b>Bookmaker prices</b> come from the OddsPapi API. The site shows only chances with the bookmakers' margin taken out, never odds, and links to no bookmaker.</li>
+      </ul></section>
+
+    <section class="msec"><h3>The predictions</h3>
+      <p>Win chances, title odds and the storylines' "upset" tags come from an Elo model of past PDC results plus each player's scoring and form at this tournament. <a href="#/odds">How the model works, and how it did on past World Championships</a>. It's a guide for fans, not betting advice.</p>
+      <p class="note">If you bet, please do so responsibly. 18+ only. For free, confidential support visit <a href="https://www.begambleaware.org/">BeGambleAware.org</a>.</p></section>
+
+    <section class="msec"><h3>Your data</h3>
+      <p>The site has no accounts, cookies or tracking. Your bracket picks, friends league and theme are kept only in your own browser. A share link carries your picks in the link itself.</p></section>
+
+    <section class="msec"><h3>Corrections</h3>
+      <p>Spotted something wrong? Results come from Wikipedia, so a fix there reaches this site at the next update. For problems with the site itself, <a href="https://github.com/jakeb711/darts-champs/issues">open an issue on GitHub</a>.</p></section>
+    </div>`;
 }
 
 /* ------------------------------------------------------------------ match page (#/match/R1-3) */
@@ -1425,7 +1456,7 @@ function autofill() {
 }
 
 /* ------------------------------------------------------------------ router and events */
-const VIEWS = { match: renderMatch, odds: renderOdds, h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
+const VIEWS = { about: renderAbout, match: renderMatch, odds: renderOdds, h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
 async function route() {
   const [, view = "today", ...rest] = (location.hash || "#/today").split("/");
   const param = rest.length ? decodeURIComponent(rest.join("/")) : null;

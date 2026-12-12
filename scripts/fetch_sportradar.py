@@ -233,12 +233,15 @@ def main():
         if args.history or (meta.get("competition_id") and incomplete):
             fetch_history(key, scfg, meta, budget)
         meta.pop("auth_failed_at", None)
+        meta.pop("last_error", None)
     except RuntimeError as e:
         print(f"sportradar: {e}", file=sys.stderr)
+        meta["last_error"] = {"at": iso(now_utc()), "message": str(e).replace(key, "***")[:300]}
         if "refused the key" in str(e):
             meta["auth_failed_at"] = iso(now_utc())
     except requests.RequestException as e:
         print(f"sportradar: request failed: {e}", file=sys.stderr)
+        meta["last_error"] = {"at": iso(now_utc()), "message": f"request failed: {type(e).__name__}"}
     finally:
         meta["requests_last_30_days"] = len(budget.log)
         write_json(OUT / "meta.json", meta)
