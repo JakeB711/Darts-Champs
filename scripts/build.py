@@ -125,6 +125,7 @@ def build():
                 t = dt.datetime.fromisoformat(sm["start_time"].replace("Z", "+00:00")).astimezone(UK)
                 target["date"] = target["date"] or t.date().isoformat()
                 target["time"] = target["time"] or t.strftime("%H:%M")
+                target["planned"] = t.strftime("%Y-%m-%dT%H:%M")  # Sportradar's start time for this match
             target["sr_status"] = sm.get("status")
             if sm.get("winner_id"):
                 target["sr_winner"] = 1 if (sm["winner_id"] == sides[1]["id"]) else 0
@@ -253,7 +254,13 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
         na, nb = players[a]["name"], players[b]["name"]
         for f in fixtures.values():
             fa, fb = f.get("p") or [None, None]
-            if not f.get("books") or not fa or not fb:
+            if not fa or not fb:
+                continue
+            if not m.get("planned") and f.get("start") and m["status"] != "done" and (
+                    (names_match(fa, na) and names_match(fb, nb)) or (names_match(fa, nb) and names_match(fb, na))):
+                t = dt.datetime.fromisoformat(f["start"].replace("Z", "+00:00")).astimezone(UK)
+                m["planned"] = t.strftime("%Y-%m-%dT%H:%M")  # the bookmakers' listed start
+            if not f.get("books"):
                 continue
             if names_match(fa, na) and names_match(fb, nb):
                 flip = False

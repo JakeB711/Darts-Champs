@@ -280,9 +280,64 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
 
 /* ------------------------------------------------------------------ Today */
-function matchCard(m) {
+/* ------------------------------------------------------------------ estimated start times
+   Each match's start, estimated from its listed start (Sportradar or the bookmakers), the order of
+   play and how long matches of its length usually take. On the day, a match in play pushes back
+   the ones after it by its expected remaining time. */
+const SET_MIN = 12, CHANGEOVER_MIN = 8;
+function expSetsLeft(k, a, b, p = 0.5) { // expected sets still to play from a score of a-b in a race to k
+  const memo = {};
+  const f = (x, y) => {
+    if (x >= k || y >= k) return 0;
+    const key = x * 16 + y;
+    if (memo[key] === undefined) memo[key] = 1 + p * f(x + 1, y) + (1 - p) * f(x, y + 1);
+    return memo[key];
+  };
+  return f(a, b);
+}
+function ukNow() {
+  const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false })
+    .formatToParts(new Date()).map(x => [x.type, x.value]));
+  return { date: `${parts.year}-${parts.month}-${parts.day}`, min: Number(parts.hour) % 24 * 60 + Number(parts.minute) };
+}
+const toMin = hhmm => hhmm && /^\d{1,2}:\d{2}/.test(hhmm) ? Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5)) : null;
+const fromMin = v => { const r = Math.round(v / 5) * 5; return `${String(Math.floor(r / 60) % 24).padStart(2, "0")}:${String(r % 60).padStart(2, "0")}`; };
+function estimateStarts(list, day) {
+  const now = ukNow();
+  // Push estimates back from live progress only while the data is fresh; stale data would mislead.
+  const fresh = Date.now() - new Date(state.site.generated_at).getTime() < 45 * 60 * 1000;
+  const isToday = now.date === day && fresh;
+  const out = {};
+  let cursor = null;
+  for (const m of list.slice().sort((a, b) => (a.match_no || 999) - (b.match_no || 999))) {
+    const k = FIRST_TO[m.round] || 3;
+    const p = has(m.p_now) ? m.p_now : 0.5;
+    const planned = m.planned && m.planned.slice(0, 10) === day ? toMin(m.planned.slice(11)) : null;
+    if (cursor === null) cursor = toMin(m.time);
+    if (m.status === "done") {
+      if (isToday) cursor = Math.max(cursor ?? 0, now.min);
+      continue;
+    }
+    if (m.status === "live") {
+      const left = expSetsLeft(k, m.score[0] || 0, m.score[1] || 0, p);
+      cursor = Math.max(cursor ?? 0, now.min) + Math.max(5, (left - 0.5) * SET_MIN) + CHANGEOVER_MIN;
+      continue;
+    }
+    let est = Math.max(planned ?? cursor ?? 0, cursor ?? 0);
+    if (est === 0 && planned === null && cursor === null) continue;
+    const next = isToday && est <= now.min;
+    if (next) est = now.min;
+    out[m.id] = { est: fromMin(est), next, planned: planned !== null ? fromMin(planned) : null };
+    cursor = est + expSetsLeft(k, 0, 0, p) * SET_MIN + CHANGEOVER_MIN;
+  }
+  return out;
+}
+function matchCard(m, est) {
   const live = m.status === "live";
-  const badge = live ? `<span class="badge live">Live</span>` : m.status === "done" ? `<span class="badge done">Result</span>` : `<span class="badge">${esc(m.time || "TBC")}</span>`;
+  const e = est && est[m.id];
+  const when = e ? (e.next ? "Next up" : `~${e.est} est.`) : esc(m.time || "TBC");
+  const whenTip = e ? (e.next ? "Should start any minute" : `Estimated start, UK time${e.planned && e.planned !== e.est ? `. Listed for ${e.planned}, pushed back by earlier matches` : ""}`) : "";
+  const badge = live ? `<span class="badge live">Live</span>` : m.status === "done" ? `<span class="badge done">Result</span>` : `<span class="badge${e ? " est" : ""}" title="${esc(whenTip)}">${when}</span>`;
   const row = side => {
     const cls = m.winner === null || m.winner === undefined ? "" : (m.winner === side ? "win" : "lose");
     const sc = m.status === "done" || live ? (m.score[side] ?? "") : "";
@@ -339,8 +394,8 @@ function renderToday(param) {
       <span class="note">${playedToday} of ${list.length} matches finished · updated ${esc(ago(state.site.generated_at))}</span>
     </div>
     ${shockHtml}
-    ${Object.values(sessions).map(s => `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(matchCard).join("")}</div>`).join("")}
-    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from ${ELO() ? `Elo ratings built on past PDC results plus form at this tournament (<a href="#/odds">how it works</a>)` : "a simple model of ranking and averages at this tournament"}, so treat them as a guide. Click a match for its full stats.</p>`;
+    ${Object.values(sessions).map(s => { const est = estimateStarts(s.list, day); return `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(m => matchCard(m, est)).join("")}</div>`; }).join("")}
+    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from ${ELO() ? `Elo ratings built on past PDC results plus form at this tournament (<a href="#/odds">how it works</a>)` : "a simple model of ranking and averages at this tournament"}, so treat them as a guide. Start times are UK time. "est." times are estimates from the listed start and how long earlier matches are likely to run. Click a match for its full stats.</p>`;
 }
 
 /* ------------------------------------------------------------------ Bracket (shared by the predictor) */
