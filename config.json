@@ -47,6 +47,7 @@
       "season_id": "",
       "season_name_match": ["world", "championship"],
       "request_cap_30_days": 900,
+      "min_minutes_between": 15,
       "play_hours_uk": [12, 23]
     }
   },

@@ -1,8 +1,9 @@
 name: Update data
 
-# Every 30 minutes from 12:00 to 23:30 UK time (UTC = UK time in winter), during the tournament,
-# plus one run just after midnight for sessions that finish late and a morning run that refreshes
-# player profiles. The scripts check config.json, so runs outside the tournament dates do nothing.
+# GitHub's own schedule is best-effort and on this repo never fired, so the workflow keeps itself
+# going: each run on main ends by waiting, then starting the next run (every 10 minutes from 12:00
+# to 23:59 UK time, and once in the morning). It stops two days after the final. The cron lines
+# below are only a backup that restarts the chain if it ever breaks; a manual run does too.
 on:
   schedule:
     - cron: "*/30 12-23 11-31 12 *"
@@ -34,6 +35,7 @@ on:
 permissions:
   contents: write
   issues: write  # the failure alert
+  actions: write  # each run starts the next one
 
 concurrency:
   group: update-data
@@ -167,3 +169,40 @@ jobs:
           elif [ -n "$open" ]; then
             gh issue close "$open" --comment "Fixed itself: the latest run had no problems. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
+
+  # Start the next run. Lives in its own job so the update job's 15-minute limit doesn't apply to
+  # the wait. One run at a time (see concurrency), so extra starts from the backup cron just queue.
+  next:
+    needs: update
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: config.json
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wait=$(python3 - <<'PY'
+          import json, datetime as dt
+          from zoneinfo import ZoneInfo
+          c = json.load(open("config.json"))["tournament"]
+          now = dt.datetime.now(ZoneInfo("Europe/London"))
+          end = dt.date.fromisoformat(c["end_date"]) + dt.timedelta(days=2)
+          if now.date() > end:
+              print(-1)                      # tournament over: let the chain end
+          elif 12 <= now.hour <= 23:
+              print(600)                     # in play: every 10 minutes
+          else:
+              nxt = now.replace(hour=11, minute=50, second=0, microsecond=0)
+              if nxt <= now:
+                  nxt += dt.timedelta(days=1)
+              print(min(int((nxt - now).total_seconds()), 5 * 3600 + 40 * 60))
+          PY
+          )
+          if [ "$wait" -lt 0 ]; then echo "Tournament over, not starting another run."; exit 0; fi
+          echo "Next run in $((wait / 60)) minutes."
+          sleep "$wait"
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/update-data.yml/dispatches" -f ref=main

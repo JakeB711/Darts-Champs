@@ -223,6 +223,13 @@ def main():
             days.append(today.isoformat())
         days = [d for d in days if start.isoformat() <= d <= end.isoformat()
                 and d not in BREAK_DAYS and not day_is_done(d)]
+        # The site updates every 10 minutes; the trial's 1,000 requests a month only stretch to about
+        # one stats call every 15 minutes in play, so space them out (more when the budget runs low).
+        gap = int(scfg.get("min_minutes_between", 15)) * (2 if budget.left() < 150 else 1)
+        last = max(budget.log) if budget.log else None
+        if days and last and now_utc() - dt.datetime.fromisoformat(last.replace("Z", "+00:00")) < dt.timedelta(minutes=gap):
+            print(f"sportradar: last call under {gap} minutes ago; stats refresh on a later run")
+            days = []
         # A finished day can still have matches later on: only skip when its last match has finished
         # and it is past 23:00.
     try:

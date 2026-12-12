@@ -233,7 +233,7 @@ function renderFooter() {
   }
   if (SR_ACTIVE()) parts.push(`Match statistics from Sportradar.`);
   $("#footer").innerHTML = `
-    <p>Data updated ${esc(ago(state.site.generated_at))} · checked every 30 minutes during play.</p>
+    <p>Data updated ${esc(ago(state.site.generated_at))} · checked every 10 minutes during play.</p>
     <p>${parts.join(" ")}</p>
     <p>Unofficial fan site. Not affiliated with or endorsed by the PDC. <a href="#/about">About and credits</a> · <a href="https://github.com/jakeb711/darts-champs">Source on GitHub</a>.</p>`;
 }
@@ -246,7 +246,7 @@ function renderAbout() {
     <div class="about">
     <section class="msec"><h3>What this is</h3>
       <p>Darts Champs is an unofficial fan dashboard for the PDC World Darts Championship at Alexandra Palace. It is not affiliated with, endorsed by or connected to the Professional Darts Corporation, Sportradar, Wikipedia or any broadcaster or bookmaker. Names of players and events are used only to describe them.</p>
-      <p>The data updates about every 30 minutes during play. Results can lag the TV by up to half an hour.</p></section>
+      <p>The data updates about every 10 minutes during play. Results can lag the TV by up to 15 minutes, and match stats by up to 20.</p></section>
 
     <section class="msec"><h3>Where the data comes from</h3>
       <ul>
@@ -1734,5 +1734,5 @@ window.addEventListener("hashchange", route);
     if (state.site.generated_at !== before && !document.querySelector("#modal:not([hidden])") && document.activeElement?.tagName !== "INPUT") {
       renderTopbar(); renderFooter(); route();
     }
-  }, 5 * 60 * 1000);
+  }, 2 * 60 * 1000);
 })();
