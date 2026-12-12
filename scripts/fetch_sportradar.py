@@ -152,22 +152,23 @@ def fetch_history(key: str, scfg: dict, meta: dict, budget: Budget, editions: in
         data = get(f"competitions/{comp}/seasons.json", key, level, budget)
         hist["seasons_list"] = [{"id": x.get("id"), "name": x.get("name"), "year": x.get("year"),
                                  "start_date": x.get("start_date")} for x in data.get("seasons", [])]
-    past = [x for x in hist["seasons_list"] if x["id"] != meta.get("season_id")]
+    today = now_utc().date().isoformat()
+    past = [x for x in hist["seasons_list"] if x["id"] != meta.get("season_id") and (x.get("start_date") or "9") < today]
     past.sort(key=lambda x: x.get("start_date") or "", reverse=True)
     hist.setdefault("editions", {})
     for season in past[:editions]:
-        if season["id"] in hist["editions"]:
+        if hist["editions"].get(season["id"], {}).get("complete"):
             continue
         matches, start = [], 0
         while True:
-            data = get(f"seasons/{season['id']}/summaries.json?start={start}&limit=200", key, level, budget)
+            data = get(f"seasons/{season['id']}/summaries.json?start={start}&limit=100", key, level, budget)
             batch = data.get("summaries", [])
             matches += [trim(x) for x in batch]
-            if len(batch) < 200:
+            if len(batch) < 100 or start >= 1000:
                 break
-            start += 200
+            start += 100
         hist["editions"][season["id"]] = {"name": season["name"], "year": season.get("year"),
-                                          "start_date": season.get("start_date"), "matches": matches}
+                                          "start_date": season.get("start_date"), "matches": matches, "complete": True}
         print(f"sportradar: history: {season['name']}: {len(matches)} matches")
     hist["fetched_at"] = iso(now_utc())
     write_json(path, hist, compact=True)
@@ -228,8 +229,8 @@ def main():
         for d in days:
             fetch_day(d, key, scfg, meta, budget)
         hist = read_json(OUT / "history.json", {}) or {}
-        if args.history or (meta.get("competition_id") and len(hist.get("editions", {})) < 3
-                            and not hist.get("fetched_at")):
+        incomplete = not hist.get("editions") or any(not e.get("complete") for e in hist["editions"].values())
+        if args.history or (meta.get("competition_id") and incomplete):
             fetch_history(key, scfg, meta, budget)
         meta.pop("auth_failed_at", None)
     except RuntimeError as e:
