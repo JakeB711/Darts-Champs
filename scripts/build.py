@@ -368,6 +368,40 @@ def apply_order_of_merit(config: dict, players: dict, prize_money: dict) -> dict
             "drop_event": (config["tournament"].get("order_of_merit_drop") or {}).get("label") if drop else None}
 
 
+STAGE_SHORT = {0: "Prelim", 1: "R1", 3: "R2", 5: "R3", 7: "R4", 9: "QF", 10: "SF", 11: "F"}
+
+
+def apply_wc_history(events: list[dict], key_of: dict, players: dict):
+    """Each player's record at past World Championships in the model's results (2018 on), for the
+    storylines: p["wc"] = {"years": [...], "wins": n, "best": "SF", "best_avg": 101.2, "from": 2018}."""
+    wcs = [ev for ev in events if ev.get("event") == "WC"]
+    if not wcs:
+        return
+    first = min(ev["year"] for ev in wcs)
+    rec: dict = {}
+    for ev in wcs:
+        for m in ev["matches"]:
+            st = m.get("stage")
+            for side in (0, 1):
+                r = rec.setdefault(m["k"][side], {"years": set(), "wins": 0, "best": -1, "best_avg": None})
+                r["years"].add(ev["year"])
+                won = m["score"][side] > m["score"][1 - side]
+                r["wins"] += won
+                reach = (12 if won and st == 11 else st) if st is not None else -1
+                r["best"] = max(r["best"], reach)
+                a = (m.get("avg") or [None, None])[side]
+                if a and (r["best_avg"] is None or a > r["best_avg"]):
+                    r["best_avg"] = a
+    for pid, k in key_of.items():
+        r = rec.get(k)
+        p = players[pid]
+        if not r:
+            p["wc"] = {"years": [], "wins": 0, "from": first}
+            continue
+        p["wc"] = {"years": sorted(r["years"]), "wins": r["wins"], "from": first,
+                   "best": "W" if r["best"] == 12 else STAGE_SHORT.get(r["best"]), "best_avg": r["best_avg"]}
+
+
 def write_h2h(events: list[dict], key_of: dict):
     """All-time meetings between this year's players, from the past results the model uses.
 
@@ -415,6 +449,7 @@ def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None
             k = next((hk for hk, nm in elo.names.items() if names_match(nm, p["name"])), k)
         key_of[pid] = k
     write_h2h(events, key_of)
+    apply_wc_history(events, key_of, players)
     form = elo_mod.Form(params)
     ft = {r: first_to(config, r) for r in ROUND_KEYS}
     done = sorted((m for m in matches if m["status"] == "done"),

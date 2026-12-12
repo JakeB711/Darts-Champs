@@ -238,29 +238,115 @@ function renderFooter() {
     <p>Unofficial fan site. Not affiliated with or endorsed by the PDC. <a href="https://github.com/jakeb711/darts-champs">Source on GitHub</a>.</p>`;
 }
 
-/* ------------------------------------------------------------------ match detail modal */
-function openMatch(id) {
+/* ------------------------------------------------------------------ match page (#/match/R1-3) */
+const lastName = pid => { const p = player(pid); return p ? p.name.split(" ").slice(-1)[0] : "TBC"; };
+/* Running set score after each set, and the biggest deficit each side came back from. */
+function setRun(m) {
+  const sets = (m.sets || []).filter(st => Number.isInteger(st[0]) && Number.isInteger(st[1]));
+  let x = 0, y = 0;
+  const run = sets.map(st => { if (st[0] > st[1]) x++; else if (st[1] > st[0]) y++; return [x, y]; });
+  const down = [0, 1].map(side => Math.max(0, ...run.map(r => r[1 - side] - r[side])));
+  return { sets, run, down };
+}
+const STAT_ROWS = [["avg", "3-dart average", 2], ["n180", "180s", 0], ["n140", "140+", 0], ["n100", "100+", 0],
+  ["co_pct", "Checkout %", 1], ["co_n", "Checkouts", 0], ["co_hi", "Highest checkout", 0], ["co_100", "100+ checkouts", 0]];
+/* Two values side by side, each with a bar sized by its share of the pair. */
+function duel(label, a, b, d, unit = "") {
+  if (!has(a) && !has(b)) return "";
+  const va = Number(a) || 0, vb = Number(b) || 0, tot = va + vb;
+  const wa = tot ? (va / tot) * 100 : 50;
+  const best = has(a) && has(b) && va !== vb ? (va > vb ? 0 : 1) : -1;
+  return `<div class="duel"><span class="dv ${best === 0 ? "best" : ""}">${has(a) ? fmt(a, d) + unit : "–"}</span><span class="dl">${label}</span><span class="dv r ${best === 1 ? "best" : ""}">${has(b) ? fmt(b, d) + unit : "–"}</span>
+    <span class="dbar" aria-hidden="true"><i class="a" style="width:${wa.toFixed(1)}%"></i><i class="b" style="width:${(100 - wa).toFixed(1)}%"></i></span></div>`;
+}
+function renderMatch(id) {
   const m = M(id);
-  if (!m || (!m.p[0] && !m.p[1])) return;
-  const rows = [["avg", "3-dart average", 2, "max"], ["n180", "180s", 0, "max"], ["n140", "140+", 0, "max"], ["n100", "100+", 0, "max"],
-    ["co_pct", "Checkout %", 1, "max"], ["co_hi", "Highest checkout", 0, "max"], ["co_100", "100+ checkouts", 0, "max"]];
-  const statRows = rows.filter(([k]) => has(stat(m, 0, k)) || has(stat(m, 1, k))).map(([k, label, d]) => {
-    const a = stat(m, 0, k), b = stat(m, 1, k);
-    const best = has(a) && has(b) && a !== b ? (a > b ? 0 : 1) : -1;
-    return `<tr><td class="${best === 0 ? "best" : ""}">${fmt(a, d)}${k === "co_pct" && has(a) ? "%" : ""}</td><td>${label}</td><td class="${best === 1 ? "best" : ""}">${fmt(b, d)}${k === "co_pct" && has(b) ? "%" : ""}</td></tr>`;
-  }).join("");
-  const sets = (m.sets || []).map((s, i) => `<tr><td>${s[0] ?? ""}</td><td>Set ${i + 1}</td><td>${s[1] ?? ""}</td></tr>`).join("");
-  const scoreTxt = m.status === "scheduled" || m.status === "tbd" ? "v" : `${m.score[0] ?? 0}–${m.score[1] ?? 0}`;
-  box(`
-    <p class="note">${ROUND_NAME[m.round]}${m.date ? " · " + niceDate(m.date) : ""}${m.time ? " · " + esc(m.time) : ""}</p>
-    <div class="mhead">
-      <div class="pl">${pname(m.p[0])}</div>
+  if (!m || (!m.p[0] && !m.p[1])) return `<p class="empty">That match isn't in the draw yet. <a href="#/today">Back to today</a></p>`;
+  const [a, b] = m.p;
+  const isDone = m.status === "done", live = m.status === "live";
+  const bestOf = (FIRST_TO[m.round] || 3) * 2 - 1;
+  const scoreTxt = isDone || live ? `${m.score[0] ?? 0}–${m.score[1] ?? 0}` : "v";
+  const status = live ? `<span class="badge live">Live</span>` : isDone ? `<span class="badge done">Result</span>` : `<span class="badge">${esc(m.time || "TBC")}</span>`;
+  const head = `<div class="mhead mpage">
+      <div class="pl ${isDone && m.winner === 0 ? "won" : ""}">${a ? pname(a) : "TBC"}</div>
       <div class="big">${esc(scoreTxt)}</div>
-      <div class="pl">${pname(m.p[1])}</div>
+      <div class="pl ${isDone && m.winner === 1 ? "won" : ""}">${b ? pname(b) : "TBC"}</div></div>`;
+
+  // Before the match: the model's chance (and the bookmakers', margin taken out)
+  let chance = "";
+  if (a && b) {
+    const pa = isDone ? winProb(a, b, m.round, m.id) : winProb(a, b, m.round);
+    if (pa !== null) {
+      const shock = isDone && (m.winner === 0 ? pa : 1 - pa) < 0.35;
+      chance = `<section class="msec"><h3>${isDone ? "Before the match" : "Win chance"}</h3>
+        <div class="prob big-prob"><span class="pa">${pct(pa)}</span><span class="pbar"><i style="width:${(pa * 100).toFixed(1)}%"></i></span><span class="pb">${pct(1 - pa)}</span></div>
+        <div class="setkey"><span>${esc(lastName(a))}</span><span></span><span>${esc(lastName(b))}</span></div>
+        <p class="note">${isDone ? "The model's chance before the first dart" : "The model's chance"}, from Elo ratings and form. <a href="#/odds">How it works</a></p>
+        ${m.market && has(m.market.p) ? `<p class="note">Bookmakers, margin taken out: ${pct(m.market.p)}–${pct(1 - m.market.p)}. 18+, BeGambleAware.org</p>` : ""}
+        ${shock ? `<p><span class="tag bad">Upset</span> The model gave ${esc(player(m.p[m.winner]).name)} a ${pct(m.winner === 0 ? pa : 1 - pa)} chance.</p>` : ""}</section>`;
+    }
+  }
+
+  // Set by set
+  const { sets, run, down } = setRun(m);
+  let setsHtml = "";
+  if (sets.length) {
+    const maxLegs = Math.max(3, ...sets.flat());
+    const rows = sets.map((st, i) => {
+      const w = st[0] > st[1] ? 0 : st[1] > st[0] ? 1 : -1;
+      return `<div class="setrow ${w === 0 ? "wa" : w === 1 ? "wb" : ""}">
+        <span class="sl">${st[0]}</span><span class="sbar l"><i style="width:${(st[0] / maxLegs * 100).toFixed(0)}%"></i></span>
+        <span class="sn">Set ${i + 1}<br><b>${run[i][0]}–${run[i][1]}</b></span>
+        <span class="sbar r"><i style="width:${(st[1] / maxLegs * 100).toFixed(0)}%"></i></span><span class="sl r">${st[1]}</span></div>`;
+    }).join("");
+    const legs = [sum(sets.map(x => x[0])), sum(sets.map(x => x[1]))];
+    const notes = [];
+    if (isDone && down[m.winner] >= 2) notes.push(`${esc(player(m.p[m.winner]).name)} came back from ${down[m.winner]} sets down.`);
+    if (isDone && m.score[1 - m.winner] === (FIRST_TO[m.round] || 3) - 1) notes.push("It went to a deciding set.");
+    setsHtml = `<section class="msec"><h3>Set by set</h3>
+      <div class="setkey"><span>${esc(lastName(a))}'s legs</span><span>Sets</span><span>${esc(lastName(b))}'s legs</span></div>
+      <div class="sets">${rows}</div>
+      <p class="note">Legs ${legs[0]}–${legs[1]} overall. Best of ${bestOf} sets, each set first to 3 legs.${notes.length ? " " + notes.join(" ") : ""}</p></section>`;
+  }
+
+  // Match stats side by side
+  const statRows = STAT_ROWS.map(([k, label, d]) => duel(label, stat(m, 0, k), stat(m, 1, k), d, k === "co_pct" ? "%" : "")).join("");
+  const statsHtml = statRows ? `<section class="msec"><h3>Match stats</h3><div class="duels">${statRows}</div></section>`
+    : (isDone ? `<section class="msec"><h3>Match stats</h3><p class="note">No stats for this match yet.</p></section>` : "");
+
+  // Tournament so far and all-time record
+  let formHtml = "";
+  if (a && b) {
+    const tot = playerTotals("all"), ta = tot[a] || {}, tb = tot[b] || {};
+    const rows = [duel("Matches won", ta.won, tb.won, 0), duel("Average", ta.avg, tb.avg, 2), duel("Best match average", ta.best, tb.best, 2),
+      duel("180s", ta.has && ta.has.n180 ? ta.n180 : null, tb.has && tb.has.n180 ? tb.n180 : null, 0), duel("Legs won", ta.legsF, tb.legsF, 0)].join("");
+    const h = state.h2h || { pairs: {} };
+    const key = [a, b].sort().join("|"), rec = h.pairs && h.pairs[key];
+    const flip = key.split("|")[0] !== a;
+    const allTime = rec ? `<p>All-time head-to-head: <b>${esc(lastName(a))} ${rec.w[flip ? 1 : 0]}–${rec.w[flip ? 0 : 1]} ${esc(lastName(b))}</b> <span class="note">(PDC majors and European Tour since ${h.from || 2018})</span></p>`
+      : (state.h2h && !state.h2h.missing ? `<p class="note">No meetings between them in our past results (PDC majors and European Tour since ${h.from || 2018}).</p>` : "");
+    formHtml = `<section class="msec"><h3>At this tournament so far</h3>${tot[a] || tot[b] ? `<div class="duels">${rows}</div>` : `<p class="note">Neither has finished a match here yet.</p>`}
+      ${allTime}<p><a href="#/h2h/${encodeURIComponent(a)}/${encodeURIComponent(b)}">Full head-to-head →</a></p></section>`;
+  }
+
+  // What's next for the winner
+  let nextHtml = "";
+  const nid = nextOf(m.id);
+  if (nid) {
+    const nm = M(nid);
+    const sib = M(`${m.round}-${(m.index ^ 1) + 1}`);
+    const who = isDone ? pname(m.p[m.winner]) : "The winner";
+    const opp = sib && sib.status === "done" ? pname(sib.p[sib.winner]) : sib && (sib.p[0] || sib.p[1]) ? `the winner of ${pname(sib.p[0], { flagOn: false })} v ${pname(sib.p[1], { flagOn: false })}` : "TBC";
+    nextHtml = `<section class="msec"><h3>Next</h3><p>${who} plays ${opp} in the ${ROUND_NAME[nm.round].toLowerCase()}${nm.date ? `, ${niceDate(nm.date, { weekday: "short", day: "numeric", month: "short" })}` : ""}. <a href="#/match/${nid}">Match page →</a></p></section>`;
+  } else if (isDone) nextHtml = `<section class="msec"><p><b>${pname(m.p[m.winner])} is the world champion.</b></p></section>`;
+
+  return `<p><a href="#/today${m.date ? "/" + m.date : ""}" data-back>← Back</a></p>
+    <div class="mcard">
+      <div class="meta"><span>${ROUND_NAME[m.round]}${m.match_no ? ` · match ${m.match_no}` : ""} · best of ${bestOf} sets</span>${status}</div>
+      ${head}
+      <p class="note center">${m.date ? niceDate(m.date) : "Date TBC"}${m.time ? ` · session from ${esc(m.time)}` : ""}${m.planned && !isDone ? ` · listed ${esc(m.planned.slice(11))}` : ""} · UK time</p>
     </div>
-    ${statRows ? `<table class="cmp"><tbody>${statRows}</tbody></table>` : `<p class="note">No match statistics yet.</p>`}
-    ${sets ? `<h3>Sets (legs)</h3><table class="cmp"><tbody>${sets}</tbody></table>` : ""}
-  `);
+    <div class="mgrid">${setsHtml}${statsHtml}${chance}${formHtml}${nextHtml}</div>`;
 }
 function box(html) {
   const modal = $("#modal");
@@ -274,6 +360,8 @@ document.addEventListener("click", e => {
   else if (e.target.closest("#modal a")) closeBox();
 });
 document.addEventListener("click", e => {
+  const bk = e.target.closest("[data-back]");
+  if (bk && route.prev) { e.preventDefault(); history.back(); return; }
   const sc = e.target.closest("[data-scroll]");
   if (sc) { e.preventDefault(); const el = document.getElementById(sc.dataset.scroll); if (el) el.scrollIntoView({ behavior: "smooth" }); }
 });
@@ -362,6 +450,78 @@ function matchCard(m, est) {
     ${row(0)}${row(1)}${statline}${probLine}</article>`;
 }
 
+/* ------------------------------------------------------------------ storylines
+   Short notes on a day's matches, worked out from the results: seeds out or in trouble, first wins,
+   big averages, comebacks, records. Past World Championships come from the model's results (2018 on). */
+function storylines(day) {
+  const out = [];
+  const add = (score, tag, cls, html, m) => out.push({ score, tag, cls, html, m });
+  const all = allMatches();
+  const dayMs = all.filter(m => m.date === day && m.p[0] && m.p[1]);
+  const before = all.filter(m => m.status === "done" && m.date && m.date < day);
+  const prevBestAvg = Math.max(0, ...before.flatMap(m => [stat(m, 0, "avg"), stat(m, 1, "avg")]).filter(has));
+  const name = pid => pname(pid);
+  const seedTxt = pid => { const p = player(pid); return p && p.seed ? `No. ${p.seed} seed ` : ""; };
+  let dayBest = null;
+  for (const m of dayMs) {
+    const ft = FIRST_TO[m.round] || 3;
+    if (m.status === "live") {
+      for (const side of [0, 1]) {
+        const p = player(m.p[side]), sa = m.score[side] || 0, sb = m.score[1 - side] || 0;
+        if (p && p.seed && sb > sa) add(90 - p.seed, "Seed in trouble", "bad", `${seedTxt(m.p[side])}${name(m.p[side])} trails ${name(m.p[1 - side])} ${sa}–${sb}${sb === ft - 1 ? ", one set from going out" : ""}.`, m);
+      }
+      continue;
+    }
+    if (m.status !== "done") continue;
+    const w = m.winner, W = m.p[w], L = m.p[1 - w], pw = player(W), pl = player(L);
+    const sc = `${m.score[w]}–${m.score[1 - w]}`;
+    // Seeds
+    if (pl && pl.seed) add(100 - pl.seed, "Seed out", "bad", `${seedTxt(L)}${name(L)} is out, beaten ${sc} by ${name(W)}.`, m);
+    else if (pw && pw.seed && m.score[1 - w] === ft - 1) add(40 - pw.seed / 2, "Close call", "", `${seedTxt(W)}${name(W)} survived a deciding set against ${name(L)}.`, m);
+    // Comeback
+    const { down } = setRun(m);
+    if (down[w] >= 2) add(60, "Comeback", "good", `${name(W)} came from ${down[w]} sets down to beat ${name(L)} ${sc}.`, m);
+    // First World Championship win / debut
+    if (pw && pw.wc) {
+      const prior = pw.wc.years.length;
+      if (pw.won === 1 || m.round === "R1") {
+        if (pw.wc.wins === 0 && !prior) add(55, "Debut win", "good", `${name(W)} won on World Championship debut.`, m);
+        else if (pw.wc.wins === 0) add(58, "First win", "good", `${name(W)}'s first World Championship win, at appearance number ${prior + 1}.`, m);
+      }
+    }
+    // Averages
+    for (const side of [0, 1]) {
+      const av = stat(m, side, "avg"), pid = m.p[side], p = player(pid);
+      if (!has(av)) continue;
+      if (!dayBest || av > dayBest.av) dayBest = { av, pid, m, side };
+      if (av >= 100) {
+        const pb = p && p.wc && has(p.wc.best_avg) && av > p.wc.best_avg;
+        const lost = side !== w;
+        add(30 + (av - 100) * 3 + (pb ? 15 : 0) + (lost ? 10 : 0), "100+ average", "", `${name(pid)} averaged <b>${fmt(av)}</b>${lost ? ` and still lost to ${name(m.p[w])}` : ` against ${name(m.p[1 - side])}`}${pb ? `, a best at the World Championship (since ${p.wc.from})` : ""}.`, m);
+      }
+      const n180 = stat(m, side, "n180");
+      if (has(n180) && n180 >= 8) add(25 + n180, "180s", "", `${name(pid)} hit ${n180} 180s against ${name(m.p[1 - side])}.`, m);
+      const hi = stat(m, side, "co_hi");
+      if (has(hi) && hi >= 150) add(hi === 170 ? 70 : 20 + (hi - 150), hi === 170 ? "Big fish" : "Big finish", "", `${name(pid)} checked out ${hi}${hi === 170 ? ", the maximum" : ""}.`, m);
+    }
+  }
+  if (dayBest && dayBest.av > prevBestAvg && before.length) add(65, "Tournament best", "good", `${name(dayBest.pid)}'s ${fmt(dayBest.av)} is the best average of the tournament so far.`, dayBest.m);
+  // Still to come: the closest match on paper
+  const ahead = dayMs.filter(m => m.status === "scheduled").map(m => ({ m, p: winProb(m.p[0], m.p[1], m.round) })).filter(x => x.p !== null);
+  if (ahead.length) {
+    const c = ahead.sort((x, y) => Math.abs(x.p - 0.5) - Math.abs(y.p - 0.5))[0];
+    if (Math.abs(c.p - 0.5) < 0.12) add(35, "Too close to call", "", `${name(c.m.p[0])} v ${name(c.m.p[1])} is the tightest match still to come today on the model, ${pct(c.p)}–${pct(1 - c.p)}.`, c.m);
+  }
+  return out.sort((x, y) => y.score - x.score);
+}
+function storylinesHtml(day) {
+  const st = storylines(day);
+  if (!st.length) return "";
+  const show = st.slice(0, 6);
+  return `<section class="stories"><h3>Storylines</h3><ul>${show.map(x => `<li${x.m ? ` data-match="${x.m.id}"` : ""}><span class="tag ${x.cls}">${esc(x.tag)}</span> <span>${x.html}</span></li>`).join("")}</ul>
+    ${st.length > show.length ? `<details><summary class="note">${st.length - show.length} more</summary><ul>${st.slice(6).map(x => `<li${x.m ? ` data-match="${x.m.id}"` : ""}><span class="tag ${x.cls}">${esc(x.tag)}</span> <span>${x.html}</span></li>`).join("")}</ul></details>` : ""}</section>`;
+}
+
 function renderToday(param) {
   const dated = allMatches().filter(m => m.date && (m.p[0] || m.p[1]));
   const days = [...new Set(dated.map(m => m.date))].sort();
@@ -394,8 +554,9 @@ function renderToday(param) {
       <span class="note">${playedToday} of ${list.length} matches finished · updated ${esc(ago(state.site.generated_at))}</span>
     </div>
     ${shockHtml}
+    ${storylinesHtml(day)}
     ${Object.values(sessions).map(s => { const est = estimateStarts(s.list, day); return `<p class="session">${esc(s.title)}</p><div class="cards">${s.list.map(m => matchCard(m, est)).join("")}</div>`; }).join("")}
-    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from ${ELO() ? `Elo ratings built on past PDC results plus form at this tournament (<a href="#/odds">how it works</a>)` : "a simple model of ranking and averages at this tournament"}, so treat them as a guide. Start times are UK time. "est." times are estimates from the listed start and how long earlier matches are likely to run. Click a match for its full stats.</p>`;
+    <p class="note" style="margin-top:16px">Numbers to the right of each name are 3-dart averages. Win chances come from ${ELO() ? `Elo ratings built on past PDC results plus form at this tournament (<a href="#/odds">how it works</a>)` : "a simple model of ranking and averages at this tournament"}, so treat them as a guide. Start times are UK time. "est." times are estimates from the listed start and how long earlier matches are likely to run. Tap a match for its page: set by set, both players' stats side by side, and what comes next.</p>`;
 }
 
 /* ------------------------------------------------------------------ Bracket (shared by the predictor) */
@@ -1263,20 +1424,21 @@ function autofill() {
 }
 
 /* ------------------------------------------------------------------ router and events */
-const VIEWS = { odds: renderOdds, h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
+const VIEWS = { match: renderMatch, odds: renderOdds, h2h: renderH2H, records: renderRecords, today: renderToday, bracket: renderBracket, leaders: renderLeaders, players: renderPlayers, player: renderPlayer, trends: renderTrends, predict: renderPredict };
 async function route() {
   const [, view = "today", ...rest] = (location.hash || "#/today").split("/");
   const param = rest.length ? decodeURIComponent(rest.join("/")) : null;
   const fn = VIEWS[view] || renderToday;
   if (view === "players" || view === "player") await loadProfiles();
-  if (view === "h2h") await loadH2H();
+  if (view === "h2h" || view === "match") await loadH2H();
   state.view = view;
-  document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.view === (view === "player" ? "players" : view)));
+  document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.view === (view === "player" ? "players" : view === "match" ? "today" : view)));
   const keepScroll = window.scrollY;
   // Keep the bracket's sideways scroll when the same section is redrawn (e.g. after a pick),
   // so on a phone the later rounds stay in view.
   const wrap = $(".bracket-wrap");
   const keepX = wrap && route.lastHash === location.hash ? wrap.scrollLeft : 0;
+  route.prev = route.lastHash;
   route.lastHash = location.hash;
   $("#view").innerHTML = fn(param);
   const wrap2 = $(".bracket-wrap");
@@ -1302,7 +1464,7 @@ document.addEventListener("click", e => {
   if (rb) { lb.round = rb.dataset.lbround; rerender(); return; }
   if (t.closest("a")) return;
   const mm = t.closest("[data-match]");
-  if (mm) { openMatch(mm.dataset.match); return; }
+  if (mm && !t.closest("a")) { location.hash = `#/match/${mm.dataset.match}`; return; }
   if (t.id === "share") {
     const code = encodePicks(pred.picks);
     const url = `${location.origin}${location.pathname}#/predict/s=${code}${pred.name ? `&n=${encodeURIComponent(pred.name)}` : ""}`;
