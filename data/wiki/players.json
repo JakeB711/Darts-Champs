@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T23:25:59Z",
+ "fetched_at": "2026-12-12T23:36:37Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2927,7 +2927,7 @@
   },
   "mal-cuming": {
    "wiki_title": "Mal Cuming",
-   "revid": 1391190143,
+   "revid": 1391197297,
    "nickname": "\"The Bull\"",
    "birth_date": "1976-01-23",
    "birth_place": "Melbourne, Australia",
@@ -2945,7 +2945,7 @@
       "event": "World Championship",
       "results": [
        "1R",
-       ""
+       "1R"
       ]
      }
     ]

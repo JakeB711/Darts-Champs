@@ -2116,7 +2116,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 2 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2177,7 +2177,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 18 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 19 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
