@@ -205,6 +205,7 @@ def build():
             profiles[pid] = prof
             players[pid]["rank"] = profile_rank(prof)
 
+    oom = apply_order_of_merit(players) if wiki_on else None
     model = apply_model(config, players, matches)
     market = apply_market(config, players, matches) if source_enabled(config, "odds") else None
 
@@ -221,6 +222,7 @@ def build():
         "nine_darters": ((wiki or {}).get("nine_darters") or []) + config["tournament"].get("nine_darters", []),
         "prize_money": (wiki or {}).get("prize_money") or config["tournament"].get("prize_money", {}),
         "matches_played": len(played),
+        "order_of_merit": oom,
         "model": model,
         "market": market,
         "odds": (model or {}).pop("odds", None),
@@ -286,6 +288,24 @@ def apply_market(config: dict, players: dict, matches: list[dict]) -> dict | Non
             break
     print(f"build: bookmaker prices for {n} matches")
     return {"provider": store.get("provider", "OddsPapi"), "matches": n}
+
+
+def apply_order_of_merit(players: dict) -> dict | None:
+    """Each player's Order of Merit rank and prize money (rolling two years), from Wikipedia's copy."""
+    oom = read_json(DATA / "wiki" / "order_of_merit.json", {}) or {}
+    rows = oom.get("rankings") or []
+    if not rows:
+        return None
+    by_key = {name_key(r["name"]): r for r in rows}
+    n = 0
+    for p in players.values():
+        r = by_key.get(name_key(p["name"])) or next((x for x in rows if names_match(x["name"], p["name"])), None)
+        if r:
+            p["oom_rank"], p["oom_money"] = r["rank"], r["money"]
+            p["rank"] = r["rank"]  # more current than the infobox
+            n += 1
+    print(f"build: Order of Merit for {n} players (updated {oom.get('updated')})")
+    return {"updated": oom.get("updated"), "source_url": oom.get("source_url"), "players": n}
 
 
 def write_h2h(events: list[dict], key_of: dict):

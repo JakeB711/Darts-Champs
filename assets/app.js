@@ -132,7 +132,7 @@ function shockOf(day) {
 }
 
 /* ------------------------------------------------------------------ prize money */
-const money = v => v >= 1e6 ? `£${(v / 1e6).toFixed(v % 1e6 ? 1 : 0)}m` : `£${Math.round(v / 1000)}k`;
+const money = v => v >= 1e6 ? `£${(v / 1e6).toFixed(2).replace(/\.?0+$/, "")}m` : v >= 10000 ? `£${Math.round(v / 1000)}k` : `£${Math.round(v).toLocaleString("en-GB")}`;
 /* What a player has banked so far, and what one more win would make it. */
 function prize(pid) {
   const pm = state.site.prize_money || {};
@@ -464,8 +464,23 @@ const LB_COLS = [
   { k: "prize", label: "Prize money", money: true, title: "Banked so far: the prize for going out at the player's current stage" },
 ];
 const lb = { round: "all", sort: "avg", asc: false };
+function renderPrizeTable(seg) {
+  const pm = state.site.prize_money || {};
+  const oom = state.site.order_of_merit;
+  const list = Object.values(state.players).map(p => ({ p, pz: prize(p.id) || {} }))
+    .sort((x, y) => (y.pz.banked || 0) - (x.pz.banked || 0) || (x.p.oom_rank || 9999) - (y.p.oom_rank || 9999));
+  const rows = list.map(({ p, pz }, i) => `<tr class="${p.status === "out" ? "out" : ""}"><td class="rank">${i + 1}</td><td>${pname(p.id)}</td>
+      <td class="num"><b>${has(pz.banked) ? money(pz.banked) : "–"}</b></td>
+      <td class="num">${pz.next ? money(pz.next) : "–"}</td>
+      ${oom ? `<td class="num">${has(p.oom_money) ? money(p.oom_money) : "–"}</td><td class="num">${has(p.oom_rank) ? p.oom_rank : "–"}</td>` : ""}</tr>`).join("");
+  return `<h2>Leaderboards</h2><p class="lead">Prize money: what each player has banked at this tournament${oom ? ", next to their Order of Merit" : ""}.</p>
+    <div class="toolbar">${seg}</div>
+    <div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>Player</th><th class="num" title="Guaranteed so far at this tournament">This tournament</th><th class="num" title="What one more win would take it to">With one more win</th>
+      ${oom ? `<th class="num" title="Prize money from ranking events over the last two years">Order of Merit (2 years)</th><th class="num">OoM rank</th>` : ""}</tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="note">This tournament: ${pm.W ? `${money(pm.W)} to the winner, ${money(pm.R1 || 0)} for losing in the first round` : ""}. A player banks the next round's money as soon as they win.${oom ? ` The Order of Merit is the PDC's ranking by prize money from ranking events over a rolling two years, not this calendar year. Figures as of ${esc(oom.updated || "the latest update")}, from Wikipedia's copy of the ${oom.source_url ? `<a href="${esc(oom.source_url)}">official table</a>` : "official table"}. They don't include this tournament until the PDC updates them.` : ""}</p>`;
+}
 function renderLeaders() {
-  const tots = Object.values(playerTotals(lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA, prize: lb.round === "all" ? (prize(r.pid) || {}).banked : null }));
+  const tots = Object.values(playerTotals(lb.round === "prize" ? "all" : lb.round)).map(r => ({ ...r, legDiff: r.legsF - r.legsA, prize: lb.round === "all" ? (prize(r.pid) || {}).banked : null }));
   const cols = LB_COLS.filter(c => !c.sr || SR_ACTIVE());
   if (!cols.some(c => c.k === lb.sort)) lb.sort = "avg";
   const key = lb.sort;
@@ -477,7 +492,8 @@ function renderLeaders() {
     return lb.asc ? va - vb : vb - va;
   });
   const roundsPlayed = ROUNDS.filter(r => done().some(m => m.round === r));
-  const seg = `<div class="seg" role="group" aria-label="Round">${["all", ...roundsPlayed].map(r => `<button aria-pressed="${lb.round === r}" data-lbround="${r}">${r === "all" ? "Whole tournament" : ROUND_SHORT[r]}</button>`).join("")}</div>`;
+  const seg = `<div class="seg" role="group" aria-label="Round">${["all", ...roundsPlayed, "prize"].map(r => `<button aria-pressed="${lb.round === r}" data-lbround="${r}">${r === "all" ? "Whole tournament" : r === "prize" ? "Prize money" : ROUND_SHORT[r]}</button>`).join("")}</div>`;
+  if (lb.round === "prize") return renderPrizeTable(seg);
   if (!tots.length) return `<h2>Leaderboards</h2><p class="empty">No matches finished yet.</p>`;
   const rows = tots.map((r, i) => {
     const p = player(r.pid);
@@ -566,7 +582,8 @@ function renderPlayer(pid) {
   const od = (state.site.odds || {})[pid];
   if (od && p.status !== "out") kpis.push(["Title chance", `${oddsPct(od.W)}<span class="note"> · <a href="#/odds">odds</a></span>`]);
   const pz = prize(pid);
-  if (pz) kpis.push(["Prize money", `${money(pz.banked)}${pz.next ? `<span class="note"> · ${money(pz.next)} with one more win</span>` : ""}`]);
+  if (has(p.oom_money)) kpis.push(["Order of Merit", `#${p.oom_rank} · ${money(p.oom_money)}<span class="note"> over two years</span>`]);
+  if (pz) kpis.push(["Prize money here", `${money(pz.banked)}${pz.next ? `<span class="note"> · ${money(pz.next)} with one more win</span>` : ""}`]);
   const mrows = ms.map(m => {
     const side = m.p.indexOf(pid), opp = m.p[1 - side];
     const res = m.status === "done" ? (m.winner === side ? "Won" : "Lost") : m.status === "live" ? "Live" : "To play";
@@ -675,6 +692,7 @@ function renderH2H(param) {
       ["PDC ranking", A.rank, B.rank, "min"],
       ["Rating (model)", A.elo, B.elo, "max"],
       ["Long-run average", A.scoring, B.scoring, "max", 2],
+      ["Order of Merit prize money (2 years)", A.oom_money, B.oom_money, "max", "£"],
       ["__", "At this tournament"],
       ["Matches won", ta.won ?? 0, tb.won ?? 0, "max"],
       ["Average", ta.avg, tb.avg, "max", 2],
