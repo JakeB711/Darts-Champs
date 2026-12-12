@@ -1,0 +1,2298 @@
+{
+ "updated": "29 November 2026",
+ "source_url": "https://www.pdpa.co.uk/ranking-tables/",
+ "rankings": [
+  {
+   "name": "Luke Littler",
+   "rank": 1,
+   "money": 2947500
+  },
+  {
+   "name": "Gian van Veen",
+   "rank": 2,
+   "money": 1131250
+  },
+  {
+   "name": "Gerwyn Price",
+   "rank": 3,
+   "money": 1034500
+  },
+  {
+   "name": "Luke Humphries",
+   "rank": 4,
+   "money": 969500
+  },
+  {
+   "name": "Jonny Clayton",
+   "rank": 5,
+   "money": 746750
+  },
+  {
+   "name": "Michael van Gerwen",
+   "rank": 6,
+   "money": 684500
+  },
+  {
+   "name": "Ross Smith",
+   "rank": 7,
+   "money": 682000
+  },
+  {
+   "name": "James Wade",
+   "rank": 8,
+   "money": 678000
+  },
+  {
+   "name": "Nathan Aspinall",
+   "rank": 9,
+   "money": 624000
+  },
+  {
+   "name": "Stephen Bunting",
+   "rank": 10,
+   "money": 622750
+  },
+  {
+   "name": "Wessel Nijman",
+   "rank": 11,
+   "money": 599250
+  },
+  {
+   "name": "Martin Schindler",
+   "rank": 12,
+   "money": 598000
+  },
+  {
+   "name": "Josh Rock",
+   "rank": 13,
+   "money": 594250
+  },
+  {
+   "name": "Ryan Searle",
+   "rank": 14,
+   "money": 591000
+  },
+  {
+   "name": "Danny Noppert",
+   "rank": 15,
+   "money": 577000
+  },
+  {
+   "name": "Chris Dobey",
+   "rank": 16,
+   "money": 575000
+  },
+  {
+   "name": "Kevin Doets",
+   "rank": 17,
+   "money": 526750
+  },
+  {
+   "name": "Gary Anderson",
+   "rank": 18,
+   "money": 519500
+  },
+  {
+   "name": "Luke Woodhouse",
+   "rank": 19,
+   "money": 518000
+  },
+  {
+   "name": "Jermaine Wattimena",
+   "rank": 20,
+   "money": 511000
+  },
+  {
+   "name": "Krzysztof Ratajski",
+   "rank": 21,
+   "money": 502750
+  },
+  {
+   "name": "Damon Heta",
+   "rank": 22,
+   "money": 423750
+  },
+  {
+   "name": "Dirk van Duijvenbode",
+   "rank": 23,
+   "money": 403750
+  },
+  {
+   "name": "Rob Cross",
+   "rank": 24,
+   "money": 394250
+  },
+  {
+   "name": "Cameron Menzies",
+   "rank": 25,
+   "money": 382500
+  },
+  {
+   "name": "Niels Zonneveld",
+   "rank": 26,
+   "money": 366250
+  },
+  {
+   "name": "Ryan Joyce",
+   "rank": 27,
+   "money": 365250
+  },
+  {
+   "name": "Andrew Gilding",
+   "rank": 28,
+   "money": 359500
+  },
+  {
+   "name": "William O'Connor",
+   "rank": 29,
+   "money": 291500
+  },
+  {
+   "name": "Niko Springer",
+   "rank": 30,
+   "money": 290750
+  },
+  {
+   "name": "Daryl Gurney",
+   "rank": 31,
+   "money": 284500
+  },
+  {
+   "name": "Joe Cullen",
+   "rank": 32,
+   "money": 282500
+  },
+  {
+   "name": "Dave Chisnall",
+   "rank": 33,
+   "money": 280250
+  },
+  {
+   "name": "Ricardo Pietreczko",
+   "rank": 34,
+   "money": 227250
+  },
+  {
+   "name": "Mike De Decker",
+   "rank": 35,
+   "money": 224250
+  },
+  {
+   "name": "Peter Wright",
+   "rank": 36,
+   "money": 220000
+  },
+  {
+   "name": "Michael Smith",
+   "rank": 37,
+   "money": 215250
+  },
+  {
+   "name": "Karel Sedlacek",
+   "rank": 38,
+   "money": 205500
+  },
+  {
+   "name": "Justin Hood",
+   "rank": 38,
+   "money": 205500
+  },
+  {
+   "name": "Jeffrey de Graaf",
+   "rank": 40,
+   "money": 197000
+  },
+  {
+   "name": "Sebastian Bialecki",
+   "rank": 41,
+   "money": 196250
+  },
+  {
+   "name": "Callan Rydz",
+   "rank": 42,
+   "money": 195250
+  },
+  {
+   "name": "Gabriel Clemens",
+   "rank": 43,
+   "money": 192000
+  },
+  {
+   "name": "Kim Huybrechts",
+   "rank": 44,
+   "money": 189000
+  },
+  {
+   "name": "James Hurrell",
+   "rank": 45,
+   "money": 181500
+  },
+  {
+   "name": "Ricky Evans",
+   "rank": 46,
+   "money": 177000
+  },
+  {
+   "name": "Brendan Dolan",
+   "rank": 47,
+   "money": 173250
+  },
+  {
+   "name": "Mickey Mansell",
+   "rank": 48,
+   "money": 171250
+  },
+  {
+   "name": "Madars Razma",
+   "rank": 49,
+   "money": 168750
+  },
+  {
+   "name": "Raymond van Barneveld",
+   "rank": 50,
+   "money": 166500
+  },
+  {
+   "name": "Scott Williams",
+   "rank": 51,
+   "money": 161750
+  },
+  {
+   "name": "Bradley Brooks",
+   "rank": 52,
+   "money": 155250
+  },
+  {
+   "name": "Mensur Suljovic",
+   "rank": 53,
+   "money": 151750
+  },
+  {
+   "name": "Keane Barry",
+   "rank": 54,
+   "money": 147000
+  },
+  {
+   "name": "Connor Scutt",
+   "rank": 55,
+   "money": 145750
+  },
+  {
+   "name": "Alan Soutar",
+   "rank": 56,
+   "money": 144000
+  },
+  {
+   "name": "Richard Veenstra",
+   "rank": 57,
+   "money": 141250
+  },
+  {
+   "name": "Ritchie Edhouse",
+   "rank": 58,
+   "money": 138000
+  },
+  {
+   "name": "Ian White",
+   "rank": 59,
+   "money": 137250
+  },
+  {
+   "name": "Rob Owen",
+   "rank": 60,
+   "money": 135250
+  },
+  {
+   "name": "Maik Kuivenhoven",
+   "rank": 61,
+   "money": 126250
+  },
+  {
+   "name": "Cristo Reyes",
+   "rank": 62,
+   "money": 121250
+  },
+  {
+   "name": "Max Hopp",
+   "rank": 63,
+   "money": 120250
+  },
+  {
+   "name": "Dimitri Van den Bergh",
+   "rank": 63,
+   "money": 120250
+  },
+  {
+   "name": "Lukas Wenig",
+   "rank": 65,
+   "money": 119500
+  },
+  {
+   "name": "Nick Kenny",
+   "rank": 66,
+   "money": 116000
+  },
+  {
+   "name": "Cam Crabtree",
+   "rank": 67,
+   "money": 112750
+  },
+  {
+   "name": "Martin Lukeman",
+   "rank": 68,
+   "money": 110000
+  },
+  {
+   "name": "Tommy Morris",
+   "rank": 69,
+   "money": 109750
+  },
+  {
+   "name": "Ryan Meikle",
+   "rank": 70,
+   "money": 109250
+  },
+  {
+   "name": "Mario Vandenbogaerde",
+   "rank": 71,
+   "money": 107500
+  },
+  {
+   "name": "Wesley Plaisier",
+   "rank": 72,
+   "money": 103500
+  },
+  {
+   "name": "Beau Greaves",
+   "rank": 73,
+   "money": 101750
+  },
+  {
+   "name": "Tom Sykes",
+   "rank": 74,
+   "money": 101250
+  },
+  {
+   "name": "Thibault Tricole",
+   "rank": 75,
+   "money": 92000
+  },
+  {
+   "name": "Tom Bissell",
+   "rank": 76,
+   "money": 88250
+  },
+  {
+   "name": "Adam Lipscombe",
+   "rank": 77,
+   "money": 81250
+  },
+  {
+   "name": "Charlie Manby",
+   "rank": 78,
+   "money": 78250
+  },
+  {
+   "name": "Darryl Pilgrim",
+   "rank": 79,
+   "money": 76000
+  },
+  {
+   "name": "Cor Dekker",
+   "rank": 80,
+   "money": 68750
+  },
+  {
+   "name": "Christian Kist",
+   "rank": 81,
+   "money": 67000
+  },
+  {
+   "name": "Dominik Gruellich",
+   "rank": 82,
+   "money": 65250
+  },
+  {
+   "name": "Andy Boulton",
+   "rank": 83,
+   "money": 57250
+  },
+  {
+   "name": "Joe Hunt",
+   "rank": 84,
+   "money": 57000
+  },
+  {
+   "name": "Henry Coates",
+   "rank": 85,
+   "money": 56750
+  },
+  {
+   "name": "Jim Long",
+   "rank": 86,
+   "money": 56500
+  },
+  {
+   "name": "Darius Labanauskas",
+   "rank": 87,
+   "money": 53250
+  },
+  {
+   "name": "Oskar Lukasiak",
+   "rank": 88,
+   "money": 49750
+  },
+  {
+   "name": "Jimmy van Schie",
+   "rank": 89,
+   "money": 46250
+  },
+  {
+   "name": "Thomas Lovely",
+   "rank": 90,
+   "money": 44250
+  },
+  {
+   "name": "Alexander Merkx",
+   "rank": 91,
+   "money": 42000
+  },
+  {
+   "name": "Leon Weber",
+   "rank": 92,
+   "money": 41250
+  },
+  {
+   "name": "Viktor Tingstrom",
+   "rank": 93,
+   "money": 41000
+  },
+  {
+   "name": "Shane McGuirk",
+   "rank": 94,
+   "money": 39250
+  },
+  {
+   "name": "Marvin van Velzen",
+   "rank": 95,
+   "money": 39000
+  },
+  {
+   "name": "Owen Bates",
+   "rank": 96,
+   "money": 37500
+  },
+  {
+   "name": "Tavis Dudeney",
+   "rank": 97,
+   "money": 37250
+  },
+  {
+   "name": "Adam Gawlas",
+   "rank": 98,
+   "money": 37000
+  },
+  {
+   "name": "Jurjen van der Velde",
+   "rank": 99,
+   "money": 35000
+  },
+  {
+   "name": "Greg Ritchie",
+   "rank": 100,
+   "money": 34750
+  },
+  {
+   "name": "Jeffrey De Zwaan",
+   "rank": 101,
+   "money": 34000
+  },
+  {
+   "name": "Kai Gotthardt",
+   "rank": 102,
+   "money": 33000
+  },
+  {
+   "name": "Adam Paxton",
+   "rank": 103,
+   "money": 32750
+  },
+  {
+   "name": "David Sharp",
+   "rank": 104,
+   "money": 32500
+  },
+  {
+   "name": "Stephen Burton",
+   "rank": 105,
+   "money": 32250
+  },
+  {
+   "name": "Chris Landman",
+   "rank": 106,
+   "money": 30750
+  },
+  {
+   "name": "Mervyn King",
+   "rank": 107,
+   "money": 30250
+  },
+  {
+   "name": "Benjamin Pratnemer",
+   "rank": 108,
+   "money": 29750
+  },
+  {
+   "name": "Martijn Dragt",
+   "rank": 109,
+   "money": 29500
+  },
+  {
+   "name": "Dennie Olde Kalter",
+   "rank": 110,
+   "money": 28750
+  },
+  {
+   "name": "Adam Warner",
+   "rank": 110,
+   "money": 28750
+  },
+  {
+   "name": "Tyler Thorpe",
+   "rank": 112,
+   "money": 28250
+  },
+  {
+   "name": "Jeffrey Sparidaans",
+   "rank": 112,
+   "money": 28250
+  },
+  {
+   "name": "Tommy Lishman",
+   "rank": 114,
+   "money": 27000
+  },
+  {
+   "name": "Sietse Lap",
+   "rank": 115,
+   "money": 24500
+  },
+  {
+   "name": "Derek Coulson",
+   "rank": 116,
+   "money": 24000
+  },
+  {
+   "name": "Niall Culleton",
+   "rank": 116,
+   "money": 24000
+  },
+  {
+   "name": "Rusty-Jake Rodriguez",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Stefan Bellmont",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Adam Leek",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Scott Waites",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Steve Lennon",
+   "rank": 122,
+   "money": 22000
+  },
+  {
+   "name": "Carl Sneyd",
+   "rank": 123,
+   "money": 21750
+  },
+  {
+   "name": "Jack Tweddell",
+   "rank": 123,
+   "money": 21750
+  },
+  {
+   "name": "Arno Merk",
+   "rank": 125,
+   "money": 21500
+  },
+  {
+   "name": "Maximilian Czerwinski",
+   "rank": 126,
+   "money": 20000
+  },
+  {
+   "name": "Stephen Rosney",
+   "rank": 127,
+   "money": 19500
+  },
+  {
+   "name": "Rhys Griffin",
+   "rank": 128,
+   "money": 19250
+  },
+  {
+   "name": "Stefaan Henderyck",
+   "rank": 129,
+   "money": 18000
+  },
+  {
+   "name": "Nathan Potter",
+   "rank": 130,
+   "money": 17000
+  },
+  {
+   "name": "Anton Ostlund",
+   "rank": 131,
+   "money": 16500
+  },
+  {
+   "name": "Harry Ward",
+   "rank": 132,
+   "money": 16250
+  },
+  {
+   "name": "Tytus Kanik",
+   "rank": 133,
+   "money": 15000
+  },
+  {
+   "name": "Samuel Price",
+   "rank": 134,
+   "money": 14000
+  },
+  {
+   "name": "Daniel Klose",
+   "rank": 135,
+   "money": 13250
+  },
+  {
+   "name": "Jack Aldridge",
+   "rank": 136,
+   "money": 13000
+  },
+  {
+   "name": "Daniel Ayres",
+   "rank": 137,
+   "money": 12750
+  },
+  {
+   "name": "Paolo Nebrida",
+   "rank": 138,
+   "money": 12500
+  },
+  {
+   "name": "Yorick Hofkens",
+   "rank": 138,
+   "money": 12500
+  },
+  {
+   "name": "Lewis Pride",
+   "rank": 140,
+   "money": 12250
+  },
+  {
+   "name": "Pascal Rupprecht",
+   "rank": 140,
+   "money": 12250
+  },
+  {
+   "name": "Jan Schmidt",
+   "rank": 142,
+   "money": 12000
+  },
+  {
+   "name": "Marvin Kraft",
+   "rank": 143,
+   "money": 11500
+  },
+  {
+   "name": "Andy Baetens",
+   "rank": 143,
+   "money": 11500
+  },
+  {
+   "name": "Paul Krohne",
+   "rank": 145,
+   "money": 9500
+  },
+  {
+   "name": "Boris Krcmar",
+   "rank": 146,
+   "money": 8500
+  },
+  {
+   "name": "Jonas Masalin",
+   "rank": 147,
+   "money": 7500
+  },
+  {
+   "name": "Michael Unterbuchner",
+   "rank": 147,
+   "money": 7500
+  },
+  {
+   "name": "Patrik Kovacs",
+   "rank": 149,
+   "money": 7000
+  },
+  {
+   "name": "Pero Ljubic",
+   "rank": 150,
+   "money": 6500
+  },
+  {
+   "name": "Archie Self",
+   "rank": 151,
+   "money": 6250
+  },
+  {
+   "name": "Christopher Wickenden",
+   "rank": 151,
+   "money": 6250
+  },
+  {
+   "name": "Johan Engstrom",
+   "rank": 153,
+   "money": 6000
+  },
+  {
+   "name": "Patrik Williams",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Nandor Major",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Dragutin Horvat",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Marcel Hausotter",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Adam Sevada",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Lisa Ashton",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Raymond Smith",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Oliver Mitchell",
+   "rank": 161,
+   "money": 4250
+  },
+  {
+   "name": "Krzysztof Kciuk",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Gyorgy Jehirszki",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Jani Haavisto",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Finn Behrens",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Callum Goffin",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Ted Evetts",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Aden Kirk",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Filip Bereza",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Scott Campbell",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Heine Uuldriks",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Laszlo Kadar",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Valters Melderis",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Gilbert van der Meijden",
+   "rank": 174,
+   "money": 2500
+  },
+  {
+   "name": "Graham Hall",
+   "rank": 174,
+   "money": 2500
+  },
+  {
+   "name": "Maikel Verberk",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Alex Fehlmann",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Bruno Stoeckli",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Roman Wellinger",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jaimy Jacobs",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jeroen Caron",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Kevin Lankhuizen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michael Hansen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Petr Tous",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "David Rosi",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jiri Brejcha",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Martin Homola",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Andras Borbely",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "David Pisek",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Milan Biro",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jaimy Van de Weerd",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michal Smejda",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Mio Varila",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Adrian Dudek",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Gabriel Varaljay",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jan Sliacky",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Juraj Holub",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Peter Kelemen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jason Riedtke",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Teemu Harju",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Liam Maendl-Lawrance",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Aaron Hardy",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Nick Zwittnigg",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Zoran Lerchbacher",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michael Hurtz",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Petr Krivka",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Robin Masino",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Kevin Troppmann",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Francois Schweyen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Pascal Devroey",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Florian Hempel",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Florian Preis",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Wojciech Brulinski",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Sam Spivey",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Andreas Harrysson",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Dawid Robak",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Miroslaw Grudziecki",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Piotr Maciejczak",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Levy Frauenfelder",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Kevin Burness",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Danny Trueman",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Matthias Ehlers",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Jack Todd",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Jamai van den Herik",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Oliver King",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Ron Meulenkamp",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Samuel Whittaker",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Danny van Trijp",
+   "rank": 228,
+   "money": 750
+  },
+  {
+   "name": "Jesus Salate",
+   "rank": 228,
+   "money": 750
+  },
+  {
+   "name": "Luke Littler",
+   "rank": 1,
+   "money": 2947500
+  },
+  {
+   "name": "Gian van Veen",
+   "rank": 2,
+   "money": 1127250
+  },
+  {
+   "name": "Gerwyn Price",
+   "rank": 3,
+   "money": 1030500
+  },
+  {
+   "name": "Luke Humphries",
+   "rank": 4,
+   "money": 954500
+  },
+  {
+   "name": "Jonny Clayton",
+   "rank": 5,
+   "money": 719250
+  },
+  {
+   "name": "Ross Smith",
+   "rank": 6,
+   "money": 678000
+  },
+  {
+   "name": "James Wade",
+   "rank": 7,
+   "money": 674000
+  },
+  {
+   "name": "Michael van Gerwen",
+   "rank": 8,
+   "money": 644500
+  },
+  {
+   "name": "Nathan Aspinall",
+   "rank": 9,
+   "money": 624000
+  },
+  {
+   "name": "Wessel Nijman",
+   "rank": 10,
+   "money": 595250
+  },
+  {
+   "name": "Stephen Bunting",
+   "rank": 10,
+   "money": 595250
+  },
+  {
+   "name": "Josh Rock",
+   "rank": 12,
+   "money": 594250
+  },
+  {
+   "name": "Ryan Searle",
+   "rank": 13,
+   "money": 576000
+  },
+  {
+   "name": "Danny Noppert",
+   "rank": 14,
+   "money": 570000
+  },
+  {
+   "name": "Chris Dobey",
+   "rank": 15,
+   "money": 560000
+  },
+  {
+   "name": "Gary Anderson",
+   "rank": 16,
+   "money": 515500
+  },
+  {
+   "name": "Luke Woodhouse",
+   "rank": 17,
+   "money": 511000
+  },
+  {
+   "name": "Jermaine Wattimena",
+   "rank": 18,
+   "money": 504000
+  },
+  {
+   "name": "Krzysztof Ratajski",
+   "rank": 19,
+   "money": 498750
+  },
+  {
+   "name": "Martin Schindler",
+   "rank": 20,
+   "money": 468000
+  },
+  {
+   "name": "Kevin Doets",
+   "rank": 21,
+   "money": 456750
+  },
+  {
+   "name": "Damon Heta",
+   "rank": 22,
+   "money": 416750
+  },
+  {
+   "name": "Dirk van Duijvenbode",
+   "rank": 23,
+   "money": 396750
+  },
+  {
+   "name": "Rob Cross",
+   "rank": 24,
+   "money": 390250
+  },
+  {
+   "name": "Cameron Menzies",
+   "rank": 25,
+   "money": 375500
+  },
+  {
+   "name": "Ryan Joyce",
+   "rank": 26,
+   "money": 365250
+  },
+  {
+   "name": "Andrew Gilding",
+   "rank": 27,
+   "money": 355500
+  },
+  {
+   "name": "Niels Zonneveld",
+   "rank": 28,
+   "money": 338750
+  },
+  {
+   "name": "William O'Connor",
+   "rank": 29,
+   "money": 287500
+  },
+  {
+   "name": "Niko Springer",
+   "rank": 30,
+   "money": 286750
+  },
+  {
+   "name": "Daryl Gurney",
+   "rank": 31,
+   "money": 280500
+  },
+  {
+   "name": "Dave Chisnall",
+   "rank": 32,
+   "money": 276250
+  },
+  {
+   "name": "Joe Cullen",
+   "rank": 33,
+   "money": 275500
+  },
+  {
+   "name": "Ricardo Pietreczko",
+   "rank": 34,
+   "money": 227250
+  },
+  {
+   "name": "Mike De Decker",
+   "rank": 35,
+   "money": 220250
+  },
+  {
+   "name": "Peter Wright",
+   "rank": 36,
+   "money": 220000
+  },
+  {
+   "name": "Michael Smith",
+   "rank": 37,
+   "money": 208250
+  },
+  {
+   "name": "Karel Sedlacek",
+   "rank": 38,
+   "money": 198500
+  },
+  {
+   "name": "Justin Hood",
+   "rank": 38,
+   "money": 198500
+  },
+  {
+   "name": "Callan Rydz",
+   "rank": 40,
+   "money": 191250
+  },
+  {
+   "name": "Jeffrey de Graaf",
+   "rank": 41,
+   "money": 190000
+  },
+  {
+   "name": "Sebastian Bialecki",
+   "rank": 42,
+   "money": 181250
+  },
+  {
+   "name": "Gabriel Clemens",
+   "rank": 43,
+   "money": 177000
+  },
+  {
+   "name": "Ricky Evans",
+   "rank": 43,
+   "money": 177000
+  },
+  {
+   "name": "James Hurrell",
+   "rank": 45,
+   "money": 174500
+  },
+  {
+   "name": "Kim Huybrechts",
+   "rank": 46,
+   "money": 174000
+  },
+  {
+   "name": "Brendan Dolan",
+   "rank": 47,
+   "money": 169250
+  },
+  {
+   "name": "Madars Razma",
+   "rank": 48,
+   "money": 168750
+  },
+  {
+   "name": "Raymond van Barneveld",
+   "rank": 49,
+   "money": 166500
+  },
+  {
+   "name": "Scott Williams",
+   "rank": 50,
+   "money": 157750
+  },
+  {
+   "name": "Bradley Brooks",
+   "rank": 51,
+   "money": 148250
+  },
+  {
+   "name": "Mensur Suljovic",
+   "rank": 52,
+   "money": 147750
+  },
+  {
+   "name": "Mickey Mansell",
+   "rank": 53,
+   "money": 143750
+  },
+  {
+   "name": "Keane Barry",
+   "rank": 54,
+   "money": 143000
+  },
+  {
+   "name": "Connor Scutt",
+   "rank": 55,
+   "money": 141750
+  },
+  {
+   "name": "Alan Soutar",
+   "rank": 56,
+   "money": 140000
+  },
+  {
+   "name": "Richard Veenstra",
+   "rank": 57,
+   "money": 137250
+  },
+  {
+   "name": "Ian White",
+   "rank": 57,
+   "money": 137250
+  },
+  {
+   "name": "Ritchie Edhouse",
+   "rank": 59,
+   "money": 134000
+  },
+  {
+   "name": "Rob Owen",
+   "rank": 60,
+   "money": 128250
+  },
+  {
+   "name": "Dimitri Van den Bergh",
+   "rank": 61,
+   "money": 120250
+  },
+  {
+   "name": "Lukas Wenig",
+   "rank": 62,
+   "money": 119500
+  },
+  {
+   "name": "Cristo Reyes",
+   "rank": 63,
+   "money": 117250
+  },
+  {
+   "name": "Max Hopp",
+   "rank": 64,
+   "money": 116250
+  },
+  {
+   "name": "Nick Kenny",
+   "rank": 65,
+   "money": 116000
+  },
+  {
+   "name": "Cam Crabtree",
+   "rank": 66,
+   "money": 112750
+  },
+  {
+   "name": "Maik Kuivenhoven",
+   "rank": 67,
+   "money": 111250
+  },
+  {
+   "name": "Martin Lukeman",
+   "rank": 68,
+   "money": 110000
+  },
+  {
+   "name": "Ryan Meikle",
+   "rank": 69,
+   "money": 109250
+  },
+  {
+   "name": "Mario Vandenbogaerde",
+   "rank": 70,
+   "money": 107500
+  },
+  {
+   "name": "Wesley Plaisier",
+   "rank": 71,
+   "money": 103500
+  },
+  {
+   "name": "Tom Sykes",
+   "rank": 72,
+   "money": 97250
+  },
+  {
+   "name": "Thibault Tricole",
+   "rank": 73,
+   "money": 92000
+  },
+  {
+   "name": "Beau Greaves",
+   "rank": 74,
+   "money": 86750
+  },
+  {
+   "name": "Tom Bissell",
+   "rank": 75,
+   "money": 84250
+  },
+  {
+   "name": "Adam Lipscombe",
+   "rank": 76,
+   "money": 81250
+  },
+  {
+   "name": "Charlie Manby",
+   "rank": 77,
+   "money": 74250
+  },
+  {
+   "name": "Darryl Pilgrim",
+   "rank": 78,
+   "money": 72000
+  },
+  {
+   "name": "Tommy Morris",
+   "rank": 79,
+   "money": 69750
+  },
+  {
+   "name": "Cor Dekker",
+   "rank": 80,
+   "money": 68750
+  },
+  {
+   "name": "Dominik Gruellich",
+   "rank": 81,
+   "money": 65250
+  },
+  {
+   "name": "Christian Kist",
+   "rank": 82,
+   "money": 63000
+  },
+  {
+   "name": "Andy Boulton",
+   "rank": 83,
+   "money": 57250
+  },
+  {
+   "name": "Jim Long",
+   "rank": 84,
+   "money": 56500
+  },
+  {
+   "name": "Joe Hunt",
+   "rank": 85,
+   "money": 53000
+  },
+  {
+   "name": "Henry Coates",
+   "rank": 86,
+   "money": 49750
+  },
+  {
+   "name": "Oskar Lukasiak",
+   "rank": 86,
+   "money": 49750
+  },
+  {
+   "name": "Darius Labanauskas",
+   "rank": 88,
+   "money": 46250
+  },
+  {
+   "name": "Jimmy van Schie",
+   "rank": 88,
+   "money": 46250
+  },
+  {
+   "name": "Thomas Lovely",
+   "rank": 90,
+   "money": 44250
+  },
+  {
+   "name": "Leon Weber",
+   "rank": 91,
+   "money": 41250
+  },
+  {
+   "name": "Viktor Tingstrom",
+   "rank": 92,
+   "money": 41000
+  },
+  {
+   "name": "Shane McGuirk",
+   "rank": 93,
+   "money": 39250
+  },
+  {
+   "name": "Marvin van Velzen",
+   "rank": 94,
+   "money": 39000
+  },
+  {
+   "name": "Alexander Merkx",
+   "rank": 95,
+   "money": 38000
+  },
+  {
+   "name": "Owen Bates",
+   "rank": 96,
+   "money": 37500
+  },
+  {
+   "name": "Tavis Dudeney",
+   "rank": 97,
+   "money": 37250
+  },
+  {
+   "name": "Adam Gawlas",
+   "rank": 98,
+   "money": 37000
+  },
+  {
+   "name": "Jurjen van der Velde",
+   "rank": 99,
+   "money": 35000
+  },
+  {
+   "name": "Greg Ritchie",
+   "rank": 100,
+   "money": 34750
+  },
+  {
+   "name": "Jeffrey De Zwaan",
+   "rank": 101,
+   "money": 34000
+  },
+  {
+   "name": "Kai Gotthardt",
+   "rank": 102,
+   "money": 33000
+  },
+  {
+   "name": "Adam Paxton",
+   "rank": 103,
+   "money": 32750
+  },
+  {
+   "name": "David Sharp",
+   "rank": 104,
+   "money": 32500
+  },
+  {
+   "name": "Stephen Burton",
+   "rank": 105,
+   "money": 32250
+  },
+  {
+   "name": "Chris Landman",
+   "rank": 106,
+   "money": 30750
+  },
+  {
+   "name": "Mervyn King",
+   "rank": 107,
+   "money": 30250
+  },
+  {
+   "name": "Benjamin Pratnemer",
+   "rank": 108,
+   "money": 29750
+  },
+  {
+   "name": "Martijn Dragt",
+   "rank": 109,
+   "money": 29500
+  },
+  {
+   "name": "Dennie Olde Kalter",
+   "rank": 110,
+   "money": 28750
+  },
+  {
+   "name": "Adam Warner",
+   "rank": 110,
+   "money": 28750
+  },
+  {
+   "name": "Tyler Thorpe",
+   "rank": 112,
+   "money": 28250
+  },
+  {
+   "name": "Jeffrey Sparidaans",
+   "rank": 112,
+   "money": 28250
+  },
+  {
+   "name": "Tommy Lishman",
+   "rank": 114,
+   "money": 27000
+  },
+  {
+   "name": "Sietse Lap",
+   "rank": 115,
+   "money": 24500
+  },
+  {
+   "name": "Derek Coulson",
+   "rank": 116,
+   "money": 24000
+  },
+  {
+   "name": "Niall Culleton",
+   "rank": 116,
+   "money": 24000
+  },
+  {
+   "name": "Rusty-Jake Rodriguez",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Stefan Bellmont",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Adam Leek",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Scott Waites",
+   "rank": 118,
+   "money": 22500
+  },
+  {
+   "name": "Steve Lennon",
+   "rank": 122,
+   "money": 22000
+  },
+  {
+   "name": "Carl Sneyd",
+   "rank": 123,
+   "money": 21750
+  },
+  {
+   "name": "Jack Tweddell",
+   "rank": 123,
+   "money": 21750
+  },
+  {
+   "name": "Arno Merk",
+   "rank": 125,
+   "money": 21500
+  },
+  {
+   "name": "Maximilian Czerwinski",
+   "rank": 126,
+   "money": 20000
+  },
+  {
+   "name": "Stephen Rosney",
+   "rank": 127,
+   "money": 19500
+  },
+  {
+   "name": "Rhys Griffin",
+   "rank": 128,
+   "money": 19250
+  },
+  {
+   "name": "Stefaan Henderyck",
+   "rank": 129,
+   "money": 18000
+  },
+  {
+   "name": "Nathan Potter",
+   "rank": 130,
+   "money": 17000
+  },
+  {
+   "name": "Anton Ostlund",
+   "rank": 131,
+   "money": 16500
+  },
+  {
+   "name": "Harry Ward",
+   "rank": 132,
+   "money": 16250
+  },
+  {
+   "name": "Tytus Kanik",
+   "rank": 133,
+   "money": 15000
+  },
+  {
+   "name": "Samuel Price",
+   "rank": 134,
+   "money": 14000
+  },
+  {
+   "name": "Daniel Klose",
+   "rank": 135,
+   "money": 13250
+  },
+  {
+   "name": "Jack Aldridge",
+   "rank": 136,
+   "money": 13000
+  },
+  {
+   "name": "Daniel Ayres",
+   "rank": 137,
+   "money": 12750
+  },
+  {
+   "name": "Paolo Nebrida",
+   "rank": 138,
+   "money": 12500
+  },
+  {
+   "name": "Yorick Hofkens",
+   "rank": 138,
+   "money": 12500
+  },
+  {
+   "name": "Lewis Pride",
+   "rank": 140,
+   "money": 12250
+  },
+  {
+   "name": "Pascal Rupprecht",
+   "rank": 140,
+   "money": 12250
+  },
+  {
+   "name": "Jan Schmidt",
+   "rank": 142,
+   "money": 12000
+  },
+  {
+   "name": "Marvin Kraft",
+   "rank": 143,
+   "money": 11500
+  },
+  {
+   "name": "Andy Baetens",
+   "rank": 143,
+   "money": 11500
+  },
+  {
+   "name": "Paul Krohne",
+   "rank": 145,
+   "money": 9500
+  },
+  {
+   "name": "Boris Krcmar",
+   "rank": 146,
+   "money": 8500
+  },
+  {
+   "name": "Jonas Masalin",
+   "rank": 147,
+   "money": 7500
+  },
+  {
+   "name": "Michael Unterbuchner",
+   "rank": 147,
+   "money": 7500
+  },
+  {
+   "name": "Patrik Kovacs",
+   "rank": 149,
+   "money": 7000
+  },
+  {
+   "name": "Pero Ljubic",
+   "rank": 150,
+   "money": 6500
+  },
+  {
+   "name": "Archie Self",
+   "rank": 151,
+   "money": 6250
+  },
+  {
+   "name": "Christopher Wickenden",
+   "rank": 151,
+   "money": 6250
+  },
+  {
+   "name": "Johan Engstrom",
+   "rank": 153,
+   "money": 6000
+  },
+  {
+   "name": "Patrik Williams",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Nandor Major",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Dragutin Horvat",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Marcel Hausotter",
+   "rank": 154,
+   "money": 5500
+  },
+  {
+   "name": "Adam Sevada",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Lisa Ashton",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Raymond Smith",
+   "rank": 158,
+   "money": 5000
+  },
+  {
+   "name": "Oliver Mitchell",
+   "rank": 161,
+   "money": 4250
+  },
+  {
+   "name": "Krzysztof Kciuk",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Gyorgy Jehirszki",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Jani Haavisto",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Finn Behrens",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Callum Goffin",
+   "rank": 162,
+   "money": 4000
+  },
+  {
+   "name": "Ted Evetts",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Aden Kirk",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Filip Bereza",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Scott Campbell",
+   "rank": 167,
+   "money": 3750
+  },
+  {
+   "name": "Heine Uuldriks",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Laszlo Kadar",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Valters Melderis",
+   "rank": 171,
+   "money": 3500
+  },
+  {
+   "name": "Gilbert van der Meijden",
+   "rank": 174,
+   "money": 2500
+  },
+  {
+   "name": "Graham Hall",
+   "rank": 174,
+   "money": 2500
+  },
+  {
+   "name": "Maikel Verberk",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Alex Fehlmann",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Bruno Stoeckli",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Roman Wellinger",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jaimy Jacobs",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jeroen Caron",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Kevin Lankhuizen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michael Hansen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Petr Tous",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "David Rosi",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jiri Brejcha",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Martin Homola",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Andras Borbely",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "David Pisek",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Milan Biro",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jaimy Van de Weerd",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michal Smejda",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Mio Varila",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Adrian Dudek",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Gabriel Varaljay",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jan Sliacky",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Juraj Holub",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Peter Kelemen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Jason Riedtke",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Teemu Harju",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Liam Maendl-Lawrance",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Aaron Hardy",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Nick Zwittnigg",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Zoran Lerchbacher",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Michael Hurtz",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Petr Krivka",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Robin Masino",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Kevin Troppmann",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Francois Schweyen",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Pascal Devroey",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Florian Hempel",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Florian Preis",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Wojciech Brulinski",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Sam Spivey",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Andreas Harrysson",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Dawid Robak",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Miroslaw Grudziecki",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Piotr Maciejczak",
+   "rank": 176,
+   "money": 2000
+  },
+  {
+   "name": "Levy Frauenfelder",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Kevin Burness",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Danny Trueman",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Matthias Ehlers",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Jack Todd",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Jamai van den Herik",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Oliver King",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Ron Meulenkamp",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Samuel Whittaker",
+   "rank": 219,
+   "money": 1250
+  },
+  {
+   "name": "Danny van Trijp",
+   "rank": 228,
+   "money": 750
+  },
+  {
+   "name": "Jesus Salate",
+   "rank": 228,
+   "money": 750
+  }
+ ],
+ "revid": 1388755137,
+ "fetched": "2026-12-12T17:05:52Z"
+}
