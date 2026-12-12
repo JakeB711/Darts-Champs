@@ -158,7 +158,7 @@ td a:hover { text-decoration: underline; }
 .pcard .pn { font-weight: 600; }
 .pcard .ps { font-size: 0.78rem; color: var(--text-secondary); }
 .pcard.out { opacity: 0.6; }
-.profile { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 20px; align-items: start; }
+.profile { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; align-items: start; }
 @media (max-width: 760px) { .profile { grid-template-columns: 1fr; } }
 .pfcard { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .pfcard img { width: 100%; max-height: 340px; object-fit: cover; display: block; background: var(--surface-3); }

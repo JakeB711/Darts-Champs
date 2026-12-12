@@ -47,10 +47,16 @@ def get(path: str, key: str, level: str, budget: Budget):
     budget.spend()
     r = requests.get(url, headers={"x-api-key": key, "accept": "application/json"}, timeout=30)
     time.sleep(1.1)  # the trial allows 1 request per second
+    if r.status_code in (401, 403) and budget.left() > 0:
+        # Older keys are accepted only as a query parameter.
+        budget.spend()
+        r = requests.get(url, params={"api_key": key}, headers={"accept": "application/json"}, timeout=30)
+        time.sleep(1.1)
     if r.status_code == 429:
         raise RuntimeError("Sportradar rate limit hit (429)")
     if r.status_code in (401, 403):
-        raise RuntimeError(f"Sportradar refused the key ({r.status_code}); check the SPORTRADAR_API_KEY secret")
+        body = r.text[:300].replace(key, "***")
+        raise RuntimeError(f"Sportradar refused the key ({r.status_code}) for {path}: {body}")
     r.raise_for_status()
     return r.json()
 
@@ -140,6 +146,14 @@ def main():
     scfg = config["sources"]["sportradar"]
     meta = read_json(OUT / "meta.json", {}) or {}
     budget = Budget(meta, int(scfg.get("request_cap_30_days", 900)))
+    # After the key is refused, wait 6 hours before trying again so a bad key doesn't eat the budget.
+    # A manual run (Actions > Run workflow) always tries.
+    failed = meta.get("auth_failed_at")
+    if failed and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
+        since = now_utc() - dt.datetime.fromisoformat(failed.replace("Z", "+00:00"))
+        if since < dt.timedelta(hours=6):
+            print("sportradar: key was refused less than 6 hours ago; skipping (run the workflow by hand to retry)")
+            return
     tcfg = config["tournament"]
     start, end = dt.date.fromisoformat(tcfg["start_date"]), dt.date.fromisoformat(tcfg["end_date"])
 
@@ -168,8 +182,11 @@ def main():
     try:
         for d in days:
             fetch_day(d, key, scfg, meta, budget)
+        meta.pop("auth_failed_at", None)
     except RuntimeError as e:
         print(f"sportradar: {e}", file=sys.stderr)
+        if "refused the key" in str(e):
+            meta["auth_failed_at"] = iso(now_utc())
     except requests.RequestException as e:
         print(f"sportradar: request failed: {e}", file=sys.stderr)
     finally:

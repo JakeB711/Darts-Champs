@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import os
 import re
 import sys
 import time
@@ -73,6 +74,85 @@ def get_pages(titles: list[str]) -> dict[str, dict]:
     return result
 
 
+def expand_batch(snippets: list[str]) -> list[str]:
+    """Expand many bits of wikitext in one API call each 40 (templates like PDCFlag look up a player's country)."""
+    out = []
+    sep = "\n\u2063@@SPLIT@@\u2063\n"
+    for k in range(0, len(snippets), 40):
+        chunk = snippets[k:k + 40]
+        params = {"format": "json", "formatversion": "2", "action": "expandtemplates", "prop": "wikitext",
+                  "text": sep.join(chunk)}
+        r = SESSION.post(API, data=params, timeout=60)
+        r.raise_for_status()
+        parts = r.json().get("expandtemplates", {}).get("wikitext", "").split(sep.strip("\n"))
+        if len(parts) != len(chunk):
+            parts = (parts + [""] * len(chunk))[:len(chunk)]
+        out.extend(p.strip() for p in parts)
+        time.sleep(0.5)
+    return out
+
+
+COUNTRY_CODES = {
+    "England": "ENG", "Scotland": "SCO", "Wales": "WAL", "Northern Ireland": "NIR", "Ireland": "IRL",
+    "Republic of Ireland": "IRL", "Netherlands": "NED", "Belgium": "BEL", "Germany": "GER", "Austria": "AUT",
+    "Switzerland": "SUI", "Poland": "POL", "Czech Republic": "CZE", "Czechia": "CZE", "Slovakia": "SVK",
+    "Hungary": "HUN", "Croatia": "CRO", "Serbia": "SRB", "Slovenia": "SLO", "Lithuania": "LTU", "Latvia": "LAT",
+    "Estonia": "EST", "Finland": "FIN", "Sweden": "SWE", "Norway": "NOR", "Denmark": "DEN", "Iceland": "ISL",
+    "France": "FRA", "Spain": "ESP", "Portugal": "POR", "Italy": "ITA", "Greece": "GRE", "Romania": "ROU",
+    "Bulgaria": "BUL", "Ukraine": "UKR", "Gibraltar": "GIB", "Australia": "AUS", "New Zealand": "NZL",
+    "United States": "USA", "Canada": "CAN", "Brazil": "BRA", "Argentina": "ARG", "Japan": "JPN", "China": "CHN",
+    "Hong Kong": "HKG", "Philippines": "PHI", "India": "IND", "Bahrain": "BHR", "South Africa": "RSA",
+    "Kenya": "KEN", "Singapore": "SGP", "Thailand": "THA", "Malaysia": "MAS", "South Korea": "KOR",
+    "Chinese Taipei": "TPE", "Taiwan": "TPE", "Israel": "ISR", "Guyana": "GUY", "Jamaica": "JAM", "Mexico": "MEX",
+    "Uzbekistan": "UZB", "Kazakhstan": "KAZ", "Bosnia and Herzegovina": "BIH", "Luxembourg": "LUX", "Malta": "MLT",
+    "Cyprus": "CYP", "Turkey": "TUR", "Indonesia": "IDN", "Vietnam": "VIE", "Peru": "PER", "Chile": "CHI",
+    "Colombia": "COL", "Faroe Islands": "FRO", "Moldova": "MDA", "Georgia": "GEO", "Armenia": "ARM",
+    "Mongolia": "MGL", "Macau": "MAC", "Macao": "MAC", "Nepal": "NEP", "Pakistan": "PAK", "Sri Lanka": "SRI", "Uruguay": "URU", "Venezuela": "VEN",
+}
+
+
+def country_code(name: str) -> str:
+    name = re.sub(r"\s*\(.*?\)", "", (name or "")).strip()
+    if COUNTRY_CODE_RE.match(name):
+        return name
+    return COUNTRY_CODES.get(name, name)
+
+
+FLAG_FILE_RE = re.compile(r"Flag[ _]of[ _](?:the[ _])?([^|\]]+?)\.(?:svg|png)", re.I)
+ALT_RE = re.compile(r"\|link=([^|\]]+)")
+
+
+def resolve_players(matches: list[dict]):
+    """Fill in country and article title for players named only inside PDCFlag-style templates."""
+    todo = {}
+    for m in matches:
+        for p in m["p"]:
+            if p and (not p.get("country") or not p.get("wiki")):
+                todo.setdefault(p["name"], []).append(p)
+    if not todo:
+        return
+    names = sorted(todo)
+    try:
+        expanded = expand_batch([f"{{{{PDCFlag|{n}}}}}" for n in names])
+    except Exception as e:  # noqa: BLE001 - the draw still works without flags
+        print(f"  could not expand player templates: {e}", file=sys.stderr)
+        return
+    (OUT / "raw").mkdir(parents=True, exist_ok=True)
+    (OUT / "raw" / "pdcflag.txt").write_text("\n".join(f"{n}\t{x}" for n, x in zip(names, expanded)), encoding="utf-8")
+    for name, text in zip(names, expanded):
+        country = ""
+        m = ALT_RE.search(text) or FLAG_FILE_RE.search(text)  # flag image's link= names the country
+        if m:
+            country = country_code(m.group(1).replace("_", " ").strip())
+        lks = [t for t, _ in wt.links(text) if not re.search(r"(?i)^(flag of|file:|image:)", t) and
+               names_match(wt.plain(_), name) or t.lower().startswith(name.lower())]
+        for p in todo[name]:
+            if country and not p.get("country"):
+                p["country"] = country
+            if lks and not p.get("wiki"):
+                p["wiki"] = lks[0]
+
+
 # ---------------------------------------------------------------- players in cells
 
 DEC_RE = re.compile(r"(?<![\d.])(\d{2,3}\.\d{1,2})(?![\d.])")
@@ -99,6 +179,16 @@ def parse_player(raw: str) -> dict | None:
                     country = v
             if country:
                 break
+    for t in wt.templates(text):
+        if t.params.get("avg") is not None or t.params.get("txt") is not None or t.name.lower() in ("pdcflag", "dartsflag"):
+            name = wt.plain(t.get("txt", "1"))
+            if not name:
+                return None
+            avg_raw = wt.plain(t.params.get("avg", ""))
+            return {"name": name, "wiki": wt.links(t.get("1"))[0][0] if wt.links(t.get("1")) else "",
+                    "country": wt.plain(t.get("flag")), "seed": None,
+                    "avg": float(avg_raw) if re.fullmatch(r"\d{2,3}(\.\d+)?", avg_raw) else None,
+                    "bold": "'''" in raw, "flag_tpl": t.raw}
     lks = [(t, l) for t, l in wt.links(text) if not re.match(r"^\d{4}", t) and "darts championship" not in t.lower()]
     plain = wt.plain(text)
     avg = None
@@ -507,8 +597,13 @@ def parse_infobox(text: str) -> dict:
             if m:
                 out["birth_date"] = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
             if "current_rank" in out:
-                rm = re.search(r"\d+", out["current_rank"])
-                out["current_rank"] = int(rm.group(0)) if rm else out["current_rank"]
+                rm = re.match(r"\s*(\d+)", out["current_rank"])
+                if rm:
+                    out["current_rank"] = int(rm.group(1))
+                else:
+                    raw_rank = next((t.params[k] for k in INFOBOX_KEYS["current_rank"] if t.params.get(k, "").strip()), "")
+                    out.pop("current_rank")
+                    out["_rank_raw"] = wt.clean(raw_rank).strip()
             # Tournament wins are given as e.g. "wins = 12" or "pdc_titles".
             for k, v in t.params.items():
                 lk = k.lower()
@@ -516,6 +611,24 @@ def parse_infobox(text: str) -> dict:
                     out.setdefault("wc_best", wt.plain(v))
             return out
     return {}
+
+
+RESULT_TOKEN = re.compile(r"(?<![\w-])('*)(W|F|RU|SF|QF|RR|DNQ|DNP|NH|WD|DQ|NYF|PO|G|[1-9]R|L\d{1,3}|\d{1,3})\1(?![\w-])")
+
+
+def short_result(raw: str) -> str:
+    """A timeline cell is often a link or template around the result code; dig the code out."""
+    text = wt.clean(raw)
+    for t in wt.templates(text, top_level_only=False):
+        for k, v in t.params.items():
+            v = wt.plain(v)
+            if k.isdigit() and RESULT_TOKEN.fullmatch(v):
+                return v
+    for target, label in wt.links(text):
+        lab = wt.plain(label)
+        if RESULT_TOKEN.fullmatch(lab):
+            return lab
+    return ""
 
 
 YEAR_RE = re.compile(r"^(?:19|20)\d{2}(?:[/–-]\d{2,4})?$")
@@ -526,6 +639,7 @@ def parse_timeline(text: str) -> dict | None:
     sec = wt.section(text, r"performance timeline")
     if not sec:
         return None
+    best = None
     for tb in wt.tables(sec):
         years_row, years_idx = None, []
         for row in tb.rows:
@@ -545,15 +659,23 @@ def parse_timeline(text: str) -> dict | None:
             event = labels[0]
             if not event or YEAR_RE.match(event) or len(labels) < len(years_row) - 1:
                 continue
+            if len(set(labels)) == 1:  # a group heading spanning the whole row
+                continue
             res = []
+            raws = [c.raw for c in row]
             for i in years_idx:
                 v = labels[i] if i < len(labels) else ""
+                if len(v) > 5 and i < len(raws):
+                    v = short_result(raws[i]) or ""
                 res.append(v if v not in ("-", "—") else "")
             if any(res):
                 rows.append({"event": event, "results": res})
         if rows:
-            return {"years": years, "rows": rows}
-    return None
+            last = max(int(y[:4]) for y in years)
+            cand = {"years": years, "rows": rows}
+            if best is None or (last, len(rows)) > best[0]:
+                best = ((last, len(rows)), cand)
+    return best[1] if best else None
 
 
 def player_profiles(players: dict[str, dict], previous: dict) -> dict:
@@ -568,6 +690,9 @@ def player_profiles(players: dict[str, dict], previous: dict) -> dict:
                 out[pid] = previous[pid]
             continue
         prof = {"wiki_title": page["title"], "revid": page["revid"], **parse_infobox(page["text"])}
+        if os.environ.get("SAVE_PLAYER_WIKITEXT") and pid in os.environ["SAVE_PLAYER_WIKITEXT"].split(","):
+            (OUT / "raw").mkdir(parents=True, exist_ok=True)
+            (OUT / "raw" / f"{pid}.wiki").write_text(page["text"], encoding="utf-8")
         tl = parse_timeline(page["text"])
         if tl:
             prof["timeline"] = tl
@@ -575,6 +700,16 @@ def player_profiles(players: dict[str, dict], previous: dict) -> dict:
             prof["thumbnail"] = page["thumbnail"]
             prof["image_file"] = page.get("image")
         out[pid] = prof
+    raws = [(pid, prof.pop("_rank_raw")) for pid, prof in out.items() if prof.get("_rank_raw")]
+    if raws:
+        try:
+            vals = expand_batch([r for _, r in raws])
+            for (pid, _), v in zip(raws, vals):
+                m = re.match(r"\s*(\d+)", wt.plain(v))
+                if m:
+                    out[pid]["current_rank"] = int(m.group(1))
+        except Exception as e:  # noqa: BLE001
+            print(f"  could not expand rankings: {e}", file=sys.stderr)
     return out
 
 
@@ -605,6 +740,13 @@ def main():
         (OUT / "raw" / "tournament.wiki").write_text(text, encoding="utf-8")
 
     t = build_tournament(text, config)
+    if not args.from_file:
+        resolve_players(t["matches"])
+    for m in t["matches"]:
+        for p in m["p"]:
+            if p:
+                p.pop("flag_tpl", None)
+                p["country"] = country_code(p.get("country", ""))
     found = sum(1 for m in t["matches"] if m["p"][0] or m["p"][1])
     print(f"wikipedia: {title} rev {revid}: {t['bracket_blocks']} bracket blocks, "
           f"{t['table_matches']} table rows, {found} matches with players")

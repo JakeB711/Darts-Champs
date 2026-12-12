@@ -132,6 +132,19 @@ def template_to_text(t: Template) -> str:
     if n.startswith(("birth date", "birth-date", "bda", "dob")):
         y, m, d = t.get("1"), t.get("2"), t.get("3")
         return f"{y}-{int(m):02d}-{int(d):02d}" if y.isdigit() and m.isdigit() and d.isdigit() else ""
+    m = re.match(r"^tourn\s*(w|ru|f|sf|qf|lr|nh|dnq|dnp|[a-z0-9]{1,4})$", n)
+    if m:  # performance-timeline cells: {{TournW|2025 UK Open}}, {{TournLR|2024 UK Open|4R}}
+        if t.get("2"):
+            return t.get("2")
+        code = m.group(1).upper()
+        return {"RU": "F"}.get(code, code)
+    if n in ("dart score", "dartscore", "score"):
+        a, b = t.get("1"), t.get("2")
+        return f"{a}–{b}" if a or b else ""
+    if n.startswith("hidden begin") or n == "hidden":
+        return t.get("title", "1")
+    if n in ("n/a", "na", "dash", "—", "-"):
+        return ""
     if n in ("snd", "spaced ndash", "ndash", "–"):
         return " – "
     if n in ("nbsp", "space"):
@@ -334,6 +347,9 @@ def tables(text: str) -> list[Table]:
             p = plain(line)
             if p:
                 ctx.append(p)
+        for cap in re.findall(r"^\s*\|\+(.*)$", body, flags=re.M):
+            if plain(cap):
+                ctx.append(plain(cap))
         out.append(Table(rows=expand_spans(parse_table_body(body)), context=ctx, start=j))
         i = end
     return out
