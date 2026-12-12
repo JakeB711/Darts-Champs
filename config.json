@@ -37,6 +37,7 @@
   "model": {
     "enabled": true,
     "sim_runs": 10000,
-    "elo": {"K": 8, "S": 400, "init": 1450, "new_k": 2, "new_n": 10, "form": 4, "form_shrink": 2, "upset_floor": 0.12, "sets_damp": 1.0}
+    "elo": {"K": 2, "S": 400, "init": 1450, "new_k": 2, "new_n": 10, "form": 4, "form_shrink": 2, "upset_floor": 0.12, "sets_damp": 1.0,
+            "avg_weight": 12, "avg_decay": 0.98, "avg_prior_n": 3, "avg_centre": 88}
   }
 }

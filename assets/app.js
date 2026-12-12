@@ -608,8 +608,10 @@ function renderOdds() {
   const rows = Object.entries(odds).filter(([pid]) => player(pid) && player(pid).status !== "out")
     .sort((a, b) => (b[1].W || 0) - (a[1].W || 0) || (b[1].F || 0) - (a[1].F || 0) || (player(b[0]).rating || 0) - (player(a[0]).rating || 0));
   const top = rows.length ? rows[0][1].W || 0 : 0;
+  const hasScoring = rows.some(([pid]) => has(player(pid).scoring));
   const body = rows.map(([pid, o], i) => `<tr><td class="rank">${i + 1}</td><td>${pname(pid)}</td>
       <td class="num">${has(player(pid).elo) ? player(pid).elo : "–"}</td>
+      ${hasScoring ? `<td class="num">${has(player(pid).scoring) ? fmt(player(pid).scoring) : "–"}</td>` : ""}
       ${cols.map(r => `<td class="num">${o[r] === 1 ? "✓" : oddsPct(o[r])}</td>`).join("")}
       <td class="num"><b>${oddsPct(o.W)}</b></td>
       <td class="oddsbar"><span style="width:${top ? Math.max(1, (o.W || 0) / top * 100) : 0}%"></span></td></tr>`).join("");
@@ -619,14 +621,15 @@ function renderOdds() {
       <td class="num">${r.elo.brier.toFixed(3)}</td><td class="num">${r.old_model.brier.toFixed(3)}</td></tr>` : "").join("");
   return `<h2>Title odds</h2>
     <p class="lead">Each player's chance of reaching each round and of winning the title, from ${mdl.sim_runs.toLocaleString("en-GB")} simulations of the rest of the tournament. They update after every match.</p>
-    <div class="table-wrap"><table class="odds"><thead><tr><th>#</th><th>Player</th><th class="num" title="Elo rating from past PDC results and this tournament">Elo</th>
+    <div class="table-wrap"><table class="odds"><thead><tr><th>#</th><th>Player</th><th class="num" title="Rating from past PDC results and scoring, updated through this tournament">Rating</th>${hasScoring ? `<th class="num" title="Long-run 3-dart average, weighted to recent matches">Scoring</th>` : ""}
       ${cols.map(r => `<th class="num" title="Reaches the ${esc(ROUND_NAME[r].toLowerCase())}">${r === "F" ? "Final" : ROUND_SHORT[r]}</th>`).join("")}<th class="num">Wins</th><th></th></tr></thead>
       <tbody>${body}</tbody></table></div>
     <h3>How it works</h3>
-    <p>Every player has an Elo rating built from ${mdl.history_matches.toLocaleString("en-GB")} knockout matches at ${mdl.history_events} PDC majors and European Tour events since ${mdl.history_from}, taken from Wikipedia. Winning more legs or sets than expected against a strong opponent raises a rating, and losing to a weaker one lowers it. At this tournament, results keep moving the ratings, and a player's 3-dart average against the field adds a little for form.</p>
+    <p>Every player has an Elo rating built from ${mdl.history_matches.toLocaleString("en-GB")} knockout matches at ${mdl.history_events} PDC majors and European Tour events since ${mdl.history_from}, taken from Wikipedia. Winning more legs or sets than expected against a strong opponent raises a rating, and losing to a weaker one lowers it.${hasScoring ? ` Each player also has a scoring rating: their 3-dart average across those matches, weighted towards recent ones. A player who is throwing well but losing close games still gets credit for it.` : ""} At this tournament, results and averages keep moving the ratings, with a little extra for form against the field.</p>
     <p>The rating gap gives the chance of winning a leg. From that the model works out sets, then matches, for each round's length. The simulation then plays the remaining bracket many times. ${mdl.players_with_history < Object.keys(state.players).length ? `${Object.keys(state.players).length - mdl.players_with_history} players have no past results in the data, mostly qualifiers, so they start from a lower default rating.` : ""}</p>
     ${btRows ? `<h3>How well it predicts</h3><p class="note">Tested on past World Championships the model didn't see while it was tuned. Each match is predicted before it is played. A lower Brier score is better (0.25 is a coin flip).</p>
-    <div class="table-wrap"><table><thead><tr><th>Tournament</th><th class="num">Matches</th><th class="num">Winner picked (Elo)</th><th class="num">Winner picked (old model)</th><th class="num">Brier (Elo)</th><th class="num">Brier (old model)</th></tr></thead><tbody>${btRows}</tbody></table></div>` : ""}`;
+    <div class="table-wrap"><table><thead><tr><th>Tournament</th><th class="num">Matches</th><th class="num">Winner picked (Elo)</th><th class="num">Winner picked (old model)</th><th class="num">Brier (Elo)</th><th class="num">Brier (old model)</th></tr></thead><tbody>${btRows}</tbody></table></div>
+    ${mdl.backtest_all ? `<p class="note">Across all ${mdl.backtest_all.elo.n.toLocaleString("en-GB")} matches at every event since then, the model picks the winner ${Math.round(mdl.backtest_all.elo.accuracy * 100)}% of the time (Brier ${mdl.backtest_all.elo.brier.toFixed(3)}).</p>` : ""}` : ""}`;
 }
 
 /* ------------------------------------------------------------------ Records */

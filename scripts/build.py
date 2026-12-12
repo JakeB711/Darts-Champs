@@ -258,20 +258,23 @@ def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None
                                  ROUND_KEYS.index(m["round"]), m["index"]))
     for m in done:
         ka, kb = key_of[m["p"][0]], key_of[m["p"][1]]
-        ra, rb = elo.r(ka) + form.bonus(ka), elo.r(kb) + form.bonus(kb)
+        ra, rb = elo.strength(ka) + form.bonus(ka), elo.strength(kb) + form.bonus(kb)
         m["p_pre"] = round(elo.match_prob(ra, rb, "sets", ft[m["round"]]), 3)
         sa, sb = m["score"]
         if isinstance(sa, int) and isinstance(sb, int):
             elo.update(ka, kb, sa, sb, "sets", ra, rb)
         for side, k in ((0, ka), (1, kb)):
-            form.add(k, (m.get("stats") or [{}, {}])[side].get("avg"))
+            a = (m.get("stats") or [{}, {}])[side].get("avg")
+            form.add(k, a)
+            elo.observe_avg(k, a)
     rating = {}
     known = 0
     for pid, p in players.items():
         k = key_of[pid]
         known += k in elo.played
-        p["elo"] = round(elo.r(k))
-        rating[pid] = elo.r(k) + form.bonus(k)
+        p["elo"] = round(elo.strength(k))  # results and scoring combined, before form
+        p["scoring"] = round(elo.scoring(k), 2)
+        rating[pid] = elo.strength(k) + form.bonus(k)
         p["rating"] = round(rating[pid], 1)
 
     def prob(a, b, rnd):
@@ -293,7 +296,8 @@ def apply_model(config: dict, players: dict, matches: list[dict]) -> dict | None
     return {"kind": "elo", "S": params.S, "upset_floor": params.upset_floor, "sets_damp": params.sets_damp, "sim_runs": runs,
             "history_matches": n_hist, "history_events": len(events),
             "history_from": events[0]["year"], "history_to": events[-1]["year"],
-            "players_with_history": known, "backtest": bt.get("tests"), "odds": odds}
+            "players_with_history": known, "backtest": bt.get("tests"),
+            "backtest_all": bt.get("all_events_after_tuning"), "odds": odds}
 
 
 def profile_rank(prof: dict):

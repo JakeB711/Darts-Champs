@@ -29,6 +29,10 @@ class Params:
     form_shrink: float = 2.0  # matches of prior weight when averaging a player's form
     upset_floor: float = 0.0  # final probability p -> floor/2 + (1 - floor) p
     sets_damp: float = 1.0    # in set play, the leg edge counts this much (sets aren't independent races)
+    avg_weight: float = 0.0   # rating points per point of a player's long-run 3-dart average above avg_centre
+    avg_decay: float = 0.95   # how much each older match's average still counts (per match)
+    avg_prior_n: float = 3.0  # matches of prior weight at avg_centre for a player's average
+    avg_centre: float = 88.0
 
     @classmethod
     def from_dict(cls, d: dict | None) -> "Params":
@@ -58,9 +62,28 @@ class Elo:
     played: dict = field(default_factory=dict)
     names: dict = field(default_factory=dict)
     last_seen: dict = field(default_factory=dict)
+    avg: dict = field(default_factory=dict)  # k -> (weighted mean average, weight)
 
     def r(self, k: str) -> float:
         return self.rating.get(k, self.params.init)
+
+    def scoring(self, k: str) -> float:
+        """A player's long-run 3-dart average, weighted to recent matches, shrunk toward avg_centre."""
+        pr = self.params
+        m, w = self.avg.get(k, (pr.avg_centre, 0.0))
+        return (m * w + pr.avg_centre * pr.avg_prior_n) / (w + pr.avg_prior_n)
+
+    def strength(self, k: str) -> float:
+        """Elo plus the scoring rating, in rating points: what predictions use."""
+        pr = self.params
+        return self.r(k) + (pr.avg_weight * (self.scoring(k) - pr.avg_centre) if pr.avg_weight else 0.0)
+
+    def observe_avg(self, k: str, avg):
+        if not isinstance(avg, (int, float)) or not 50 < avg < 130:
+            return
+        m, w = self.avg.get(k, (0.0, 0.0))
+        w2 = w * self.params.avg_decay
+        self.avg[k] = ((m * w2 + avg) / (w2 + 1), w2 + 1)
 
     def p_leg(self, ra: float, rb: float) -> float:
         return 1.0 / (1.0 + 10 ** (-(ra - rb) / self.params.S))
@@ -134,9 +157,10 @@ def run_history(params: Params, events: list[dict] | None = None, until: tuple |
         form = Form(params)
         for m in ev["matches"]:
             ka, kb = m["k"]
-            ra, rb = elo.r(ka) + form.bonus(ka), elo.r(kb) + form.bonus(kb)
+            ra, rb = elo.strength(ka) + form.bonus(ka), elo.strength(kb) + form.bonus(kb)
             elo.update(ka, kb, m["score"][0], m["score"][1], m["unit"], ra, rb)
             form.add(ka, m["avg"][0]); form.add(kb, m["avg"][1])
+            elo.observe_avg(ka, m["avg"][0]); elo.observe_avg(kb, m["avg"][1])
             for k, nm in ((ka, m["p"][0]), (kb, m["p"][1])):
                 elo.names[k] = nm
                 elo.last_seen[k] = ev["year"]

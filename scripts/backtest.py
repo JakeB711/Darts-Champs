@@ -16,6 +16,7 @@ from elo import Elo, Form, Params, first_to_of, history_events, race
 
 TUNE_FROM = (2021, 0)
 TUNE_UNTIL = (2025, 0.5)   # the 2025 World Championship (Dec 2024 - Jan 2025) and later are held out
+PR5 = {"K": 8, "form": 4, "new_k": 2, "upset_floor": 0.12}  # results-only Elo, before the scoring rating
 TESTS = ["2025 PDC World Darts Championship", "2026 PDC World Darts Championship"]
 
 
@@ -27,11 +28,12 @@ def predict_all(params: Params, events: list[dict]):
         form = Form(params)
         for m in ev["matches"]:
             ka, kb = m["k"]
-            ra, rb = elo.r(ka) + form.bonus(ka), elo.r(kb) + form.bonus(kb)
+            ra, rb = elo.strength(ka) + form.bonus(ka), elo.strength(kb) + form.bonus(kb)
             p = elo.match_prob(ra, rb, m["unit"], first_to_of(m))
             out.append((ev, m, p))
             elo.update(ka, kb, m["score"][0], m["score"][1], m["unit"], ra, rb)
             form.add(ka, m["avg"][0]); form.add(kb, m["avg"][1])
+            elo.observe_avg(ka, m["avg"][0]); elo.observe_avg(kb, m["avg"][1])
     return out
 
 
@@ -69,8 +71,8 @@ def main():
     events = history_events()
     n_matches = sum(len(e["matches"]) for e in events)
     print(f"backtest: {len(events)} events, {n_matches} matches, {events[0]['year']}-{events[-1]['year']}")
-    grid = {"K": [3, 4, 6, 8, 12], "form": [0, 2, 4, 6], "new_k": [1, 2], "upset_floor": [0.04, 0.08, 0.12],
-            "sets_damp": [1.0, 0.8, 0.6]}
+    grid = {"K": [2, 3, 4, 6], "form": [0, 4], "new_k": [2], "upset_floor": [0.08, 0.12, 0.16],
+            "avg_weight": [0, 4, 8, 12, 16], "avg_decay": [0.9, 0.95, 0.98], "avg_prior_n": [1, 3]}
     results = []
     for combo in itertools.product(*grid.values()):
         params = Params.from_dict(dict(zip(grid.keys(), combo)))
@@ -91,16 +93,21 @@ def main():
             print(f"{title}: not in the history")
             continue
         new_rows = [(p, m["score"][0] > m["score"][1]) for e, m, p in preds if e is ev]
-        no_form = Params.from_dict({**best, "form": 0})
-        nf_rows = [(p, m["score"][0] > m["score"][1]) for e, m, p in predict_all(no_form, events) if e["title"] == title]
-        res = {"elo": metrics(new_rows), "elo_without_form": metrics(nf_rows), "old_model": metrics(old_model(ev)),
+        pr5 = Params.from_dict(PR5)
+        pr5_rows = [(p, m["score"][0] > m["score"][1]) for e, m, p in predict_all(pr5, events) if e["title"] == title]
+        res = {"elo": metrics(new_rows), "elo_results_only": metrics(pr5_rows), "old_model": metrics(old_model(ev)),
                "coin_flip": metrics([(0.5, y) for _, y in new_rows]),
                "calibration": calibration(new_rows)}
         report["tests"][title] = res
         print(f"{title}:")
-        for k in ("elo", "elo_without_form", "old_model", "coin_flip"):
+        for k in ("elo", "elo_results_only", "old_model", "coin_flip"):
             print(f"  {k:18s} {res[k]}")
         print("  calibration (pred bin, n, actual):", res["calibration"])
+    # Every event after the tuning window (all formats): more matches, so a steadier comparison.
+    pr5_all = predict_all(Params.from_dict(PR5), events)
+    late = lambda rows: [(p, m["score"][0] > m["score"][1]) for e, m, p in rows if (e["year"], e["month"]) >= TUNE_UNTIL]
+    report["all_events_after_tuning"] = {"elo": metrics(late(preds)), "elo_results_only": metrics(late(pr5_all))}
+    print("all events after the tuning window:", report["all_events_after_tuning"])
     write_json(DATA / "elo" / "backtest.json", report)
 
 
