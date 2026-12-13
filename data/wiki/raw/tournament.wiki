@@ -1795,7 +1795,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team07 = {{PDCFlag|Madars Razma|avg=85.23}}
 | RD1-score07= 1
 | RD1-seed08 = Q
-| RD1-team08 = {{PDCFlag|Paolo Nebrida|avg=87.23}}
+| RD1-team08 = {{PDCFlag|Paolo Nebrida|avg=87.22}}
 | RD1-score08= 3
 | RD1-seed09 = 10
 | RD1-team09 = {{PDCFlag|Stephen Bunting|avg=}}

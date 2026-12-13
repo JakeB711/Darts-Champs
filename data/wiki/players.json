@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-13T22:40:35Z",
+ "fetched_at": "2026-12-13T22:51:13Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
-   "revid": 1391327396,
+   "revid": 1391369584,
    "nickname": "The Nuke",
    "birth_date": "2007-01-21",
    "birth_place": "Warrington, Cheshire, England",
@@ -11471,14 +11471,16 @@
   },
   "vicky-pruim": {
    "wiki_title": "Vicky Pruim",
-   "revid": 1391350657,
+   "revid": 1391369109,
    "nickname": "\"Antwerp Lightning\"",
    "birth_date": "1974-02-24",
    "birth_place": "Antwerp, Belgium",
    "hometown": "Chester, England",
    "darts": "Javelin Spectron 24grams",
    "throws": "Right-handed",
-   "walk_on": "\"Waterloo\" by Abba"
+   "walk_on": "\"Waterloo\" by Abba",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Vicky_Pruim.png/330px-Vicky_Pruim.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Vicky_Pruim.png"
   },
   "dirk-van-duijvenbode": {
    "wiki_title": "Dirk van Duijvenbode",
