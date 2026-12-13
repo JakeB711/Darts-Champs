@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T19:39:26Z",
+ "fetched_at": "2026-12-13T20:43:35Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391342227,
+ "revid": 1391350647,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1560,7 +1560,7 @@
      "wiki": "Madars Razma",
      "country": "LAT",
      "seed": null,
-     "avg": null,
+     "avg": 85.23,
      "bold": false
     },
     {
@@ -1568,15 +1568,27 @@
      "wiki": "Paolo Nebrida",
      "country": "PHI",
      "seed": null,
-     "avg": null,
+     "avg": 87.22,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    3
    ],
    "sets": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     3
+    ],
     [
      1,
      3
@@ -1643,7 +1655,12 @@
     null,
     null
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-13",
    "time": "19:00",
    "match_no": 18
@@ -2646,7 +2663,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Paolo Nebrida",
+     "wiki": "Paolo Nebrida",
+     "country": "PHI",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

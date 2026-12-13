@@ -465,9 +465,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''17''' || rowspan="4" | 1 || [[Madars Razma]] ||  || [[Paolo Nebrida]] || 1–'''3''' ||  ||  ||  ||
+| '''17''' || rowspan="4" | 1 || [[Madars Razma]] 85.23 ||  || '''[[Paolo Nebrida]]''' 87.22|| {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
 |-
-| '''18''' || [[Lukas Wenig]] ||  || [[Vicky Pruim]] ||  ||  ||  ||  ||
+| '''18''' || [[Lukas Wenig]] ||  || [[Vicky Pruim]] || {{dart score|3|0}} ||  ||  ||  ||
 |-
 | '''19''' || [[Gian van Veen]] ||  || Fred Krueger ||  ||  ||  ||  ||
 |-
@@ -1792,11 +1792,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team06 = {{PDCFlag|Gary Mawson|avg=86.42}}
 | RD1-score06= 0
 | RD1-seed07 = &nbsp;
-| RD1-team07 = {{PDCFlag|Madars Razma|avg=}}
-| RD1-score07=
+| RD1-team07 = {{PDCFlag|Madars Razma|avg=85.23}}
+| RD1-score07= 1
 | RD1-seed08 = Q
-| RD1-team08 = {{PDCFlag|Paolo Nebrida|avg=}}
-| RD1-score08=
+| RD1-team08 = {{PDCFlag|Paolo Nebrida|avg=87.23}}
+| RD1-score08= 3
 | RD1-seed09 = 10
 | RD1-team09 = {{PDCFlag|Stephen Bunting|avg=}}
 | RD1-score09=
@@ -1831,8 +1831,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed03 = 26
 | RD2-team03 = {{PDCFlag|Niels Zonneveld|avg=}}
 | RD2-score03=
-| RD2-seed04 =
-| RD2-team04 = {{PDCFlag||avg=}}
+| RD2-seed04 = Q
+| RD2-team04 = {{PDCFlag|Paolo Nebrida|avg=}}
 | RD2-score04=
 | RD2-seed05 =
 | RD2-team05 = {{PDCFlag||avg=}}
