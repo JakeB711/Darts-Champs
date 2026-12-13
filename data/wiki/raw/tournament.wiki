@@ -1804,11 +1804,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team10 = {{PDCFlag|Motomu Sakai|avg=}}
 | RD1-score10=
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Lukas Wenig|avg=}}
-| RD1-score11=
+| RD1-team11 = {{PDCFlag|Lukas Wenig|avg=82.42}}
+| RD1-score11= 3
 | RD1-seed12 = Q
-| RD1-team12 = {{PDCFlag|Vicky Pruim|avg=}}
-| RD1-score12=
+| RD1-team12 = {{PDCFlag|Vicky Pruim|avg=75.31}}
+| RD1-score12= 0
 | RD1-seed13 = 23
 | RD1-team13 = {{PDCFlag|Dirk van Duijvenbode|avg=}}
 | RD1-score13=
@@ -1837,8 +1837,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed05 =
 | RD2-team05 = {{PDCFlag||avg=}}
 | RD2-score05=
-| RD2-seed06 =
-| RD2-team06 = {{PDCFlag||avg=}}
+| RD2-seed06 = &nbsp;
+| RD2-team06 = {{PDCFlag|Lukas Wenig|avg=}}
 | RD2-score06=
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}

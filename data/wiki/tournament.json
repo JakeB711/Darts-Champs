@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T21:26:15Z",
+ "fetched_at": "2026-12-13T21:36:58Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391355605,
+ "revid": 1391357360,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2692,7 +2692,14 @@
    "index": 22,
    "p": [
     null,
-    null
+    {
+     "name": "Lukas Wenig",
+     "wiki": "Lukas Wenig",
+     "country": "GER",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
