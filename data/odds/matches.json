@@ -332,7 +332,7 @@
    ],
    "start": "2026-12-13T20:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.071,
@@ -362,9 +362,9 @@
     "van Veen, Gian",
     "Krueger, Fred"
    ],
-   "start": "2026-12-13T21:30:00.000Z",
+   "start": "2026-12-13T21:20:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.071,
@@ -394,9 +394,9 @@
     "Anderson, Gary",
     "van der Velde, Jurjen"
    ],
-   "start": "2026-12-13T22:30:00.000Z",
+   "start": "2026-12-13T22:00:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.12,
