@@ -2,7 +2,7 @@ name: Update data
 
 # GitHub's own schedule is best-effort and on this repo never fired, so the workflow keeps itself
 # going: each run on main ends by waiting, then starting the next run (every 10 minutes from 12:00
-# to 23:59 UK time, and once in the morning). It stops two days after the final. The cron lines
+# to 23:59 UK time, and through the morning up to noon). It stops two days after the final. The cron lines
 # below are only a backup that restarts the chain if it ever breaks; a manual run does too.
 on:
   schedule:
@@ -196,10 +196,10 @@ jobs:
           elif 12 <= now.hour <= 23:
               print(600)                     # in play: every 10 minutes
           else:
-              nxt = now.replace(hour=11, minute=50, second=0, microsecond=0)
-              if nxt <= now:
-                  nxt += dt.timedelta(days=1)
-              print(min(int((nxt - now).total_seconds()), 5 * 3600 + 40 * 60))
+              # Before noon: wait until 12:00 today (hours 0-11 only reach here). Never roll over to
+              # tomorrow: a run that starts at 11:50 must wake at 12:00, not 5h40m later.
+              nxt = now.replace(hour=12, minute=0, second=0, microsecond=0)
+              print(max(60, min(int((nxt - now).total_seconds()), 5 * 3600 + 40 * 60)))
           PY
           )
           if [ "$wait" -lt 0 ]; then echo "Tournament over, not starting another run."; exit 0; fi
