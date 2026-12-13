@@ -1706,11 +1706,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team12 = {{PDCFlag|Daniel Larsson|avg=}}
 | RD1-score12=
 | RD1-seed13 = 18
-| RD1-team13 = {{PDCFlag|Gary Anderson|avg=}}
-| RD1-score13=
+| RD1-team13 = {{PDCFlag|Gary Anderson|avg=93.94}}
+| RD1-score13= 3
 | RD1-seed14 = &nbsp;
-| RD1-team14 = {{PDCFlag|Jurjen van der Velde|avg=}}
-| RD1-score14=
+| RD1-team14 = {{PDCFlag|Jurjen van der Velde|avg=77.89}}
+| RD1-score14= 0
 | RD1-seed15 = &nbsp;
 | RD1-team15 = {{PDCFlag|Michael Smith|avg=}}
 | RD1-score15=
@@ -1736,8 +1736,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed06 =
 | RD2-team06 = {{PDCFlag||avg=}}
 | RD2-score06=
-| RD2-seed07 =
-| RD2-team07 = {{PDCFlag||avg=}}
+| RD2-seed07 = 18
+| RD2-team07 = {{PDCFlag|Gary Anderson|avg=}}
 | RD2-score07=
 | RD2-seed08 =
 | RD2-team08 = {{PDCFlag||avg=}}
@@ -2128,7 +2128,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Scotland}} || 5 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Scotland}} || 5 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Australia}} || 4 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2187,7 +2187,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 19 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 20 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

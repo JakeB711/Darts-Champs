@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T22:30:00Z",
+ "fetched_at": "2026-12-13T22:40:35Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391366583,
+ "revid": 1391368236,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2668,7 +2668,14 @@
    "round": "R2",
    "index": 19,
    "p": [
-    null,
+    {
+     "name": "Gary Anderson",
+     "wiki": "Gary Anderson (darts player)",
+     "country": "SCO",
+     "seed": 18,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
