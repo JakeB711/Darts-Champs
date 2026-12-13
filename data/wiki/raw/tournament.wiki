@@ -465,7 +465,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''17''' || rowspan="4" | 1 || [[Madars Razma]] ||  || [[Paolo Nebrida]] ||  ||  ||  ||  ||
+| '''17''' || rowspan="4" | 1 || [[Madars Razma]] ||  || [[Paolo Nebrida]] || 1–'''3''' ||  ||  ||  ||
 |-
 | '''18''' || [[Lukas Wenig]] ||  || [[Vicky Pruim]] ||  ||  ||  ||  ||
 |-
