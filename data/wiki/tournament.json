@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T21:36:58Z",
+ "fetched_at": "2026-12-13T21:58:08Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391357360,
+ "revid": 1391360553,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1206,7 +1206,7 @@
      "wiki": "Gian van Veen",
      "country": "NED",
      "seed": 2,
-     "avg": null,
+     "avg": 100.95,
      "bold": false
     },
     {
@@ -1214,15 +1214,28 @@
      "wiki": "",
      "country": "USA",
      "seed": null,
-     "avg": null,
+     "avg": 78.02,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-13",
    "time": "19:00",
    "match_no": 19
@@ -2593,7 +2606,14 @@
    "round": "R2",
    "index": 16,
    "p": [
-    null,
+    {
+     "name": "Gian van Veen",
+     "wiki": "Gian van Veen",
+     "country": "NED",
+     "seed": 2,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
