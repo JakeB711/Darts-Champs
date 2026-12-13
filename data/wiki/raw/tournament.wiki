@@ -465,9 +465,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''17''' || rowspan="4" | 1 || [[Madars Razma]] 85.23 ||  || '''[[Paolo Nebrida]]''' 87.22|| {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
+| '''17''' || rowspan="4" | 1 || [[Madars Razma]] 85.23 || {{dart score|1|3}} || '''[[Paolo Nebrida]]''' 87.22|| {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
 |-
-| '''18''' || [[Lukas Wenig]] ||  || [[Vicky Pruim]] || {{dart score|3|0}} ||  ||  ||  ||
+| '''18''' || '''[[Lukas Wenig]]''' || {{dart score|3|0}} || [[Vicky Pruim]] || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} ||  ||
 |-
 | '''19''' || [[Gian van Veen]] ||  || Fred Krueger ||  ||  ||  ||  ||
 |-
@@ -2121,7 +2121,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 2 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2151,7 +2151,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Northern Ireland}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Philippines}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Philippines}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Argentina}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2182,7 +2182,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 16 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 18 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
