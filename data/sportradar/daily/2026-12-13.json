@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "fetched_at": "2026-12-13T22:08:56Z",
+ "fetched_at": "2026-12-13T22:30:09Z",
  "matches": [
   {
    "id": "sr:sport_event:77222422",
@@ -359,14 +359,14 @@
      "qualifier": "home",
      "seed": null,
      "stats": {
-      "average_3_darts": 95.21,
-      "checkout_percentage": 50,
-      "checkouts": 2,
+      "average_3_darts": 97.27,
+      "checkout_percentage": 38.89,
+      "checkouts": 7,
       "checkouts_100s_plus": 0,
-      "highest_checkout": 24,
-      "scores_100s_plus": 4,
-      "scores_140s_plus": 2,
-      "scores_180s": 0
+      "highest_checkout": 80,
+      "scores_100s_plus": 5,
+      "scores_140s_plus": 8,
+      "scores_180s": 5
      }
     },
     {
@@ -376,20 +376,20 @@
      "qualifier": "away",
      "seed": null,
      "stats": {
-      "average_3_darts": 76.73,
+      "average_3_darts": 78.49,
       "checkout_percentage": 0,
       "checkouts": 0,
       "checkouts_100s_plus": 0,
       "highest_checkout": 0,
-      "scores_100s_plus": 1,
-      "scores_140s_plus": 0,
+      "scores_100s_plus": 4,
+      "scores_140s_plus": 3,
       "scores_180s": 0
      }
     }
    ],
    "status": "live",
    "match_status": "started",
-   "home_score": 0,
+   "home_score": 2,
    "away_score": 0,
    "winner_id": null,
    "periods": []

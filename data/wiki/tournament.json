@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T22:19:26Z",
+ "fetched_at": "2026-12-13T22:30:00Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391364712,
+ "revid": 1391366583,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1405,7 +1405,7 @@
      "wiki": "Gary Anderson (darts player)",
      "country": "SCO",
      "seed": 18,
-     "avg": null,
+     "avg": 93.94,
      "bold": false
     },
     {
@@ -1413,15 +1413,19 @@
      "wiki": "Jurjen van der Velde",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 77.89,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
+    [
+     3,
+     0
+    ],
     [
      3,
      0

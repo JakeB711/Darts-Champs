@@ -300,7 +300,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Adam Gawlas]]|CZE}}'''
 # '''{{flagathlete|[[Alexander Merkx]]|NED}}'''
 # '''{{flagathlete|[[Owen Bates]]|ENG}}'''
-# '''{{flagathlete|[[Jurjen van der Velde]]|NED}}'''
+# {{flagathlete|[[Jurjen van der Velde]]|NED}} ''(first round)''
 # '''{{flagathlete|[[Henry Coates]]|ENG}}'''
 {{col-3}}
 '''International qualifiers'''
@@ -471,7 +471,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''19''' || '''[[Gian van Veen]]''' 100.95 || {{dart score|3|0}} || Fred Krueger 78.02 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''20''' || [[Gary Anderson (darts player)|Gary Anderson]] ||  || [[Jurjen van der Velde]] || {{dart score|3|0}} || {{dart score|3|0}} ||  ||  ||
+| '''20''' || '''[[Gary Anderson (darts player)|Gary Anderson]]''' 93.94 || {{dart score|3|0}} || [[Jurjen van der Velde]] 77.89 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
