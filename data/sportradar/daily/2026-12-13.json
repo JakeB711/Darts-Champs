@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-13",
+ "fetched_at": "2026-12-13T17:30:59Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222422",
+   "start_time": "2026-12-13T12:50:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:51766",
+     "name": "White, Ian",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 96.39,
+      "checkout_percentage": 47.37,
+      "checkouts": 9,
+      "checkouts_100s_plus": 2,
+      "highest_checkout": 126,
+      "scores_100s_plus": 17,
+      "scores_140s_plus": 3,
+      "scores_180s": 5
+     }
+    },
+    {
+     "id": "sr:competitor:1414068",
+     "name": "Cheng, Kam Weng",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 85.97,
+      "checkout_percentage": 27.27,
+      "checkouts": 3,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 40,
+      "scores_100s_plus": 12,
+      "scores_140s_plus": 9,
+      "scores_180s": 1
+     }
+    }
+   ],
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 3,
+   "away_score": 0,
+   "winner_id": "sr:competitor:51766",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222434",
+   "start_time": "2026-12-13T13:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:590379",
+     "name": "Scutt, Connor",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 100.1,
+      "checkout_percentage": 39.13,
+      "checkouts": 9,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 167,
+      "scores_100s_plus": 19,
+      "scores_140s_plus": 11,
+      "scores_180s": 5
+     }
+    },
+    {
+     "id": "sr:competitor:1150765",
+     "name": "Wilson, Carl",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 80.76,
+      "checkout_percentage": 33.33,
+      "checkouts": 4,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 60,
+      "scores_100s_plus": 15,
+      "scores_140s_plus": 4,
+      "scores_180s": 1
+     }
+    }
+   ],
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 3,
+   "away_score": 1,
+   "winner_id": "sr:competitor:590379",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222474",
+   "start_time": "2026-12-13T14:35:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:51537",
+     "name": "Gilding, Andrew",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 96.58,
+      "checkout_percentage": 40.91,
+      "checkouts": 9,
+      "checkouts_100s_plus": 2,
+      "highest_checkout": 121,
+      "scores_100s_plus": 21,
+      "scores_140s_plus": 7,
+      "scores_180s": 5
+     }
+    },
+    {
+     "id": "sr:competitor:761322",
+     "name": "Lee, Lok Yin",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 84.91,
+      "checkout_percentage": 50,
+      "checkouts": 4,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 86,
+      "scores_100s_plus": 21,
+      "scores_140s_plus": 4,
+      "scores_180s": 0
+     }
+    }
+   ],
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 3,
+   "away_score": 0,
+   "winner_id": "sr:competitor:51537",
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222420",
+   "start_time": "2026-12-13T15:35:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:143410",
+     "name": "Dobey, Chris",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 97.32,
+      "checkout_percentage": 36,
+      "checkouts": 9,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 170,
+      "scores_100s_plus": 16,
+      "scores_140s_plus": 17,
+      "scores_180s": 6
+     }
+    },
+    {
+     "id": "sr:competitor:256299",
+     "name": "Dekker, Cor",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {
+      "average_3_darts": 91.3,
+      "checkout_percentage": 44.44,
+      "checkouts": 8,
+      "checkouts_100s_plus": 1,
+      "highest_checkout": 100,
+      "scores_100s_plus": 23,
+      "scores_140s_plus": 10,
+      "scores_180s": 3
+     }
+    }
+   ],
+   "status": "live",
+   "match_status": "started",
+   "home_score": 2,
+   "away_score": 2,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222442",
+   "start_time": "2026-12-13T19:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:132040",
+     "name": "Razma, Madars",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:969801",
+     "name": "Nebrida, Paolo",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222438",
+   "start_time": "2026-12-13T20:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:572935",
+     "name": "Wenig, Lukas",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:385616",
+     "name": "Pruim, Vicky",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222478",
+   "start_time": "2026-12-13T21:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:590369",
+     "name": "van Veen, Gian",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1364894",
+     "name": "Krueger, Fred",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222498",
+   "start_time": "2026-12-13T22:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:26272",
+     "name": "Anderson, Gary",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:590305",
+     "name": "van der Velde, Jurjen",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}

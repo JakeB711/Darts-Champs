@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T11:50:11Z",
+ "fetched_at": "2026-12-13T17:30:48Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -1284,7 +1284,7 @@
   },
   "chris-dobey": {
    "wiki_title": "Chris Dobey",
-   "revid": 1390984084,
+   "revid": 1391320480,
    "nickname": "\"Hollywood\"",
    "birth_date": "1990-05-31",
    "birth_place": "Bedlington, Northumberland, England",
@@ -1305,7 +1305,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -1323,7 +1324,8 @@
        "QF",
        "QF",
        "SF",
-       "2R"
+       "2R",
+       "1R"
       ]
      },
      {
@@ -1341,7 +1343,8 @@
        "W",
        "2R",
        "1R",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -1359,7 +1362,8 @@
        "5R",
        "5R",
        "5R",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
@@ -1377,7 +1381,8 @@
        "QF",
        "2R",
        "2R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1395,7 +1400,8 @@
        "QF",
        "1R",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1413,7 +1419,8 @@
        "QF",
        "1R",
        "2R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1431,7 +1438,8 @@
        "2R",
        "DNQ",
        "2R",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -1449,7 +1457,8 @@
        "2R",
        "1R",
        "QF",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -1467,7 +1476,8 @@
        "7th",
        "DNP",
        "6th",
-       "DNP"
+       "DNP",
+       ""
       ]
      },
      {
@@ -1485,7 +1495,8 @@
        "DNP",
        "QF",
        "QF",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1503,6 +1514,7 @@
        "17",
        "15",
        "13",
+       "",
        ""
       ]
      }
@@ -1513,7 +1525,7 @@
   },
   "cor-dekker": {
    "wiki_title": "Cor Dekker",
-   "revid": 1390986139,
+   "revid": 1391320211,
    "nickname": "\"The Sheriff\"",
    "birth_date": "1987-10-09",
    "birth_place": "Bovenkarspel, Netherlands",
@@ -1527,7 +1539,8 @@
      "2019",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -1537,7 +1550,8 @@
        "DNQ",
        "DNQ",
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1547,7 +1561,8 @@
        "DNQ",
        "DNQ",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -1557,7 +1572,8 @@
        "DNQ",
        "DNQ",
        "1R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -1567,7 +1583,8 @@
        "DNQ",
        "RR",
        "RR",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -1577,7 +1594,8 @@
        "DNQ",
        "DNQ",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -1587,6 +1605,7 @@
        "182",
        "173",
        "94",
+       "",
        ""
       ]
      }
@@ -1595,7 +1614,7 @@
   },
   "ian-white": {
    "wiki_title": "Ian White (darts player)",
-   "revid": 1390985558,
+   "revid": 1391303218,
    "nickname": "\"Diamond\"",
    "birth_date": "1970-08-17",
    "birth_place": "Runcorn, England",
@@ -1620,7 +1639,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -1641,7 +1661,8 @@
        "DNQ",
        "1R",
        "3R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -1662,7 +1683,8 @@
        "DNQ",
        "DNQ",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -1683,7 +1705,8 @@
        "4R",
        "3R",
        "3R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -1700,6 +1723,7 @@
        "2R",
        "1R",
        "2R",
+       "",
        "",
        "",
        "",
@@ -1725,6 +1749,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -1741,6 +1766,7 @@
        "1R",
        "1R",
        "QF",
+       "",
        "",
        "",
        "",
@@ -1767,6 +1793,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -1788,7 +1815,8 @@
        "1R",
        "2R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -1804,6 +1832,7 @@
        "1R",
        "QF",
        "1R",
+       "",
        "",
        "",
        "",
@@ -1830,6 +1859,7 @@
        "64",
        "49",
        "52",
+       "",
        ""
       ]
      }
@@ -1837,6 +1867,15 @@
    },
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ian_White_-_2017-09-10_PDC_German_Darts_Grand_Prix_%28cropped%29.jpg/330px-Ian_White_-_2017-09-10_PDC_German_Darts_Grand_Prix_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "image_file": "Ian_White_-_2017-09-10_PDC_German_Darts_Grand_Prix_(cropped).jpg"
+  },
+  "kam-weng-cheng": {
+   "wiki_title": "Kam Weng Cheng",
+   "revid": 1391321994,
+   "nickname": "Hak Jai",
+   "birth_date": "1993-06-05",
+   "birth_place": "Macau",
+   "darts": "24g Target",
+   "throws": "Right-handed"
   },
   "kevin-doets": {
    "wiki_title": "Kevin Doets",
@@ -1997,7 +2036,7 @@
   },
   "connor-scutt": {
    "wiki_title": "Connor Scutt",
-   "revid": 1390985209,
+   "revid": 1391318509,
    "nickname": "\"The Sniper\"",
    "birth_date": "1996-04-15",
    "birth_place": "Carshalton, England",
@@ -2012,7 +2051,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -2023,7 +2063,8 @@
        "",
        "2R",
        "2R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -2034,7 +2075,8 @@
        "",
        "",
        "",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -2045,7 +2087,8 @@
        "3R",
        "1R",
        "5R",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
@@ -2056,7 +2099,8 @@
        "DNQ",
        "RR",
        "2R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -2067,13 +2111,15 @@
        "1R",
        "QF",
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
       "event": "World Youth Championship",
       "results": [
        "RR",
+       "",
        "",
        "",
        "",
@@ -2089,6 +2135,7 @@
        "69",
        "62",
        "49",
+       "",
        ""
       ]
      }
@@ -2099,7 +2146,7 @@
   },
   "james-wade": {
    "wiki_title": "James Wade",
-   "revid": 1391187538,
+   "revid": 1391315485,
    "nickname": "\"The Machine\"",
    "birth_date": "1983-04-06",
    "birth_place": "Ash, Surrey, England",
@@ -2593,7 +2640,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1391261257,
+   "revid": 1391308654,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -6770,7 +6817,7 @@
   },
   "lok-yin-lee": {
    "wiki_title": "Lok Yin Lee",
-   "revid": 1390990894,
+   "revid": 1391318455,
    "nickname": "\"Dragon Boy\"",
    "birth_date": "2001-02-14",
    "birth_place": "Hong Kong",
@@ -6798,7 +6845,7 @@
        "DNQ",
        "2R",
        "DNQ",
-       ""
+       "1R"
       ]
      },
      {
@@ -11048,7 +11095,7 @@
   },
   "paolo-nebrida": {
    "wiki_title": "Paolo Nebrida",
-   "revid": 1390986553,
+   "revid": 1391323452,
    "nickname": "\"Pow\"",
    "birth_date": "1994-12-31",
    "birth_place": "Subic, Philippines",
@@ -11062,7 +11109,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -11073,7 +11121,8 @@
        "1R",
        "1R",
        "3R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -11084,7 +11133,8 @@
        "",
        "",
        "",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -11095,13 +11145,15 @@
        "",
        "",
        "2R",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
       "event": "World Youth Championship",
       "results": [
        "3R",
+       "",
        "",
        "",
        "",
@@ -11117,7 +11169,8 @@
        "RR",
        "2R",
        "2R",
-       "W"
+       "W",
+       ""
       ]
      }
     ]
@@ -15430,7 +15483,7 @@
   },
   "jamai-van-den-herik": {
    "wiki_title": "Jamai van den Herik",
-   "revid": 1391157627,
+   "revid": 1391324878,
    "birth_date": "2003-04-10",
    "birth_place": "Dordrecht, Netherlands",
    "hometown": "Alblasserdam, Netherlands",

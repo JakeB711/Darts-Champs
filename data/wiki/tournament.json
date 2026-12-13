@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-13T05:49:15Z",
+ "fetched_at": "2026-12-13T17:30:48Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391227019,
+ "revid": 1391325788,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -204,7 +204,7 @@
      "wiki": "Chris Dobey",
      "country": "ENG",
      "seed": 16,
-     "avg": null,
+     "avg": 96.58,
      "bold": false
     },
     {
@@ -212,15 +212,36 @@
      "wiki": "Cor Dekker",
      "country": "NOR",
      "seed": null,
-     "avg": null,
+     "avg": 91.98,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
    "date": "2026-12-13",
    "time": "12:30",
    "match_no": 16
@@ -235,23 +256,36 @@
      "wiki": "Ian White (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 96.39,
      "bold": false
     },
     {
      "name": "Kam Weng Cheng",
-     "wiki": "",
+     "wiki": "Kam Weng Cheng",
      "country": "MAC",
      "seed": null,
-     "avg": null,
+     "avg": 85.97,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
    "date": "2026-12-13",
    "time": "12:30",
    "match_no": 13
@@ -297,7 +331,7 @@
      "wiki": "Connor Scutt",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 100.1,
      "bold": false
     },
     {
@@ -305,15 +339,32 @@
      "wiki": "",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 80.76,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
-   "sets": null,
+   "sets": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
    "date": "2026-12-13",
    "time": "12:30",
    "match_no": 14
@@ -959,7 +1010,7 @@
      "wiki": "Andrew Gilding",
      "country": "ENG",
      "seed": 28,
-     "avg": null,
+     "avg": 96.58,
      "bold": false
     },
     {
@@ -967,15 +1018,28 @@
      "wiki": "Lok Yin Lee",
      "country": "HKG",
      "seed": null,
-     "avg": null,
+     "avg": 84.91,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
    "date": "2026-12-13",
    "time": "12:30",
    "match_no": 15
@@ -2240,8 +2304,22 @@
    "round": "R2",
    "index": 2,
    "p": [
-    null,
-    null
+    {
+     "name": "Cor Dekker",
+     "wiki": "Cor Dekker",
+     "country": "NOR",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Ian White",
+     "wiki": "Ian White (darts player)",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -2255,7 +2333,14 @@
    "index": 3,
    "p": [
     null,
-    null
+    {
+     "name": "Connor Scutt",
+     "wiki": "Connor Scutt",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -2429,7 +2514,14 @@
    "round": "R2",
    "index": 13,
    "p": [
-    null,
+    {
+     "name": "Andrew Gilding",
+     "wiki": "Andrew Gilding",
+     "country": "ENG",
+     "seed": 28,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [

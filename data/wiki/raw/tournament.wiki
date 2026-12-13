@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   ={{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]}} 
+|high_checkout   ={{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]}} 
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 }}
@@ -106,7 +106,7 @@ Forty-eight players qualified for the tournament through international qualifier
 
 Along with Pro Tour qualifier Beau Greaves, the [[2026 PDC Women's Series|PDC Women's Series]] resulted in four more female qualifiers: [[Lisa Ashton]], [[Fallon Sherrock]], [[Gemma Hayter (darts player)|Gemma Hayter]] and [[Vicky Pruim]]. Making her seventh appearance, Sherrock entered the tournament as the only woman to have won matches at the tournament.<ref name="GreavesWS"/><ref>{{cite web |last=Mirza |first=Raz |date=9 December 2026 |title=Fallon Sherrock says she would have been 'silly' not to have played on Netflix's Beat Luke Littler show |url=https://www.skysports.com/darts/news/13621842/fallon-sherrock-says-she-would-have-been-silly-not-to-have-played-on-netflixs-beat-luke-littler-show |website=Sky Sports |access-date=10 December 2026}}</ref> By winning his second [[2026 in PDC#Continental Cup|CDC Continental Cup]], [[Gary Mawson]] qualified for his first World Championship in 16 years.<ref>{{cite web |last=Gorton |first=Josh |date=9 November 2026 |title=Mawson wins second CDC Continental Cup title in Newfoundland |url=https://www.pdc.tv/news/2026/november/09/mawson-wins-second-cdc-continental-cup-title-in-newfoundland/ |website=Professional Darts Corporation |access-date=10 December 2026}}</ref> Brody Klinge, who reached the final of the [[2026 Australian Darts Masters|Australian Darts Masters]] in August, secured his World Championship debut by winning the [[2026 in PDC#Australian Darts Association (ADA) Tour|ADA Tour]].<ref>{{cite web |last=Simpson |first=Will |date=14 September 2026 |title=Klinge tops ADA Tour to seal World Championship debut |url=https://www.pdc.tv/news/2026/september/14/klinge-tops-ada-tour-to-seal-world-championship-debut/ |website=Professional Darts Corporation |access-date=10 December 2026}}</ref>
 
-Macau and Turkey were represented for the first time after Kam Weng Cheng and [[Kaya Baysal]] earned their places in the tournament.<ref name="AsianCH">{{cite web |last=Simpson |first=Will |date=15 September 2026 |title=Nebrida wins maiden Asian Championship as Chen makes history |url=https://www.pdc.tv/news/2026/september/15/nebrida-wins-maiden-asian-championship-as-chen-makes-history/ |website=Professional Darts Corporation |access-date=7 October 2026}}</ref><ref>{{cite web |last=Mirza |first=Raz |date=9 December 2026 |title=Kaya Baysal says Luke Littler is 'entitled to his opinion' after world No 1 questioned teens' decision to represent Turkey |url=https://www.skysports.com/darts/news/13621499/kaya-baysal-says-luke-littler-is-entitled-to-his-opinion-after-deciding-to-represent-turkey-at-the-world-darts-championship |website=Sky Sports |access-date=10 December 2026}}</ref> José Marques became the second Portuguese player to qualify for the tournament, after [[José de Sousa]].<ref name="SkyDraw">{{cite web |date=30 November 2026 |title=World Darts Championship: Luke Littler faces Christian Kist in first round as Alexandra Palace showpiece draw revealed |url=https://www.skysports.com/darts/news/13618311/world-darts-championship-luke-littler-faces-christian-kist-in-first-round-as-alexandra-palace-showpiece-draw-revealed |website=Sky Sports |access-date=10 December 2026}}</ref> The final four qualifiers were determined at the [[List of players with a 2026 PDC Tour Card|PDC Tour Card Holder]] Qualifier: [[Ricky Evans (darts player)|Ricky Evans]], [[Jeffrey de Zwaan]], [[Rusty-Jake Rodriguez]] and debutant Greg Ritchie.<ref name="TCHQ"/>
+Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] and [[Kaya Baysal]] earned their places in the tournament.<ref name="AsianCH">{{cite web |last=Simpson |first=Will |date=15 September 2026 |title=Nebrida wins maiden Asian Championship as Chen makes history |url=https://www.pdc.tv/news/2026/september/15/nebrida-wins-maiden-asian-championship-as-chen-makes-history/ |website=Professional Darts Corporation |access-date=7 October 2026}}</ref><ref>{{cite web |last=Mirza |first=Raz |date=9 December 2026 |title=Kaya Baysal says Luke Littler is 'entitled to his opinion' after world No 1 questioned teens' decision to represent Turkey |url=https://www.skysports.com/darts/news/13621499/kaya-baysal-says-luke-littler-is-entitled-to-his-opinion-after-deciding-to-represent-turkey-at-the-world-darts-championship |website=Sky Sports |access-date=10 December 2026}}</ref> José Marques became the second Portuguese player to qualify for the tournament, after [[José de Sousa]].<ref name="SkyDraw">{{cite web |date=30 November 2026 |title=World Darts Championship: Luke Littler faces Christian Kist in first round as Alexandra Palace showpiece draw revealed |url=https://www.skysports.com/darts/news/13618311/world-darts-championship-luke-littler-faces-christian-kist-in-first-round-as-alexandra-palace-showpiece-draw-revealed |website=Sky Sports |access-date=10 December 2026}}</ref> The final four qualifiers were determined at the [[List of players with a 2026 PDC Tour Card|PDC Tour Card Holder]] Qualifier: [[Ricky Evans (darts player)|Ricky Evans]], [[Jeffrey de Zwaan]], [[Rusty-Jake Rodriguez]] and debutant Greg Ritchie.<ref name="TCHQ"/>
 
 {| class="wikitable sortable" style="font-size: 90%"
 |+class=nowrap| List of international qualifiers for the 2027 PDC World Darts Championship<ref name="PDCField"/><ref name="TCHQ">{{cite web |last=Gorton |first=Josh |date=30 November 2026 |title=Evans headlines Tour Card Holder Qualifiers for World Darts Championship |url=https://www.pdc.tv/news/2026/november/30/Evans-headlines-tour-card-holder-qualifiers-world-darts-championship/ |website=Professional Darts Corporation |access-date=10 December 2026}}</ref>
@@ -145,7 +145,7 @@ Macau and Turkey were represented for the first time after Kam Weng Cheng and [[
 |-
 | rowspan=2|[[2026 in PDC#Asian Championship|PDC Asian Championship]] || rowspan=2|{{Date table sorting|14 Sep|format=hide}}14 September || Winner || {{flagathlete|[[Paolo Nebrida]]|PHL}}
 |-
-| Runner-up || {{flagathlete|Kam Weng Cheng|MAC}}
+| Runner-up || {{flagathlete|[[Kam Weng Cheng]]|MAC}}
 |-
 | rowspan=5|[[2026 in PDC#Asian Tour|PDC Asian Tour]] || rowspan=5|{{Date table sorting|13 Sep|format=hide}}24 January – 13 September || First place || {{flagathlete|Ryuta Arihara|JPN}}
 |-
@@ -234,7 +234,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Josh Rock]]|NIR}}'''
 # '''{{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}}'''
 # '''{{flagathlete|[[Danny Noppert]]|NED}}'''
-# '''{{flagathlete|[[Chris Dobey]]|ENG}}'''
+# {{flagathlete|[[Chris Dobey]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Kevin Doets]]|NED}}'''
 # '''{{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}}'''
 # '''{{flagathlete|[[Luke Woodhouse]]|ENG}}'''
@@ -309,7 +309,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Kaya Baysal]]|TUR}} ''(first round)''
 * '''{{flagathlete|András Borbély|HUN}}'''
 * '''{{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}}'''
-* '''{{flagathlete|Kam Weng Cheng|MAC}}'''
+* {{flagathlete|[[Kam Weng Cheng]]|MAC}} ''(first round)''
 * '''{{flagathlete|Derek Coulson|WAL}}'''
 * '''{{flagathlete|[[Cam Crabtree]]|ENG}}'''
 *{{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
@@ -328,7 +328,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|Fred Krueger|USA}}'''
 * '''{{flagathlete|[[Nitin Kumar]]|IND}}'''
 * '''{{flagathlete|[[Daniel Larsson (darts player)|Daniel Larsson]]|SWE}}'''
-* '''{{flagathlete|[[Lok Yin Lee]]|HKG}}'''
+* {{flagathlete|[[Lok Yin Lee]]|HKG}} ''(first round)''
 * '''{{flagathlete|[[Man Lok Leung]]|HKG}}'''
 * '''{{flagathlete|José Marques|POR}}'''
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
@@ -350,7 +350,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|Rudie van Staden|RSA}}'''
 * '''{{flagathlete|Leon Weber|GER}}'''
 * '''{{flagathlete|Lihao Wen|CHN}}'''
-* '''{{flagathlete|Carl Wilson|ENG}}'''
+* {{flagathlete|Carl Wilson|ENG}} ''(first round)''
 * {{flagathlete|[[Jeffrey de Zwaan]]|NED}} ''(first round)''
 {{col-end}}
 
@@ -444,13 +444,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''13''' || rowspan="4" | 1 || [[Ian White (darts player)|Ian White]] ||  || Kam Weng Cheng ||  ||  ||  ||  ||
+| '''13''' || rowspan="4" | 1 || '''[[Ian White (darts player)|Ian White]]''' 96.39 || {{dart score|3|0}} || [[Kam Weng Cheng]] 85.97 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''14''' || [[Connor Scutt]] ||  || Carl Wilson ||  ||  ||  ||  ||
+| '''14''' || '''[[Connor Scutt]]''' 100.10 || {{dart score|3|1}} || Carl Wilson 80.76 || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
 |-
-| '''15''' || [[Andrew Gilding]] ||  || [[Lok Yin Lee]] ||  ||  ||  ||  ||
+| '''15''' || '''[[Andrew Gilding]]''' 96.58 || {{dart score|3|0}} || [[Lok Yin Lee]] 84.91 || {{dart score|3|1}} || {{dart score|3|2}} ||  {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''16''' || [[Chris Dobey]] ||  || [[Cor Dekker]] ||  ||  ||  ||  ||
+| '''16''' || [[Chris Dobey]] 96.58|| {{dart score|2|3}} || '''[[Cor Dekker]]''' 91.98 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|2|4}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1274,17 +1274,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team08 = {{PDCFlag|Jeffrey de Zwaan|avg=85.27}}
 | RD1-score08= 0
 | RD1-seed09 = 16
-| RD1-team09 = {{PDCFlag|Chris Dobey|avg=}}
-| RD1-score09=
+| RD1-team09 = {{PDCFlag|Chris Dobey|avg=96.58}}
+| RD1-score09= 2
 | RD1-seed10 = Q
-| RD1-team10 = {{PDCFlag|Cor Dekker|avg=}}
-| RD1-score10=
+| RD1-team10 = {{PDCFlag|Cor Dekker|avg=91.98}}
+| RD1-score10= 3
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Ian White|avg=}}
-| RD1-score11=
+| RD1-team11 = {{PDCFlag|Ian White|avg=96.39}}
+| RD1-score11= 3
 | RD1-seed12 = Q
-| RD1-team12 = {{PDCFlag|Kam Weng Cheng|avg=}}
-| RD1-score12=
+| RD1-team12 = {{PDCFlag|Kam Weng Cheng|avg=85.97}}
+| RD1-score12= 0
 | RD1-seed13 = 17
 | RD1-team13 = {{PDCFlag|Kevin Doets|avg=}}
 | RD1-score13=
@@ -1292,11 +1292,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|txt=Dawid Herberg|flag=POL|avg=}}
 | RD1-score14=
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Connor Scutt|avg=}}
-| RD1-score15=
+| RD1-team15 = {{PDCFlag|Connor Scutt|avg=100.10}}
+| RD1-score15= 3
 | RD1-seed16 = Q
-| RD1-team16 = {{PDCFlag|Carl Wilson|avg=}}
-| RD1-score16=
+| RD1-team16 = {{PDCFlag|Carl Wilson|avg=80.76}}
+| RD1-score16= 1
 
 | RD2-seed01 = 1
 | RD2-team01 = {{PDCFlag|Luke Littler|avg=}}
@@ -1310,17 +1310,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed04 = &nbsp;
 | RD2-team04 = {{PDCFlag|Scott Williams|avg=}}
 | RD2-score04=
-| RD2-seed05 =
-| RD2-team05 = {{PDCFlag||avg=}}
+| RD2-seed05 = Q
+| RD2-team05 = {{PDCFlag|Cor Dekker|avg=}}
 | RD2-score05=
-| RD2-seed06 =
-| RD2-team06 = {{PDCFlag||avg=}}
+| RD2-seed06 = &nbsp;
+| RD2-team06 = {{PDCFlag|Ian White|avg=}}
 | RD2-score06=
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}
 | RD2-score07=
-| RD2-seed08 =
-| RD2-team08 = {{PDCFlag|flag=ENG|avg=}}
+| RD2-seed08 = &nbsp;
+| RD2-team08 = {{PDCFlag|Connor Scutt|avg=}}
 | RD2-score08=
 
 | RD3-seed01 =
@@ -1576,11 +1576,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team04 = {{PDCFlag|[[Archie Self]]|avg=}}
 | RD1-score04=
 | RD1-seed05 = 28
-| RD1-team05 = {{PDCFlag|Andrew Gilding|avg=}}
-| RD1-score05=
+| RD1-team05 = {{PDCFlag|Andrew Gilding|avg=96.58}}
+| RD1-score05= 3
 | RD1-seed06 = Q
-| RD1-team06 = {{PDCFlag|Lok Yin Lee|avg=}}
-| RD1-score06=
+| RD1-team06 = {{PDCFlag|Lok Yin Lee|avg=84.91}}
+| RD1-score06= 0
 | RD1-seed07 = &nbsp;
 | RD1-team07 = {{PDCFlag|Kim Huybrechts|avg=}}
 | RD1-score07=
@@ -1618,8 +1618,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed02 =
 | RD2-team02 = {{PDCFlag||avg=}}
 | RD2-score02=
-| RD2-seed03 =
-| RD2-team03 = {{PDCFlag||avg=}}
+| RD2-seed03 = 28
+| RD2-team03 = {{PDCFlag|Andrew Gilding|avg=}}
 | RD2-score03=
 | RD2-seed04 =
 | RD2-team04 = {{PDCFlag||avg=}}
@@ -2092,9 +2092,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Luke Littler]]
-| style="text-align:center" |1
+| rowspan=2 style="text-align:center" |1
 |102.10
 |[[Christian Kist]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
+|[[Connor Scutt]]
+|100.10
+|Carl Wilson
 | style="background:#CCFFCC;" |'''Won'''
 |}
 
@@ -2112,7 +2117,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 6 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 9 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 2 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2166,7 +2171,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|New Zealand}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Norway}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Norway}} || 1 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Portugal}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2177,7 +2182,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 12 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 16 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
