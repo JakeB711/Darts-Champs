@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-14T21:28:32Z",
+ "fetched_at": "2026-12-14T22:11:18Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391532794,
+ "revid": 1391538424,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1506,7 +1506,7 @@
      "wiki": "Ross Smith (darts player)",
      "country": "ENG",
      "seed": 7,
-     "avg": null,
+     "avg": 99.47,
      "bold": false
     },
     {
@@ -1514,13 +1514,13 @@
      "wiki": "Rusty-Jake Rodriguez",
      "country": "AUT",
      "seed": null,
-     "avg": null,
+     "avg": 90.57,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -2734,7 +2734,14 @@
    "round": "R2",
    "index": 20,
    "p": [
-    null,
+    {
+     "name": "Ross Smith",
+     "wiki": "Ross Smith (darts player)",
+     "country": "ENG",
+     "seed": 7,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [

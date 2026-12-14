@@ -300,7 +300,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Adam Gawlas]]|CZE}}'''
 # '''{{flagathlete|[[Alexander Merkx]]|NED}}'''
 # '''{{flagathlete|[[Owen Bates]]|ENG}}'''
-# {{flagathlete|[[Jurjen van der Velde]]|NED}} ''(first round)''
+# {{PDCFlag|Jurjen van der Velde}} ''(first round)''
 # '''{{flagathlete|[[Henry Coates]]|ENG}}'''
 {{col-3}}
 '''International qualifiers'''
@@ -1776,11 +1776,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | boldwinner = high
 
 | RD1-seed01 = 7
-| RD1-team01 = {{PDCFlag|Ross Smith|avg=}}
-| RD1-score01=
+| RD1-team01 = {{PDCFlag|Ross Smith|avg=99.47}}
+| RD1-score01= 3
 | RD1-seed02 = Q
-| RD1-team02 = {{PDCFlag|Rusty-Jake Rodriguez|avg=}}
-| RD1-score02=
+| RD1-team02 = {{PDCFlag|Rusty-Jake Rodriguez|avg=90.57}}
+| RD1-score02= 1
 | RD1-seed03 = &nbsp;
 | RD1-team03 = {{PDCFlag|Rob Owen|avg=}}
 | RD1-score03=
@@ -1824,8 +1824,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team16 = {{PDCFlag|Gemma Hayter|avg=}}
 | RD1-score16=
 
-| RD2-seed01 =
-| RD2-team01 = {{PDCFlag||avg=}}
+| RD2-seed01 = 7
+| RD2-team01 = {{PDCFlag|Ross Smith|avg=}}
 | RD2-score01=
 | RD2-seed02 =
 | RD2-team02 = {{PDCFlag||avg=}}
