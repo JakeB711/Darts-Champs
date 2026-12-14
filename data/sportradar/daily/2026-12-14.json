@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-14",
+ "fetched_at": "2026-12-14T12:00:24Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222476",
+   "start_time": "2026-12-14T19:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:53501",
+     "name": "Huybrechts, Kim",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:39340",
+     "name": "Muramatsu, Haruki",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222386",
+   "start_time": "2026-12-14T20:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:245555",
+     "name": "Cross, Rob",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:616764",
+     "name": "Coulson, Derek",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222494",
+   "start_time": "2026-12-14T21:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:68642",
+     "name": "Smith, Ross",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:348040",
+     "name": "Rodriguez, Rusty-Jake",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222500",
+   "start_time": "2026-12-14T22:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:35936",
+     "name": "Smith, Michael",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1272928",
+     "name": "Klinge, Brody",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}
