@@ -528,6 +528,78 @@
    "start": "2026-12-15T22:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
+  },
+  "id1900061677222484": {
+   "p": [
+    "Bialecki, Sebastian",
+    "Perez, Christian"
+   ],
+   "start": "2026-12-16T12:45:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222496": {
+   "p": [
+    "Owen, Rob",
+    "Cameron, David"
+   ],
+   "start": "2026-12-16T13:45:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222432": {
+   "p": [
+    "Doets, Kevin",
+    "Herberg, Dawid"
+   ],
+   "start": "2026-12-16T14:45:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222390": {
+   "p": [
+    "Rock, Josh",
+    "Gawlas, Adam"
+   ],
+   "start": "2026-12-16T15:45:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222472": {
+   "p": [
+    "Sedlacek, Karel",
+    "Munyua, David"
+   ],
+   "start": "2026-12-16T19:15:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222450": {
+   "p": [
+    "van Barneveld, Raymond",
+    "Hayter, Gemma"
+   ],
+   "start": "2026-12-16T20:15:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222382": {
+   "p": [
+    "Humphries, Luke",
+    "Bates, Owen"
+   ],
+   "start": "2026-12-16T21:15:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222456": {
+   "p": [
+    "Springer, Niko",
+    "Bissell, Tom"
+   ],
+   "start": "2026-12-16T22:15:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
   }
  }
 }
