@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-14T20:45:22Z",
+ "fetched_at": "2026-12-14T21:06:53Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391526560,
+ "revid": 1391529295,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -638,7 +638,7 @@
      "wiki": "Rob Cross",
      "country": "ENG",
      "seed": 24,
-     "avg": null,
+     "avg": 97.11,
      "bold": false
     },
     {
@@ -646,13 +646,13 @@
      "wiki": "",
      "country": "WAL",
      "seed": null,
-     "avg": null,
+     "avg": 89.81,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -662,6 +662,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-14",
@@ -2508,7 +2512,14 @@
    "round": "R2",
    "index": 7,
    "p": [
-    null,
+    {
+     "name": "Rob Cross",
+     "wiki": "Rob Cross",
+     "country": "ENG",
+     "seed": 24,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
