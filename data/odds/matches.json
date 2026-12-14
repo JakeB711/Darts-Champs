@@ -430,17 +430,13 @@
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
-    "bet365": [
-     1.16,
-     5.0
-    ],
     "betfair-ex": [
-     1.21,
-     5.6
+     1.23,
+     5.2
     ],
     "betfred": [
-     1.167,
-     5.0
+     1.182,
+     4.6
     ],
     "paddypower": [
      1.17,
@@ -451,7 +447,7 @@
      5.0
     ]
    },
-   "fetched": "2026-12-14T18:15:49Z"
+   "fetched": "2026-12-14T19:09:25Z"
   },
   "id1900061677222386": {
    "p": [
