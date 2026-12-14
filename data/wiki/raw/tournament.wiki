@@ -2094,7 +2094,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
-| rowspan="4" |1
+| rowspan=4 style="text-align:center" |1
 |105.98
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
@@ -2129,7 +2129,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 10 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 12 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 3 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2194,7 +2194,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 22 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 24 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
