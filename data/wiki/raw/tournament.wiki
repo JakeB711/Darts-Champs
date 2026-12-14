@@ -491,7 +491,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''21''' || rowspan="4" | 1 || [[Kim Huybrechts]] ||  || [[Haruki Muramatsu]] ||  ||  ||  ||  ||
+| '''21''' || rowspan="4" | 1 || [[Kim Huybrechts]] ||  || [[Haruki Muramatsu]] || {{dart score|2|3}} ||  ||  ||  ||
 |-
 | '''22''' || [[Rob Cross]] ||  || Derek Coulson ||  ||  ||  ||  ||
 |-
