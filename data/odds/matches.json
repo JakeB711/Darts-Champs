@@ -426,9 +426,9 @@
     "Huybrechts, Kim",
     "Muramatsu, Haruki"
    ],
-   "start": "2026-12-14T19:15:00.000Z",
+   "start": "2026-12-14T19:20:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "betfair-ex": [
      1.23,
@@ -454,7 +454,7 @@
     "Cross, Rob",
     "Coulson, Derek"
    ],
-   "start": "2026-12-14T20:15:00.000Z",
+   "start": "2026-12-14T20:10:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -482,13 +482,13 @@
     "Smith, Ross",
     "Rodriguez, Rusty-Jake"
    ],
-   "start": "2026-12-14T21:15:00.000Z",
+   "start": "2026-12-14T21:10:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
     "betfair-ex": [
-     1.1,
-     10.5
+     1.09,
+     11.5
     ],
     "betfred": [
      1.083,
@@ -503,14 +503,14 @@
      10.0
     ]
    },
-   "fetched": "2026-12-14T19:41:21Z"
+   "fetched": "2026-12-14T20:34:52Z"
   },
   "id1900061677222500": {
    "p": [
     "Smith, Michael",
     "Klinge, Brody"
    ],
-   "start": "2026-12-14T22:15:00.000Z",
+   "start": "2026-12-14T22:10:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
