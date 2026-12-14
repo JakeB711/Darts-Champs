@@ -55,9 +55,5 @@
   "2026-12-14T19:41:22Z",
   "2026-12-14T20:13:31Z"
  ],
- "fixtures_fetched": "2026-12-14T17:32:33Z",
- "last_error": {
-  "at": "2026-12-14T20:13:31Z",
-  "message": "odds: OddsPapi answered 403 for odds: {\"error\":{\"message\":\"No bookmakers with live access found.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Fixture you have requested is live. Please check your account settings and ensure you have access to at least one bookmaker with live odds.\"}}"
- }
+ "fixtures_fetched": "2026-12-14T17:32:33Z"
 }
