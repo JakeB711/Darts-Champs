@@ -321,7 +321,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}}'''
 * '''{{flagathlete|Dawid Herberg|POL}}'''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
-* '''{{flagathlete|Brody Klinge|AUS}}'''
+* {{flagathlete|Brody Klinge|AUS}} ''(first round)''
 * '''{{flagathlete|[[Daniel Klose]]|GER}}'''
 * '''{{flagathlete|Stef Kosters|NED}}'''
 * '''{{flagathlete|[[Paul Krohne]]|GER}}'''
@@ -340,7 +340,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Vicky Pruim]]|SWE}} ''(first round)''
 * {{flagathlete|Greg Ritchie|SCO}} ''(first round)''
 * '''{{flagathlete|[[Ben Robb]]|NZL}}'''
-* '''{{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}}'''
+* {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * '''{{flagathlete|[[Motomu Sakai]]|JPN}}'''
 * '''{{flagathlete|Jesús Salate|ARG}}'''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
@@ -495,9 +495,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''22''' || '''[[Rob Cross]]''' 97.11 || {{dart score|3|0}} || Derek Coulson 89.81 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''23''' || [[Ross Smith (darts player)|Ross Smith]] ||  || [[Rusty-Jake Rodriguez]] || {{dart score|3|1}} ||  ||  ||  ||
+| '''23''' || '''[[Ross Smith (darts player)|Ross Smith]]''' 99.47 || {{dart score|3|1}} || [[Rusty-Jake Rodriguez]] 90.57 || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
 |-
-| '''24''' || [[Michael Smith (darts player)|Michael Smith]] ||  || Brody Klinge ||  ||  ||  ||  ||
+| '''24''' || '''[[Michael Smith (darts player)|Michael Smith]]''' 105.98 || {{dart score|3|0}} || Brody Klinge 89.30 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -1714,11 +1714,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|Jurjen van der Velde|avg=77.89}}
 | RD1-score14= 0
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Michael Smith|avg=}}
-| RD1-score15=
+| RD1-team15 = {{PDCFlag|Michael Smith|avg=105.98}}
+| RD1-score15= 3
 | RD1-seed16 = Q
-| RD1-team16 = {{PDCFlag|Brody Klinge|avg=}}
-| RD1-score16=
+| RD1-team16 = {{PDCFlag|Brody Klinge|avg=89.30}}
+| RD1-score16= 0
 
 | RD2-seed01 = 2
 | RD2-team01 = {{PDCFlag|Gian van Veen|avg=}}
@@ -1742,7 +1742,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team07 = {{PDCFlag|Gary Anderson|avg=}}
 | RD2-score07=
 | RD2-seed08 =
-| RD2-team08 = {{PDCFlag||avg=}}
+| RD2-team08 = {{PDCFlag|Michael Smith|avg=}}
 | RD2-score08=
 
 | RD3-seed01 =
@@ -2093,8 +2093,13 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Opponent
 ! Result
 |-
+|[[Michael Smith (darts player)|Michael Smith]]
+| rowspan="4" |1
+|105.98
+|Brody Klinge
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Luke Littler]]
-| rowspan=3 style="text-align:center" |1
 |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''

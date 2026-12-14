@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-14T22:11:18Z",
+ "fetched_at": "2026-12-14T22:53:57Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391538424,
+ "revid": 1391544103,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1475,7 +1475,7 @@
      "wiki": "Michael Smith (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 105.98,
      "bold": false
     },
     {
@@ -1483,15 +1483,28 @@
      "wiki": "",
      "country": "AUS",
      "seed": null,
-     "avg": null,
+     "avg": 89.3,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-14",
    "time": "19:00",
    "match_no": 24
@@ -1523,6 +1536,18 @@
     1
    ],
    "sets": [
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
     [
      3,
      1
@@ -2721,7 +2746,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Michael Smith",
+     "wiki": "Michael Smith (darts player)",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
