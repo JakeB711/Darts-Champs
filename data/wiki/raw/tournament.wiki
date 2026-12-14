@@ -495,7 +495,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''22''' || '''[[Rob Cross]]''' 97.11 || {{dart score|3|0}} || Derek Coulson 89.81 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''23''' || [[Ross Smith (darts player)|Ross Smith]] ||  || [[Rusty-Jake Rodriguez]] ||  ||  ||  ||  ||
+| '''23''' || [[Ross Smith (darts player)|Ross Smith]] ||  || [[Rusty-Jake Rodriguez]] || {{dart score|3|1}} ||  ||  ||  ||
 |-
 | '''24''' || [[Michael Smith (darts player)|Michael Smith]] ||  || Brody Klinge ||  ||  ||  ||  ||
 |}
