@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   ={{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]}} 
+|high_checkout   ={{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]}} 
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 }}
@@ -543,7 +543,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''30''' || [[James Hurrell]] 90.50 || {{dart score|2|3}} || '''[[Charlie Manby]]''' 90.69 || {{dart score|0|3}} || {{dart score|3|1}} ||  {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|5|6}}
 |-
-| '''31''' || [[Jonny Clayton]] ||  || Joe Hunt || {{dart score|2|3}} || {{dart score|2|3}} ||  ||  ||
+| '''31''' || [[Jonny Clayton]] ||  || Joe Hunt || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} ||
 |-
 | '''32''' || [[Damon Heta]] ||  || Anton Ostlund ||  ||  ||  ||  ||
 |}
