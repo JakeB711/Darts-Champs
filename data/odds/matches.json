@@ -700,7 +700,7 @@
    ],
    "start": "2026-12-15T20:20:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      2.0,
@@ -730,9 +730,9 @@
     "Clayton, Jonny",
     "Hunt, Joe"
    ],
-   "start": "2026-12-15T21:20:00.000Z",
+   "start": "2026-12-15T21:40:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.25,
@@ -762,9 +762,9 @@
     "Heta, Damon",
     "Ostlund, Anton"
    ],
-   "start": "2026-12-15T22:20:00.000Z",
+   "start": "2026-12-15T22:40:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.16,
