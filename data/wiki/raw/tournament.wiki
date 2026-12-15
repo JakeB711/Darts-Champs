@@ -539,7 +539,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''29''' || rowspan="4" | 1 || [[Cristo Reyes]] ||  || [[Archie Self]] || {{dart score|2|3}} || {{dart score|3|2}} ||  ||  ||
+| '''29''' || rowspan="4" | 1 || [[Cristo Reyes]] ||  || [[Archie Self]] || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} ||  ||
 |-
 | '''30''' || [[James Hurrell]] ||  || [[Charlie Manby]] ||  ||  ||  ||  ||
 |-
