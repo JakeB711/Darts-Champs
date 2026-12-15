@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T15:55:53Z",
+ "fetched_at": "2026-12-15T16:38:45Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391694462,
+ "revid": 1391701911,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1994,7 +1994,7 @@
      "wiki": "Ryan Searle (darts player)",
      "country": "ENG",
      "seed": 14,
-     "avg": null,
+     "avg": 95.96,
      "bold": false
     },
     {
@@ -2002,15 +2002,36 @@
      "wiki": "Tom Sykes (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 100.3,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     6,
+     5
+    ]
+   ],
    "date": "2026-12-15",
    "time": "12:30",
    "match_no": 28
@@ -2942,7 +2963,14 @@
    "round": "R2",
    "index": 26,
    "p": [
-    null,
+    {
+     "name": "Ryan Searle",
+     "wiki": "Ryan Searle (darts player)",
+     "country": "ENG",
+     "seed": 14,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [

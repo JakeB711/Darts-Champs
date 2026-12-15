@@ -272,7 +272,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|Tom Bissell|ENG}}'''
 # '''{{flagathlete|[[Mickey Mansell]]|IRL}}'''
 # '''{{flagathlete|[[Brendan Dolan]]|IRL}}'''
-# '''{{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}}'''
+# {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
@@ -524,7 +524,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 | '''27''' || '''[[Alan Soutar]]''' 96.69 || {{dart score|3|0}} || [[Alexander Merkx]] 89.03 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 
 |-
-| '''28''' || [[Ryan Searle (darts player)|Ryan Searle]] ||  || [[Tom Sykes (darts player)|Tom Sykes]] ||  ||  ||  ||  ||
+| '''28''' || '''[[Ryan Searle (darts player)|Ryan Searle]]''' 95.96 || {{dart score|3|2}} || [[Tom Sykes (darts player)|Tom Sykes]] 100.30 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|6|5}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1908,11 +1908,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team08 = {{PDCFlag|Ryuta Arihara|avg=}}
 | RD1-score08=
 | RD1-seed09 = 14
-| RD1-team09 = {{PDCFlag|Ryan Searle|avg=}}
-| RD1-score09=
+| RD1-team09 = {{PDCFlag|Ryan Searle|avg=95.96}}
+| RD1-score09= 3
 | RD1-seed10 = &nbsp;
-| RD1-team10 = {{PDCFlag|Tom Sykes|avg=}}
-| RD1-score10=
+| RD1-team10 = {{PDCFlag|Tom Sykes|avg=100.30}}
+| RD1-score10= 2
 | RD1-seed11 = &nbsp;
 | RD1-team11 = {{PDCFlag|Mickey Mansell|flag=IRL|avg=}}
 | RD1-score11=
@@ -1935,7 +1935,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed01 =
 | RD2-team01 = {{PDCFlag||avg=}}
 | RD2-score01=
-| RD2-seed02 =
+| RD2-seed02 = &nbsp;
 | RD2-team02 = {{PDCFlag|Alan Soutar|avg=}}
 | RD2-score02=
 | RD2-seed03 =
@@ -1944,8 +1944,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed04 =
 | RD2-team04 = {{PDCFlag||avg=}}
 | RD2-score04=
-| RD2-seed05 =
-| RD2-team05 = {{PDCFlag|flag=ENG|avg=}}
+| RD2-seed05 = 14
+| RD2-team05 = {{PDCFlag|Ryan Searle|avg=}}
 | RD2-score05=
 | RD2-seed06 =
 | RD2-team06 = {{PDCFlag||avg=}}
@@ -2097,7 +2097,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
-| rowspan=4 style="text-align:center" |1
+| rowspan=5 style="text-align:center" |1
 |105.98
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
@@ -2111,6 +2111,11 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |100.95
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
+|-
+|[[Tom Sykes (darts player)|Tom Sykes]]
+|100.30
+|[[Ryan Searle (darts player)|Ryan Searle]]
+| style="background:#FFccCC;" |''Lost''
 |-
 |[[Connor Scutt]]
 |100.10
@@ -2132,7 +2137,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 13 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 14 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 3 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2197,7 +2202,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 27 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 28 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
