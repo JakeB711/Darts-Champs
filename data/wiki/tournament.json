@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T21:07:48Z",
+ "fetched_at": "2026-12-15T21:39:51Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391747251,
+ "revid": 1391752544,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -868,7 +868,7 @@
      "wiki": "James Hurrell",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 90.5,
      "bold": false
     },
     {
@@ -876,13 +876,13 @@
      "wiki": "Charlie Manby",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 90.69,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
    "sets": [
     [
@@ -900,6 +900,10 @@
     [
      3,
      2
+    ],
+    [
+     5,
+     6
     ]
    ],
    "date": "2026-12-15",
@@ -2690,7 +2694,14 @@
    "index": 10,
    "p": [
     null,
-    null
+    {
+     "name": "Charlie Manby",
+     "wiki": "Charlie Manby",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

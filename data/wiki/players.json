@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T21:29:13Z",
+ "fetched_at": "2026-12-15T21:39:51Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5521,7 +5521,7 @@
   },
   "james-hurrell": {
    "wiki_title": "James Hurrell",
-   "revid": 1390985142,
+   "revid": 1391752417,
    "nickname": "\"Hillbilly\"",
    "birth_date": "1984-07-07",
    "birth_place": "Banbury, Oxfordshire, England",
@@ -5533,55 +5533,53 @@
     "years": [
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
-      "event": "Belgian Open",
+      "event": "World Championship",
+      "results": [
+       "WDF",
+       "2R",
+       "4R",
+       "1R"
+      ]
+     },
+     {
+      "event": "World Masters",
+      "results": [
+       "DNQ",
+       "DNQ",
+       "1R",
+       ""
+      ]
+     },
+     {
+      "event": "UK Open",
+      "results": [
+       "2R",
+       "2R",
+       "3R",
+       ""
+      ]
+     },
+     {
+      "event": "Players Championship Finals",
       "results": [
        "1R",
-       "1R",
-       "DNQ"
+       "3R",
+       "2R",
+       ""
       ]
      },
      {
-      "event": "German Grand Prix",
+      "event": "Season-end ranking",
       "results": [
-       "DNQ",
-       "DNQ",
-       "1R"
-      ]
-     },
-     {
-      "event": "Austrian Open",
-      "results": [
-       "DNQ",
-       "DNQ",
-       "1R"
-      ]
-     },
-     {
-      "event": "Baltic Sea Open",
-      "results": [
-       "DNQ",
-       "DNQ",
-       "1R"
-      ]
-     },
-     {
-      "event": "Hungarian Trophy",
-      "results": [
-       "DNQ",
-       "DNQ",
-       "2R"
-      ]
-     },
-     {
-      "event": "Flanders Trophy",
-      "results": [
-       "DNQ",
-       "DNQ",
-       "1R"
+       "79",
+       "48",
+       "",
+       ""
       ]
      }
     ]
