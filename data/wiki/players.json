@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T15:55:53Z",
+ "fetched_at": "2026-12-15T16:06:36Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -12616,7 +12616,7 @@
   },
   "alan-soutar": {
    "wiki_title": "Alan Soutar",
-   "revid": 1390985251,
+   "revid": 1391696277,
    "nickname": "\"Soots\"",
    "birth_date": "1978-01-10",
    "birth_place": "Dundee, Scotland",
@@ -12631,7 +12631,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -12642,7 +12643,8 @@
        "4R",
        "DNQ",
        "1R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -12653,7 +12655,8 @@
        "",
        "",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -12664,7 +12667,8 @@
        "4R",
        "3R",
        "5R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -12675,7 +12679,8 @@
        "",
        "",
        "",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -12686,7 +12691,8 @@
        "DNQ",
        "1R",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -12697,6 +12703,7 @@
        "45",
        "57",
        "53",
+       "",
        ""
       ]
      }
@@ -12707,7 +12714,7 @@
   },
   "alexander-merkx": {
    "wiki_title": "Alexander Merkx",
-   "revid": 1390985724,
+   "revid": 1391696515,
    "nickname": "\"Alexander the Great\"",
    "birth_date": "1994-03-20",
    "birth_place": "Dommelen, North Brabant, Netherlands",
@@ -12718,28 +12725,48 @@
    "timeline": {
     "years": [
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
       "event": "World Championship",
       "results": [
        "2R",
-       "DNQ"
+       "DNQ",
+       "1R"
+      ]
+     },
+     {
+      "event": "World Masters",
+      "results": [
+       "DNQ",
+       "Prel.",
+       ""
       ]
      },
      {
       "event": "UK Open",
       "results": [
        "2R",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
       "event": "Players Championship Finals",
       "results": [
        "DNQ",
-       "1R"
+       "1R",
+       ""
+      ]
+     },
+     {
+      "event": "Season-end ranking (PDC)",
+      "results": [
+       "162",
+       "",
+       ""
       ]
      }
     ]
