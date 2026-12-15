@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T23:26:45Z",
+ "fetched_at": "2026-12-15T23:48:03Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391770701,
+ "revid": 1391773411,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2426,7 +2426,7 @@
      "wiki": "Damon Heta",
      "country": "AUS",
      "seed": 22,
-     "avg": null,
+     "avg": 92.09,
      "bold": false
     },
     {
@@ -2434,13 +2434,13 @@
      "wiki": "",
      "country": "SWE",
      "seed": null,
-     "avg": null,
+     "avg": 86.92,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -3151,7 +3151,14 @@
    "round": "R2",
    "index": 31,
    "p": [
-    null,
+    {
+     "name": "Damon Heta",
+     "wiki": "Damon Heta",
+     "country": "AUS",
+     "seed": 22,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
