@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T14:19:32Z",
+ "fetched_at": "2026-12-15T14:30:11Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391681348,
+ "revid": 1391683506,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1307,7 +1307,7 @@
      "wiki": "Daryl Gurney",
      "country": "NIR",
      "seed": 31,
-     "avg": null,
+     "avg": 88.41,
      "bold": false
     },
     {
@@ -1315,13 +1315,13 @@
      "wiki": "",
      "country": "HUN",
      "seed": null,
-     "avg": null,
+     "avg": 82.9,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -1331,6 +1331,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-15",
@@ -2736,7 +2740,14 @@
    "round": "R2",
    "index": 17,
    "p": [
-    null,
+    {
+     "name": "Daryl Gurney",
+     "wiki": "Daryl Gurney",
+     "country": "NIR",
+     "seed": 31,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [

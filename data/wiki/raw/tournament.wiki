@@ -307,7 +307,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|Ryuta Arihara|JPN}}'''
 * '''{{flagathlete|[[Lisa Ashton]]|ENG}}'''
 * {{flagathlete|[[Kaya Baysal]]|TUR}} ''(first round)''
-* '''{{flagathlete|András Borbély|HUN}}'''
+* {{flagathlete|András Borbély|HUN}} ''(first round)''
 * '''{{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}}'''
 * {{flagathlete|[[Kam Weng Cheng]]|MAC}} ''(first round)''
 * {{flagathlete|Derek Coulson|WAL}} ''(first round)''
@@ -518,7 +518,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''25''' || rowspan="4" | 1 || '''[[Justin Hood (darts player)|Justin Hood]]''' 93.60 || {{dart score|3|1}} || [[Daniel Larsson (darts player)|Daniel Larsson]] 86.80 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''26''' || [[Daryl Gurney]] ||  || András Borbély || {{dart score|3|0}} || {{dart score|3|2}} ||  ||  ||
+| '''26''' || '''[[Daryl Gurney]]''' 88.41 || {{dart score|3|0}} || András Borbély 82.90 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
 | '''27''' || [[Alan Soutar]] ||  || [[Alexander Merkx]] ||  ||  ||  ||  ||
 |-
@@ -1685,11 +1685,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team04 = {{PDCFlag|Henry Coates|avg=}}
 | RD1-score04=
 | RD1-seed05 = 31
-| RD1-team05 = {{PDCFlag|Daryl Gurney|avg=}}
-| RD1-score05=
+| RD1-team05 = {{PDCFlag|Daryl Gurney|avg=88.41}}
+| RD1-score05= 3
 | RD1-seed06 = Q
-| RD1-team06 = {{PDCFlag|Andras Borbely|avg=}}
-| RD1-score06=
+| RD1-team06 = {{PDCFlag|Andras Borbely|avg=82.90}}
+| RD1-score06= 0
 | RD1-seed07 = &nbsp;
 | RD1-team07 = {{PDCFlag|Mensur Suljovic|avg=}}
 | RD1-score07=
@@ -1727,8 +1727,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed02 =
 | RD2-team02 = {{PDCFlag||avg=}}
 | RD2-score02=
-| RD2-seed03 =
-| RD2-team03 = {{PDCFlag||avg=}}
+| RD2-seed03 = 31
+| RD2-team03 = {{PDCFlag|Daryl Gurney|avg=}}
 | RD2-score03=
 | RD2-seed04 =
 | RD2-team04 = {{PDCFlag||avg=}}
@@ -2162,7 +2162,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Hong Kong}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Northern Ireland}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Philippines}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2195,7 +2195,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 25 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 26 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

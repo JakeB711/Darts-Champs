@@ -538,9 +538,9 @@
     "Hood, Justin",
     "Larsson, Daniel"
    ],
-   "start": "2026-12-15T12:45:00.000Z",
+   "start": "2026-12-15T12:50:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.2,
@@ -572,7 +572,7 @@
    ],
    "start": "2026-12-15T13:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.14,
@@ -602,7 +602,7 @@
     "Soutar, Alan",
     "Merkx, Alexander"
    ],
-   "start": "2026-12-15T14:45:00.000Z",
+   "start": "2026-12-15T14:40:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
