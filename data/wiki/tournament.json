@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T14:30:11Z",
+ "fetched_at": "2026-12-15T15:45:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391683506,
+ "revid": 1391694378,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1888,7 +1888,7 @@
      "wiki": "Alan Soutar",
      "country": "SCO",
      "seed": null,
-     "avg": null,
+     "avg": 96.69,
      "bold": false
     },
     {
@@ -1896,15 +1896,28 @@
      "wiki": "Alexander Merkx",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 89.03,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
    "date": "2026-12-15",
    "time": "12:30",
    "match_no": 27
@@ -2895,7 +2908,14 @@
    "index": 24,
    "p": [
     null,
-    null
+    {
+     "name": "Alan Soutar",
+     "wiki": "Alan Soutar",
+     "country": "SCO",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

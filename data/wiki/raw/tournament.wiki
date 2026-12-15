@@ -298,7 +298,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Lukas Wenig]]|GER}}'''
 # '''{{flagathlete|[[Jim Long (darts player)|Jim Long]]|CAN}}'''
 # '''{{flagathlete|[[Adam Gawlas]]|CZE}}'''
-# '''{{flagathlete|[[Alexander Merkx]]|NED}}'''
+# {{flagathlete|[[Alexander Merkx]]|NED}} ''(first round)''
 # '''{{flagathlete|[[Owen Bates]]|ENG}}'''
 # {{PDCFlag|Jurjen van der Velde}} ''(first round)''
 # '''{{flagathlete|[[Henry Coates]]|ENG}}'''
@@ -519,8 +519,10 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 | '''25''' || rowspan="4" | 1 || '''[[Justin Hood (darts player)|Justin Hood]]''' 93.60 || {{dart score|3|1}} || [[Daniel Larsson (darts player)|Daniel Larsson]] 86.80 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{n/a}}
 |-
 | '''26''' || '''[[Daryl Gurney]]''' 88.41 || {{dart score|3|0}} || András Borbély 82.90 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
+
 |-
-| '''27''' || [[Alan Soutar]] ||  || [[Alexander Merkx]] ||  ||  ||  ||  ||
+| '''27''' || '''[[Alan Soutar]]''' 96.69 || {{dart score|3|0}} || [[Alexander Merkx]] 89.03 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
+
 |-
 | '''28''' || [[Ryan Searle (darts player)|Ryan Searle]] ||  || [[Tom Sykes (darts player)|Tom Sykes]] ||  ||  ||  ||  ||
 |}
@@ -1889,11 +1891,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team02 = {{PDCFlag|Raymond Smith|avg=}}
 | RD1-score02=
 | RD1-seed03 = &nbsp;
-| RD1-team03 = {{PDCFlag|Alan Soutar|avg=}}
-| RD1-score03=
+| RD1-team03 = {{PDCFlag|Alan Soutar|avg=96.69}}
+| RD1-score03= 3
 | RD1-seed04 = &nbsp;
-| RD1-team04 = {{PDCFlag|Alexander Merkx|avg=}}
-| RD1-score04=
+| RD1-team04 = {{PDCFlag|Alexander Merkx|avg=89.03}}
+| RD1-score04= 0
 | RD1-seed05 = 30
 | RD1-team05 = {{PDCFlag|Niko Springer|avg=}}
 | RD1-score05=
@@ -1934,7 +1936,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team01 = {{PDCFlag||avg=}}
 | RD2-score01=
 | RD2-seed02 =
-| RD2-team02 = {{PDCFlag||avg=}}
+| RD2-team02 = {{PDCFlag|Alan Soutar|avg=}}
 | RD2-score02=
 | RD2-seed03 =
 | RD2-team03 = {{PDCFlag||avg=}}
