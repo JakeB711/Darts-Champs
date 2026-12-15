@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T13:25:59Z",
+ "fetched_at": "2026-12-15T13:36:50Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391672672,
+ "revid": 1391675669,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1400,7 +1400,7 @@
      "wiki": "Justin Hood (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 93.6,
      "bold": false
     },
     {
@@ -1408,13 +1408,13 @@
      "wiki": "Daniel Larsson (darts player)",
      "country": "SWE",
      "seed": null,
-     "avg": null,
+     "avg": 86.8,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -1424,6 +1424,14 @@
     [
      3,
      1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-15",

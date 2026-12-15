@@ -516,7 +516,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''25''' || rowspan="4" | 1 || [[Justin Hood (darts player)|Justin Hood]] ||  || [[Daniel Larsson (darts player)|Daniel Larsson]] || {{dart score|3|1}} || {{dart score|3|1}} ||  ||  ||
+| '''25''' || rowspan="4" | 1 || '''[[Justin Hood (darts player)|Justin Hood]]''' 93.60 || {{dart score|3|1}} || [[Daniel Larsson (darts player)|Daniel Larsson]] 86.80 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{n/a}}
 |-
 | '''26''' || [[Daryl Gurney]] ||  || András Borbély ||  ||  ||  ||  ||
 |-
