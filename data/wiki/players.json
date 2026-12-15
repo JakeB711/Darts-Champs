@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T20:03:06Z",
+ "fetched_at": "2026-12-15T20:13:48Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -6450,7 +6450,7 @@
   },
   "cristo-reyes": {
    "wiki_title": "Cristo Reyes",
-   "revid": 1390984759,
+   "revid": 1391736755,
    "nickname": "\"The Spartan\"",
    "birth_date": "1987-07-30",
    "birth_place": "San Cristóbal, Spain",
@@ -6466,7 +6466,8 @@
      "2018",
      "2019",
      "2020",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -6478,6 +6479,7 @@
        "1R",
        "3R",
        "2R",
+       "1R",
        "1R"
       ]
      },
@@ -6490,7 +6492,8 @@
        "1R",
        "6R",
        "3R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -6499,6 +6502,7 @@
        "DNQ",
        "DNQ",
        "2R",
+       "",
        "",
        "",
        "",
@@ -6514,6 +6518,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -6526,7 +6531,8 @@
        "2R",
        "DNQ",
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -6538,7 +6544,8 @@
        "2R",
        "1R",
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -6550,7 +6557,8 @@
        "2R",
        "1R",
        "DNP",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -6558,6 +6566,7 @@
       "results": [
        "DNQ",
        "2R",
+       "",
        "",
        "",
        "",
@@ -6570,7 +6579,7 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1391730021,
+   "revid": 1391736894,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",

@@ -262,7 +262,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 
 {{col-3}}
 '''Pro Tour Order of Merit'''
-# '''{{flagathlete|[[Cristo Reyes]]|ESP}}'''
+# {{flagathlete|[[Cristo Reyes]]|ESP}} ''(first round)''
 # '''{{flagathlete|[[Sebastian Białecki]]|POL}}'''
 # {{flagathlete|[[Kim Huybrechts]]|BEL}} ''(first round)''
 # '''{{flagathlete|[[Beau Greaves]]|ENG}}'''
@@ -539,7 +539,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''29''' || rowspan="4" | 1 || [[Cristo Reyes]] ||  || [[Archie Self]] || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} ||  ||
+| '''29''' || rowspan="4" | 1 || [[Cristo Reyes]] 86.46 || {{dart score|1|3}} || '''[[Archie Self]]''' 88.31 || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|1|3}} || {{n/a}}
 |-
 | '''30''' || [[James Hurrell]] ||  || [[Charlie Manby]] ||  ||  ||  ||  ||
 |-
@@ -1575,11 +1575,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team02 = {{PDCFlag|Joe Hunt|avg=}}
 | RD1-score02=
 | RD1-seed03 = &nbsp;
-| RD1-team03 = {{PDCFlag|Cristo Reyes|avg=}}
-| RD1-score03=
+| RD1-team03 = {{PDCFlag|Cristo Reyes|avg=86.46}}
+| RD1-score03= 1
 | RD1-seed04 = Q
-| RD1-team04 = {{PDCFlag|[[Archie Self]]|avg=}}
-| RD1-score04=
+| RD1-team04 = {{PDCFlag|Archie Self|avg=88.31}}
+| RD1-score04= 3
 | RD1-seed05 = 28
 | RD1-team05 = {{PDCFlag|Andrew Gilding|avg=96.58}}
 | RD1-score05= 3
@@ -1620,8 +1620,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed01 =
 | RD2-team01 = {{PDCFlag||avg=}}
 | RD2-score01=
-| RD2-seed02 =
-| RD2-team02 = {{PDCFlag||avg=}}
+| RD2-seed02 = Q
+| RD2-team02 = {{PDCFlag|Archie Self|avg=}}
 | RD2-score02=
 | RD2-seed03 = 28
 | RD2-team03 = {{PDCFlag|Andrew Gilding|avg=}}
@@ -2137,7 +2137,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 14 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 15 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 3 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2202,7 +2202,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 28 !! 1 !! 0 !! 0 !! 0 !! 0
+! 128 !! 29 !! 1 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
