@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-15",
+ "fetched_at": "2026-12-15T12:00:29Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222488",
+   "start_time": "2026-12-15T12:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:655641",
+     "name": "Hood, Justin",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:180892",
+     "name": "Larsson, Daniel",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222490",
+   "start_time": "2026-12-15T13:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:85671",
+     "name": "Gurney, Daryl",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:937567",
+     "name": "Borbely, Andras",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222446",
+   "start_time": "2026-12-15T14:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:239042",
+     "name": "Soutar, Alan",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:585307",
+     "name": "Merkx, Alexander",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222452",
+   "start_time": "2026-12-15T15:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:316831",
+     "name": "Searle, Ryan",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1063034",
+     "name": "Sykes, Tom",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222400",
+   "start_time": "2026-12-15T19:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:186072",
+     "name": "Reyes, Cristo",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1306120",
+     "name": "Self, Archie",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222392",
+   "start_time": "2026-12-15T20:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:239040",
+     "name": "Hurrell, James",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:957621",
+     "name": "Manby, Charlie",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222398",
+   "start_time": "2026-12-15T21:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:191308",
+     "name": "Clayton, Jonny",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1234015",
+     "name": "Hunt, Joe",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222290",
+   "start_time": "2026-12-15T22:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:172078",
+     "name": "Heta, Damon",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1047551",
+     "name": "Ostlund, Anton",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}
