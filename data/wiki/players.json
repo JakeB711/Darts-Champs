@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T05:49:10Z",
+ "fetched_at": "2026-12-15T11:30:05Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2656,7 +2656,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1391492959,
+   "revid": 1391645071,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -2685,9 +2685,9 @@
      {
       "event": "World Masters",
       "results": [
-       "",
-       "",
-       "",
+       "DNP",
+       "DNP",
+       "DNP",
        "Prel.",
        ""
       ]
@@ -13275,7 +13275,7 @@
   },
   "ryan-searle": {
    "wiki_title": "Ryan Searle (darts player)",
-   "revid": 1390984045,
+   "revid": 1391651989,
    "nickname": "\"Heavy Metal\"",
    "birth_date": "1987-10-21",
    "birth_place": "Tiverton, Devon, England",
