@@ -2204,7 +2204,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 31 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 32 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
