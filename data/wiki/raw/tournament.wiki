@@ -565,7 +565,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''33''' || rowspan="4" | 1 || [[Sebastian Białecki]] ||  || [[Christian Perez (darts player)|Christian Perez]] || {{dart score|2|3}} ||  ||  ||  ||
+| '''33''' || rowspan="4" | 1 || [[Sebastian Białecki]] ||  || [[Christian Perez (darts player)|Christian Perez]] || {{dart score|2|3}} || {{dart score|3|0}} ||  ||  ||
 |-
 | '''34''' || [[Rob Owen (darts player)|Rob Owen]] ||  || [[David Cameron (darts player)|David Cameron]] ||  ||  ||  ||  ||
 |-
