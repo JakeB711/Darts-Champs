@@ -794,9 +794,9 @@
     "Bialecki, Sebastian",
     "Perez, Christian"
    ],
-   "start": "2026-12-16T12:45:00.000Z",
+   "start": "2026-12-16T12:50:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.2,
@@ -830,9 +830,9 @@
     "Owen, Rob",
     "Cameron, David"
    ],
-   "start": "2026-12-16T13:45:00.000Z",
+   "start": "2026-12-16T13:50:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.36,
@@ -866,7 +866,7 @@
     "Doets, Kevin",
     "Herberg, Dawid"
    ],
-   "start": "2026-12-16T14:45:00.000Z",
+   "start": "2026-12-16T14:35:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -902,7 +902,7 @@
     "Rock, Josh",
     "Gawlas, Adam"
    ],
-   "start": "2026-12-16T15:45:00.000Z",
+   "start": "2026-12-16T15:35:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {

@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T14:09:16Z",
+ "fetched_at": "2026-12-16T14:31:06Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391887262,
+ "revid": 1391889101,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1656,7 +1656,7 @@
      "wiki": "Rob Owen (darts player)",
      "country": "WAL",
      "seed": null,
-     "avg": null,
+     "avg": 104.01,
      "bold": false
     },
     {
@@ -1664,18 +1664,22 @@
      "wiki": "David Cameron (darts player)",
      "country": "CAN",
      "seed": null,
-     "avg": null,
+     "avg": 92.53,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
      3,
      0
+    ],
+    [
+     3,
+     1
     ],
     [
      3,
@@ -2969,7 +2973,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Robert Owen",
+     "wiki": "Robert Owen (darts player)",
+     "country": "WAL",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
