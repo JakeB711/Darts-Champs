@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T22:35:20Z",
+ "fetched_at": "2026-12-16T22:56:41Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391945517,
+ "revid": 1391947404,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2097,7 +2097,7 @@
      "wiki": "Niko Springer",
      "country": "GER",
      "seed": 30,
-     "avg": null,
+     "avg": 91.25,
      "bold": false
     },
     {
@@ -2105,13 +2105,13 @@
      "wiki": "",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 84.55,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -2129,6 +2129,10 @@
     [
      3,
      1
+    ],
+    [
+     5,
+     3
     ]
    ],
    "date": "2026-12-16",
@@ -3222,7 +3226,14 @@
    "round": "R2",
    "index": 25,
    "p": [
-    null,
+    {
+     "name": "Niko Springer",
+     "wiki": "Niko Springer",
+     "country": "GER",
+     "seed": 30,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [

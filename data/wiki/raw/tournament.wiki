@@ -269,7 +269,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Maik Kuivenhoven]]|NED}} ''(first round)''
 # '''{{flagathlete|[[Charlie Manby]]|ENG}}'''
 # '''{{flagathlete|[[Richard Veenstra]]|NED}}'''
-# '''{{flagathlete|Tom Bissell|ENG}}'''
+# {{flagathlete|Tom Bissell|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mickey Mansell]]|IRL}}'''
 # '''{{flagathlete|[[Brendan Dolan]]|IRL}}'''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
@@ -592,7 +592,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''39''' || '''[[Luke Humphries]]''' 96.76 || {{dart score|3|0}} || [[Owen Bates]] 91.84 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''40''' || [[Niko Springer]] ||  || Tom Bissell || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} ||
+| '''40''' || '''[[Niko Springer]]''' 91.25 || {{dart score|3|2}} || Tom Bissell 84.55 || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
 |}
 {{hidden end}}
 
@@ -1899,11 +1899,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team04 = {{PDCFlag|Alexander Merkx|avg=89.03}}
 | RD1-score04= 0
 | RD1-seed05 = 30
-| RD1-team05 = {{PDCFlag|Niko Springer|avg=}}
-| RD1-score05=
+| RD1-team05 = {{PDCFlag|Niko Springer|avg=91.25}}
+| RD1-score05= 3
 | RD1-seed06 = &nbsp;
-| RD1-team06 = {{PDCFlag|Tom Bissell|avg=}}
-| RD1-score06=
+| RD1-team06 = {{PDCFlag|Tom Bissell|avg=84.55}}
+| RD1-score06= 2
 | RD1-seed07 = &nbsp;
 |RD1-team07 = {{flagicon|IRL}} [[Brendan Dolan]]| RD1-score07=
 | RD1-seed08 = Q
@@ -1940,8 +1940,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed02 = &nbsp;
 | RD2-team02 = {{PDCFlag|Alan Soutar|avg=}}
 | RD2-score02=
-| RD2-seed03 =
-| RD2-team03 = {{PDCFlag||avg=}}
+| RD2-seed03 = 30
+| RD2-team03 = {{PDCFlag|Niko Springer|avg=}}
 | RD2-score03=
 | RD2-seed04 =
 | RD2-team04 = {{PDCFlag||avg=}}
@@ -2148,7 +2148,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 5 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 4 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2209,7 +2209,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 39 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 40 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
