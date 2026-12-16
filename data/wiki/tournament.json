@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T16:18:22Z",
+ "fetched_at": "2026-12-16T16:29:10Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391901275,
+ "revid": 1391902535,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -850,7 +850,7 @@
      "wiki": "Josh Rock",
      "country": "NIR",
      "seed": 13,
-     "avg": null,
+     "avg": 86.97,
      "bold": false
     },
     {
@@ -858,13 +858,13 @@
      "wiki": "Adam Gawlas",
      "country": "CZE",
      "seed": null,
-     "avg": null,
+     "avg": 89.9,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    3
    ],
    "sets": [
     [
@@ -878,6 +878,10 @@
     [
      3,
      0
+    ],
+    [
+     1,
+     3
     ]
    ],
    "date": "2026-12-16",
@@ -2781,7 +2785,14 @@
    "round": "R2",
    "index": 10,
    "p": [
-    null,
+    {
+     "name": "Adam Gawlas",
+     "wiki": "Adam Gawlas",
+     "country": "CZE",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Charlie Manby",
      "wiki": "Charlie Manby",
