@@ -586,7 +586,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''37''' || rowspan="4" | 1 || [[Karel Sedláček]] ||  || [[David Munyua]] || {{dart score|3|0}} ||  ||  ||  ||
+| '''37''' || rowspan="4" | 1 || [[Karel Sedláček]] ||  || [[David Munyua]] || {{dart score|3|0}} ||{{dart score|3|1}} ||  ||  ||
 |-
 | '''38''' || [[Raymond van Barneveld]] ||  || [[Gemma Hayter (darts player)|Gemma Hayter]] ||  ||  ||  ||  ||
 |-
