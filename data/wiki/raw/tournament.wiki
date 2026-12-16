@@ -318,7 +318,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}}'''
 * {{flagathlete|David Fidler|CZE}} ''(first round)''
 * '''{{flagathlete|Brayden Hall|CAN}}'''
-* '''{{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}}'''
+* {{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}} ''(first round)''
 * {{flagathlete|Dawid Herberg|POL}} ''(first round)''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
 * {{flagathlete|Brody Klinge|AUS}} ''(first round)''
@@ -588,7 +588,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''37''' || rowspan="4" | 1 || '''[[Karel Sedláček]]''' 80.93 || {{dart score|3|0}} || [[David Munyua]] 76.27 || {{dart score|3|0}} ||{{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''38''' || [[Raymond van Barneveld]] ||  || [[Gemma Hayter (darts player)|Gemma Hayter]] || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} ||  ||
+| '''38''' || '''[[Raymond van Barneveld]]''' 84.73 || {{dart score|3|1}} || [[Gemma Hayter (darts player)|Gemma Hayter]] 72.82 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
 | '''39''' || [[Luke Humphries]] ||  || [[Owen Bates]] ||  ||  ||  ||  ||
 |-
@@ -1823,11 +1823,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|Rudie van Staden|avg=}}
 | RD1-score14=
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Raymond van Barneveld|avg=}}
-| RD1-score15=
+| RD1-team15 = {{PDCFlag|Raymond van Barneveld|avg=84.73}}
+| RD1-score15= 3
 | RD1-seed16 = Q
-| RD1-team16 = {{PDCFlag|Gemma Hayter|avg=}}
-| RD1-score16=
+| RD1-team16 = {{PDCFlag|Gemma Hayter|avg=72.82}}
+| RD1-score16= 1
 
 | RD2-seed01 = 7
 | RD2-team01 = {{PDCFlag|Ross Smith|avg=}}
@@ -1850,8 +1850,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}
 | RD2-score07=
-| RD2-seed08 =
-| RD2-team08 = {{PDCFlag||avg=}}
+| RD2-seed08 = &nbsp;
+| RD2-team08 = {{PDCFlag|Raymond van Barneveld|avg=}}
 | RD2-score08=
 
 | RD3-seed01 =
@@ -2146,7 +2146,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|England}} || 40 || 17 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 4 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 5 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2209,7 +2209,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 37 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 38 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

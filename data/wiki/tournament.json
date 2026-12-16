@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T20:47:25Z",
+ "fetched_at": "2026-12-16T20:58:03Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391933600,
+ "revid": 1391934744,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1961,7 +1961,7 @@
      "wiki": "Raymond van Barneveld",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 84.73,
      "bold": false
     },
     {
@@ -1969,13 +1969,13 @@
      "wiki": "Gemma Hayter (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 72.82,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -1985,6 +1985,10 @@
     [
      2,
      3
+    ],
+    [
+     3,
+     0
     ],
     [
      3,
@@ -3140,7 +3144,14 @@
    "index": 23,
    "p": [
     null,
-    null
+    {
+     "name": "Raymond van Barneveld",
+     "wiki": "Raymond van Barneveld",
+     "country": "NED",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

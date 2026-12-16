@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T20:47:25Z",
+ "fetched_at": "2026-12-16T20:58:03Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -12435,7 +12435,7 @@
   },
   "gemma-hayter": {
    "wiki_title": "Gemma Hayter (darts player)",
-   "revid": 1391929285,
+   "revid": 1391934628,
    "birth_date": "1993-07-03",
    "birth_place": "Eastleigh, Hampshire, England",
    "hometown": "Gosport, Hampshire, England",
@@ -12445,13 +12445,15 @@
    "timeline": {
     "years": [
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
       "event": "World Championship",
       "results": [
        "DNQ",
+       "1R",
        "1R"
       ]
      },
@@ -12459,7 +12461,8 @@
       "event": "Women's World Matchplay",
       "results": [
        "QF",
-       "SF"
+       "SF",
+       ""
       ]
      }
     ]
