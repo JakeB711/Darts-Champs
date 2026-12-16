@@ -590,7 +590,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''38''' || '''[[Raymond van Barneveld]]''' 84.73 || {{dart score|3|1}} || [[Gemma Hayter (darts player)|Gemma Hayter]] 72.82 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''39''' || [[Luke Humphries]] ||  || [[Owen Bates]] ||  ||  ||  ||  ||
+| '''39''' || [[Luke Humphries]] ||  || [[Owen Bates]] || {{dart score|3|0}} ||  ||  ||  ||
 |-
 | '''40''' || [[Niko Springer]] ||  || Tom Bissell ||  ||  ||  ||  ||
 |}
@@ -2144,7 +2144,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 17 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 17 || 2 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 5 || 0 || 0 || 0 || 0 || 0
 |-
