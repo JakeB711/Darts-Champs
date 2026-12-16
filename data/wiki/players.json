@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T05:50:00Z",
+ "fetched_at": "2026-12-16T11:30:57Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -6577,7 +6577,7 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1391766872,
+   "revid": 1391835510,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",
@@ -7755,7 +7755,7 @@
   },
   "christian-perez": {
    "wiki_title": "Christian Perez (darts player)",
-   "revid": 1390986574,
+   "revid": 1391871418,
    "nickname": "\"The Titan\"",
    "birth_date": "1982-01-17",
    "birth_place": "Koronadal, Philippines",
@@ -7786,10 +7786,10 @@
      {
       "event": "UK Open",
       "results": [
-       "DNP",
-       "DNP",
-       "DNP",
-       "DNP",
+       "",
+       "",
+       "",
+       "",
        "WD",
        "3R"
       ]
@@ -7797,9 +7797,9 @@
      {
       "event": "Grand Slam of Darts",
       "results": [
-       "DNQ",
-       "DNQ",
-       "DNQ",
+       "",
+       "",
+       "",
        "RR",
        "DNQ",
        "DNQ"
