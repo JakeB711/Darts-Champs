@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T19:32:10Z",
+ "fetched_at": "2026-12-16T19:42:57Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -7776,6 +7776,147 @@
        "QF",
        "F",
        "F"
+      ]
+     }
+    ]
+   }
+  },
+  "sebastian-bia-ecki": {
+   "wiki_title": "Sebastian Białecki",
+   "revid": 1391884198,
+   "nickname": "\"The Bolt\"",
+   "birth_date": "2003-12-06",
+   "birth_place": "Łódź, Poland",
+   "darts": "22g Target",
+   "throws": "Right-handed",
+   "walk_on": "\"Freaks\" by Timmy Trumpet and Savage",
+   "timeline": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025",
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     {
+      "event": "World Championship",
+      "results": [
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "1R",
+       "DNQ",
+       "DNQ",
+       "1R",
+       "1R"
+      ]
+     },
+     {
+      "event": "World Masters",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "Prel.",
+       "Prel.",
+       ""
+      ]
+     },
+     {
+      "event": "UK Open",
+      "results": [
+       "DNQ",
+       "4R",
+       "QF",
+       "1R",
+       "1R",
+       "3R",
+       "3R",
+       ""
+      ]
+     },
+     {
+      "event": "World Grand Prix",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "1R",
+       ""
+      ]
+     },
+     {
+      "event": "Grand Slam",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "RR",
+       ""
+      ]
+     },
+     {
+      "event": "Players Championship Finals",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "2R",
+       "3R",
+       ""
+      ]
+     },
+     {
+      "event": "World Cup",
+      "results": [
+       "DNQ",
+       "DNQ",
+       "2R",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "2R",
+       ""
+      ]
+     },
+     {
+      "event": "World Youth Championship",
+      "results": [
+       "2R",
+       "RR",
+       "3R",
+       "SF",
+       "3R",
+       "SF",
+       "4R",
+       ""
+      ]
+     },
+     {
+      "event": "Season-end ranking (PDC)",
+      "results": [
+       "–",
+       "164",
+       "96",
+       "184",
+       "167",
+       "80",
+       "",
+       ""
       ]
      }
     ]

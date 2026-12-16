@@ -183,7 +183,7 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | Top ranked Canadian || {{flagathlete|Brayden Hall|CAN}}
 |-
-| [[2026 in PDC#Championship Darts Latin America and Caribbean (CDLC) Tour|CDLC Tour]] || {{Date table sorting|26 Jul|format=hide}}23 April – 26 July || Winner || {{flagathlete|Jesús Salate|ARG}}
+| [[2026 in PDC#Championship Darts Latin America and Caribbean (CDLC) Tour|CDLC Tour]] || {{Date table sorting|26 Jul|format=hide}}23 April – 26 July || Winner || {{flagathlete|Jesús Sálate|ARG}}
 |-
 | [[2026 in PDC#Nordic & Baltic Darts Championship|PDC Nordic & Baltic Championship]] || {{Date table sorting|8 Nov|format=hide}}6–8 November || Winner || {{flagathlete|Anton Östlund|SWE}}
 |-
@@ -342,7 +342,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Ben Robb]]|NZL}}'''
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * '''{{flagathlete|[[Motomu Sakai]]|JPN}}'''
-* '''{{flagathlete|Jesús Salate|ARG}}'''
+* '''{{flagathlete|Jesús Sálate|ARG}}'''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * '''{{flagathlete|[[Adam Sevada]]|USA}}'''
 * '''{{flagathlete|[[Fallon Sherrock]]|ENG}}'''
@@ -633,7 +633,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''45''' || rowspan="4" | 1 || [[Bradley Brooks]] ||  || Paul Krohne ||  ||  ||  ||  || 
 |-
-| '''46''' || [[Jermaine Wattimena]] ||  || Jesús Salate ||  ||  ||  ||  || 
+| '''46''' || [[Jermaine Wattimena]] ||  || Jesús Sálate ||  ||  ||  ||  || 
 |-
 | '''47''' || [[Gerwyn Price]] ||  || [[Raymond Smith (darts player)|Raymond Smith]] ||  ||  ||  ||  || 
 |-
@@ -1506,7 +1506,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team13 = {{PDCFlag|Jermaine Wattimena|avg=}}
 | RD1-score13=
 | RD1-seed14 = Q
-| RD1-team14 = {{PDCFlag|Jesus Salate|avg=}}
+| RD1-team14 = {{PDCFlag|Jesús Sálate|avg=}}
 | RD1-score14=
 | RD1-seed15 = Q
 | RD1-team15 = {{PDCFlag|Ricky Evans|avg=}}
@@ -1601,7 +1601,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team10 = {{PDCFlag|Mario Vandenbogaerde|avg=}}
 | RD1-score10=
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Karel Sedlacek|avg=}}
+| RD1-team11 = {{PDCFlag|Karel Sedláček|avg=}}
 | RD1-score11=
 | RD1-seed12 = Q
 | RD1-team12 = {{PDCFlag|David Munyua|avg=}}
@@ -1613,7 +1613,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|Jim Long|avg=}}
 | RD1-score14=
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Sebastian Bialecki|avg=89.70}}
+| RD1-team15 = {{PDCFlag|Sebastian Białecki|avg=89.70}}
 | RD1-score15= 1
 | RD1-seed16 = Q
 | RD1-team16 = {{PDCFlag|Christian Perez|avg=93.10}}
