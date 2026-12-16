@@ -571,7 +571,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''35''' || '''[[Kevin Doets]]''' 84.45 || {{dart score|3|0}} || Dawid Herberg 74.10 || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''36''' || [[Josh Rock]] ||  || [[Adam Gawlas]] ||  ||  ||  ||  ||
+| '''36''' || [[Josh Rock]] ||  || [[Adam Gawlas]] || {{dart score|2|3}} ||  ||  ||  ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
