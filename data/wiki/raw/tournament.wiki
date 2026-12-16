@@ -590,7 +590,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''38''' || '''[[Raymond van Barneveld]]''' 84.73 || {{dart score|3|1}} || [[Gemma Hayter (darts player)|Gemma Hayter]] 72.82 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''39''' || [[Luke Humphries]] ||  || [[Owen Bates]] || {{dart score|3|0}} ||  ||  ||  ||
+| '''39''' || [[Luke Humphries]] ||  || [[Owen Bates]] || {{dart score|3|0}} || {{dart score|3|2}} ||  ||  ||
 |-
 | '''40''' || [[Niko Springer]] ||  || Tom Bissell ||  ||  ||  ||  ||
 |}
