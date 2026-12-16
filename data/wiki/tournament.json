@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T13:37:01Z",
+ "fetched_at": "2026-12-16T13:47:50Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391883250,
+ "revid": 1391884563,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1263,7 +1263,7 @@
      "wiki": "",
      "country": "POL",
      "seed": null,
-     "avg": null,
+     "avg": 89.7,
      "bold": false
     },
     {
@@ -1271,13 +1271,13 @@
      "wiki": "Christian Perez (darts player)",
      "country": "PHI",
      "seed": null,
-     "avg": null,
+     "avg": 93.1,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    3
    ],
    "sets": null
   },
@@ -2841,7 +2841,14 @@
    "index": 15,
    "p": [
     null,
-    null
+    {
+     "name": "Christian Perez",
+     "wiki": "Christian Perez (darts player)",
+     "country": "PHI",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
