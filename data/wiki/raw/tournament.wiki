@@ -332,7 +332,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Man Lok Leung]]|HKG}}'''
 * '''{{flagathlete|José Marquês|POR}}'''
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
-* '''{{flagathlete|[[David Munyua]]|KEN}}'''
+* {{flagathlete|[[David Munyua]]|KEN}} ''(first round)''
 * '''{{flagathlete|[[Haruki Muramatsu]]|JPN}}'''
 * '''{{flagathlete|[[Paolo Nebrida]]|PHL}}'''
 * {{flagathlete|Anton Östlund|SWE}} ''(first round)''
@@ -586,7 +586,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''37''' || rowspan="4" | 1 || [[Karel Sedláček]] ||  || [[David Munyua]] || {{dart score|3|0}} ||{{dart score|3|1}} ||  ||  ||
+| '''37''' || rowspan="4" | 1 || '''[[Karel Sedláček]]''' 80.93 || {{dart score|3|0}} || [[David Munyua]] 76.27 || {{dart score|3|0}} ||{{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
 | '''38''' || [[Raymond van Barneveld]] ||  || [[Gemma Hayter (darts player)|Gemma Hayter]] ||  ||  ||  ||  ||
 |-
@@ -1601,11 +1601,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team10 = {{PDCFlag|Mario Vandenbogaerde|avg=}}
 | RD1-score10=
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Karel Sedláček|avg=}}
-| RD1-score11=
+| RD1-team11 = {{PDCFlag|Karel Sedláček|avg=80.93}}
+| RD1-score11= 3
 | RD1-seed12 = Q
-| RD1-team12 = {{PDCFlag|David Munyua|avg=}}
-| RD1-score12=
+| RD1-team12 = {{PDCFlag|David Munyua|avg=76.27}}
+| RD1-score12= 0
 | RD1-seed13 = 21
 | RD1-team13 = {{PDCFlag|Krzysztof Ratajski|avg=}}
 | RD1-score13=
@@ -1634,8 +1634,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed05 =
 | RD2-team05 = {{PDCFlag||avg=}}
 | RD2-score05=
-| RD2-seed06 =
-| RD2-team06 = {{PDCFlag||avg=}}
+| RD2-seed06 = &nbsp;
+| RD2-team06 = {{PDCFlag|Karel Sedláček|avg=}}
 | RD2-score06=
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}
@@ -2164,7 +2164,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Canada}} || 3 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Czech Republic}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Czech Republic}} || 3 || 2 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Japan}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2209,7 +2209,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 36 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 37 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

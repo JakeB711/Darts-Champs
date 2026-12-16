@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T19:53:39Z",
+ "fetched_at": "2026-12-16T20:04:20Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391926257,
+ "revid": 1391928333,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1231,7 +1231,7 @@
      "wiki": "Karel Sedláček",
      "country": "CZE",
      "seed": null,
-     "avg": null,
+     "avg": 80.93,
      "bold": false
     },
     {
@@ -1239,18 +1239,22 @@
      "wiki": "David Munyua",
      "country": "KEN",
      "seed": null,
-     "avg": null,
+     "avg": 76.27,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
      3,
      0
+    ],
+    [
+     3,
+     1
     ],
     [
      3,
@@ -2913,7 +2917,14 @@
    "index": 14,
    "p": [
     null,
-    null
+    {
+     "name": "Karel Sedláček",
+     "wiki": "Karel Sedláček",
+     "country": "CZE",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
