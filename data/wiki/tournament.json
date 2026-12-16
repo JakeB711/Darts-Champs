@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T21:30:10Z",
+ "fetched_at": "2026-12-16T21:40:59Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1391938263,
+ "revid": 1391939700,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -726,7 +726,7 @@
      "wiki": "Luke Humphries",
      "country": "ENG",
      "seed": 4,
-     "avg": null,
+     "avg": 96.76,
      "bold": false
     },
     {
@@ -734,13 +734,13 @@
      "wiki": "Owen Bates",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 91.84,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -750,6 +750,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-16",
@@ -2816,7 +2820,14 @@
    "round": "R2",
    "index": 8,
    "p": [
-    null,
+    {
+     "name": "Luke Humphries",
+     "wiki": "Luke Humphries",
+     "country": "ENG",
+     "seed": 4,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
