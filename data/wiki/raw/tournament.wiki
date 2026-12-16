@@ -592,7 +592,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''39''' || '''[[Luke Humphries]]''' 96.76 || {{dart score|3|0}} || [[Owen Bates]] 91.84 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''40''' || [[Niko Springer]] ||  || Tom Bissell ||  ||  ||  ||  ||
+| '''40''' || [[Niko Springer]] ||  || Tom Bissell || {{dart score|2|3}} ||  ||  ||  ||
 |}
 {{hidden end}}
 
