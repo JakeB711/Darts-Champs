@@ -319,7 +319,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|David Fidler|CZE}} ''(first round)''
 * '''{{flagathlete|Brayden Hall|CAN}}'''
 * '''{{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}}'''
-* '''{{flagathlete|Dawid Herberg|POL}}'''
+* {{flagathlete|Dawid Herberg|POL}} ''(first round)''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
 * {{flagathlete|Brody Klinge|AUS}} ''(first round)''
 * '''{{flagathlete|[[Daniel Klose]]|GER}}'''
@@ -569,7 +569,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''34''' || '''[[Rob Owen (darts player)|Rob Owen]]''' 104.01 || {{dart score|3|0}} || [[David Cameron (darts player)|David Cameron]] 92.53 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''35''' || [[Kevin Doets]] ||  || Dawid Herberg || {{dart score|3|1}} || {{dart score|3|2}} ||  ||  ||
+| '''35''' || '''[[Kevin Doets]]''' 84.45 || {{dart score|3|0}} || Dawid Herberg 74.10 || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
 | '''36''' || [[Josh Rock]] ||  || [[Adam Gawlas]] ||  ||  ||  ||  ||
 |}
@@ -1293,11 +1293,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team12 = {{PDCFlag|Kam Weng Cheng|avg=85.97}}
 | RD1-score12= 0
 | RD1-seed13 = 17
-| RD1-team13 = {{PDCFlag|Kevin Doets|avg=}}
-| RD1-score13=
+| RD1-team13 = {{PDCFlag|Kevin Doets|avg=84.45}}
+| RD1-score13= 3
 | RD1-seed14 = Q
-| RD1-team14 = {{PDCFlag|txt=Dawid Herberg|flag=POL|avg=}}
-| RD1-score14=
+| RD1-team14 = {{PDCFlag|txt=Dawid Herberg|flag=POL|avg=74.10}}
+| RD1-score14= 0
 | RD1-seed15 = &nbsp;
 | RD1-team15 = {{PDCFlag|Connor Scutt|avg=100.10}}
 | RD1-score15= 3
@@ -1323,8 +1323,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed06 = &nbsp;
 | RD2-team06 = {{PDCFlag|Ian White|avg=}}
 | RD2-score06=
-| RD2-seed07 =
-| RD2-team07 = {{PDCFlag||avg=}}
+| RD2-seed07 = 17
+| RD2-team07 = {{PDCFlag|Kevin Doets|avg=}}
 | RD2-score07=
 | RD2-seed08 = &nbsp;
 | RD2-team08 = {{PDCFlag|Connor Scutt|avg=}}
@@ -2146,7 +2146,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|England}} || 40 || 17 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 3 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 4 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 3 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2209,7 +2209,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 34 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 35 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
