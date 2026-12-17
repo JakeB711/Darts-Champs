@@ -614,7 +614,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''41''' || rowspan="4" | 1 || '''[[Mensur Suljović]]''' 88.20 || {{dart score|3|0}} || Stef Kosters 81.74 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''42''' || [[Ritchie Edhouse]] ||  || [[Darius Labanauskas]] ||  ||  ||  ||  || 
+| '''42''' || [[Ritchie Edhouse]] ||  || [[Darius Labanauskas]] || {{dart score|2|3}} ||  ||  ||  || 
 |-
 | '''43''' || [[Dirk van Duijvenbode]] ||  || Rudie van Staden ||  ||  ||  ||  || 
 |-
