@@ -286,7 +286,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|Joe Hunt|ENG}}'''
 # {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
 # '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
-# '''{{flagathlete|[[Darius Labanauskas]]|LTU}}'''
+# {{flagathlete|[[Darius Labanauskas]]|LTU}} ''(first round)''
 # '''{{flagathlete|[[Scott Williams (darts player)|Scott Williams]]|ENG}}'''
 # '''{{flagathlete|[[Ritchie Edhouse]]|ENG}}'''
 # {{flagathlete|[[Christian Kist]]|NED}} ''(first round)''
@@ -614,7 +614,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''41''' || rowspan="4" | 1 || '''[[Mensur Suljović]]''' 88.20 || {{dart score|3|0}} || Stef Kosters 81.74 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''42''' || [[Ritchie Edhouse]] ||  || [[Darius Labanauskas]] || {{dart score|2|3}} || {{dart score|3|1}} ||  ||  || 
+| '''42''' || '''[[Ritchie Edhouse]]''' 92.25 || {{dart score|3|1}} || [[Darius Labanauskas]] 88.36 || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
 | '''43''' || [[Dirk van Duijvenbode]] ||  || Rudie van Staden ||  ||  ||  ||  || 
 |-
