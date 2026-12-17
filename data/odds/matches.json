@@ -1260,7 +1260,7 @@
    ],
    "start": "2026-12-17T20:15:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.083,
@@ -1294,9 +1294,9 @@
     "Price, Gerwyn",
     "Smith, Raymond"
    ],
-   "start": "2026-12-17T21:25:00.000Z",
+   "start": "2026-12-17T21:14:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.14,
@@ -1330,9 +1330,9 @@
     "Evans, Ricky",
     "Pilgrim, Darryl"
    ],
-   "start": "2026-12-17T22:25:00.000Z",
+   "start": "2026-12-17T22:29:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.72,
