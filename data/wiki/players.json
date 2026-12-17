@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T05:41:27Z",
+ "fetched_at": "2026-12-17T11:22:43Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5628,7 +5628,7 @@
   },
   "charlie-manby": {
    "wiki_title": "Charlie Manby",
-   "revid": 1390984860,
+   "revid": 1392036138,
    "nickname": "\"Champagne\"",
    "birth_date": "2005-08-04",
    "birth_place": "Huddersfield, England",
@@ -5678,7 +5678,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Charlie_Manby.png/330px-Charlie_Manby.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Charlie_Manby.png"
   },
   "jermaine-wattimena": {
    "wiki_title": "Jermaine Wattimena",
@@ -6616,7 +6618,7 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1391835510,
+   "revid": 1392035806,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",
@@ -6650,7 +6652,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Archie_Self.png/330px-Archie_Self.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Archie_Self.png"
   },
   "andrew-gilding": {
    "wiki_title": "Andrew Gilding",
