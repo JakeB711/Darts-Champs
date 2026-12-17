@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T16:30:33Z",
+ "fetched_at": "2026-12-17T16:41:21Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392082403,
+ "revid": 1392082608,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3237,7 +3237,14 @@
    "round": "R2",
    "index": 22,
    "p": [
-    null,
+    {
+     "name": "Stephen Bunting",
+     "wiki": "Stephen Bunting",
+     "country": "ENG",
+     "seed": 10,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Lukas Wenig",
      "wiki": "Lukas Wenig",
