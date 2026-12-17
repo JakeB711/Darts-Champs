@@ -1487,11 +1487,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team06 = {{PDCFlag|Lihao Wen|avg=}}
 | RD1-score06=
 | RD1-seed07 = &nbsp;
-| RD1-team07 = {{PDCFlag|Ritchie Edhouse|avg=}}
-| RD1-score07=
+| RD1-team07 = {{PDCFlag|Ritchie Edhouse|avg=92.25}}
+| RD1-score07= 3
 | RD1-seed08 = &nbsp;
-| RD1-team08 = {{PDCFlag|Darius Labanauskas|avg=}}
-| RD1-score08= 
+| RD1-team08 = {{PDCFlag|Darius Labanauskas|avg=88.36}}
+| RD1-score08= 1
 | RD1-seed09 = 13
 | RD1-team09 = {{PDCFlag|Josh Rock|avg=86.97}}
 | RD1-score09= 1
@@ -1526,8 +1526,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed03 =
 | RD2-team03 = {{PDCFlag||avg=}}
 | RD2-score03=
-| RD2-seed04 =
-| RD2-team04 = {{PDCFlag||avg=}}
+| RD2-seed04 = &nbsp;
+| RD2-team04 = {{PDCFlag|Ritchie Edhouse|avg=}}
 | RD2-score04=
 | RD2-seed05 = &nbsp;
 | RD2-team05 = {{PDCFlag|Adam Gawlas|avg=}}
@@ -2146,7 +2146,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 18 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 19 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 5 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2211,7 +2211,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 41 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 42 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

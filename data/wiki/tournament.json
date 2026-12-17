@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T14:31:03Z",
+ "fetched_at": "2026-12-17T14:42:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392069323,
+ "revid": 1392069445,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2893,7 +2893,14 @@
    "index": 9,
    "p": [
     null,
-    null
+    {
+     "name": "Ritchie Edhouse",
+     "wiki": "Ritchie Edhouse",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
