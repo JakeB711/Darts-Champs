@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T18:50:46Z",
+ "fetched_at": "2026-12-17T19:01:45Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -11578,7 +11578,7 @@
   },
   "motomu-sakai": {
    "wiki_title": "Motomu Sakai",
-   "revid": 1392067823,
+   "revid": 1392103613,
    "nickname": "\"The Creature\"",
    "birth_date": "1997-12-03",
    "birth_place": "Tokyo, Japan",
@@ -11589,7 +11589,8 @@
     "years": [
      "2023",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -11597,7 +11598,8 @@
       "results": [
        "",
        "",
-       "2R"
+       "2R",
+       "1R"
       ]
      },
      {
@@ -11605,7 +11607,8 @@
       "results": [
        "",
        "",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -11613,7 +11616,8 @@
       "results": [
        "",
        "",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -11621,7 +11625,8 @@
       "results": [
        "SF",
        "SF",
-       "LR"
+       "LR",
+       ""
       ]
      }
     ]
