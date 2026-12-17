@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetched_at": "2026-12-17T20:17:38Z",
+ "fetched_at": "2026-12-17T20:39:05Z",
  "matches": [
   {
    "id": "sr:sport_event:77222492",
@@ -240,7 +240,7 @@
      }
     }
    ],
-   "status": "ended",
+   "status": "closed",
    "match_status": "ended",
    "home_score": 3,
    "away_score": 2,
@@ -249,7 +249,7 @@
   },
   {
    "id": "sr:sport_event:77222402",
-   "start_time": "2026-12-17T20:15:00+00:00",
+   "start_time": "2026-12-17T20:24:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -260,7 +260,16 @@
      "country_code": null,
      "qualifier": "home",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 93.41,
+      "checkout_percentage": 60,
+      "checkouts": 3,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 67,
+      "scores_100s_plus": 5,
+      "scores_140s_plus": 3,
+      "scores_180s": 1
+     }
     },
     {
      "id": "sr:competitor:1304526",
@@ -268,19 +277,28 @@
      "country_code": null,
      "qualifier": "away",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 92.42,
+      "checkout_percentage": 33.33,
+      "checkouts": 2,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 60,
+      "scores_100s_plus": 4,
+      "scores_140s_plus": 6,
+      "scores_180s": 2
+     }
     }
    ],
-   "status": "not_started",
-   "match_status": "not_started",
-   "home_score": null,
-   "away_score": null,
+   "status": "live",
+   "match_status": "started",
+   "home_score": 1,
+   "away_score": 0,
    "winner_id": null,
    "periods": []
   },
   {
    "id": "sr:sport_event:77222444",
-   "start_time": "2026-12-17T21:15:00+00:00",
+   "start_time": "2026-12-17T21:25:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -311,7 +329,7 @@
   },
   {
    "id": "sr:sport_event:77222404",
-   "start_time": "2026-12-17T22:15:00+00:00",
+   "start_time": "2026-12-17T22:25:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
