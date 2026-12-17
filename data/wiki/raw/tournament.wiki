@@ -341,7 +341,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|Greg Ritchie|SCO}} ''(first round)''
 * '''{{flagathlete|[[Ben Robb]]|NZL}}'''
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
-* '''{{flagathlete|[[Motomu Sakai]]|JPN}}'''
+* {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
 * '''{{flagathlete|Jesús Sálate|ARG}}'''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * '''{{flagathlete|[[Adam Sevada]]|USA}}'''
@@ -618,7 +618,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''43''' || '''[[Dirk van Duijvenbode]]''' 88.92 || {{dart score|3|1}} || Rudie van Staden 88.83 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''44''' || [[Stephen Bunting]] ||  || [[Motomu Sakai]] ||  ||  ||  ||  || 
+| '''44''' || '''[[Stephen Bunting]]''' 86.20 || {{dart score|3|0}} || [[Motomu Sakai]] 82.87 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''

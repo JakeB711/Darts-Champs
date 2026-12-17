@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T15:36:38Z",
+ "fetched_at": "2026-12-17T16:30:33Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392075441,
+ "revid": 1392082403,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1898,7 +1898,7 @@
      "wiki": "Stephen Bunting",
      "country": "ENG",
      "seed": 10,
-     "avg": null,
+     "avg": 86.2,
      "bold": false
     },
     {
@@ -1906,15 +1906,28 @@
      "wiki": "Motomu Sakai",
      "country": "JPN",
      "seed": null,
-     "avg": null,
+     "avg": 82.87,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
    "date": "2026-12-17",
    "time": "12:30",
    "match_no": 44
