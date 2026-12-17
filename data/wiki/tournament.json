@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T23:00:28Z",
+ "fetched_at": "2026-12-17T23:21:55Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392138358,
+ "revid": 1392141805,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1045,7 +1045,7 @@
      "wiki": "Ricky Evans (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 88.27,
      "bold": false
     },
     {
@@ -1053,15 +1053,28 @@
      "wiki": "Darryl Pilgrim",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 86.1,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ]
+   ],
    "date": "2026-12-17",
    "time": "19:00",
    "match_no": 48
@@ -3041,7 +3054,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Ricky Evans",
+     "wiki": "Ricky Evans (darts player)",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
