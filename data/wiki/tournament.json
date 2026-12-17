@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T20:38:54Z",
+ "fetched_at": "2026-12-17T21:11:53Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392117857,
+ "revid": 1392122583,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1001,7 +1001,7 @@
      "wiki": "Jermaine Wattimena",
      "country": "NED",
      "seed": 20,
-     "avg": null,
+     "avg": 91.94,
      "bold": false
     },
     {
@@ -1009,13 +1009,13 @@
      "wiki": "",
      "country": "ARG",
      "seed": null,
-     "avg": null,
+     "avg": 88.25,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": null,
    "date": "2026-12-17",
@@ -2999,7 +2999,14 @@
    "round": "R2",
    "index": 11,
    "p": [
-    null,
+    {
+     "name": "Jermaine Wattimena",
+     "wiki": "Jermaine Wattimena",
+     "country": "NED",
+     "seed": 20,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
