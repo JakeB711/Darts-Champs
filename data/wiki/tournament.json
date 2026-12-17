@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T16:41:21Z",
+ "fetched_at": "2026-12-17T20:28:05Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392082608,
+ "revid": 1392117183,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -770,7 +770,7 @@
      "wiki": "Bradley Brooks",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 82.68,
      "bold": false
     },
     {
@@ -778,15 +778,36 @@
      "wiki": "Paul Krohne",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 83.13,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
-   "sets": null,
+   "sets": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-17",
    "time": "19:00",
    "match_no": 45
@@ -2909,7 +2930,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Bradley Brooks",
+     "wiki": "Bradley Brooks",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
