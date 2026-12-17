@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T22:28:09Z",
+ "fetched_at": "2026-12-17T22:38:53Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4514,7 +4514,13 @@
   },
   "bradley-brooks": {
    "wiki_title": "Bradley Brooks",
-   "revid": 1392132679,
+   "revid": 1392135953,
+   "nickname": "\"Bam Bam\"",
+   "birth_date": "2000-02-20",
+   "birth_place": "Blackburn, Lancashire, England",
+   "darts": "23g Shot! Signature",
+   "throws": "Right-handed",
+   "walk_on": "Life is a Highway by Rascal Flatts",
    "timeline": {
     "years": [
      "2018",
@@ -4627,7 +4633,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_%28cropped%29.jpg/330px-Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_(cropped).jpg"
   },
   "paul-krohne": {
    "wiki_title": "Paul Krohne",
