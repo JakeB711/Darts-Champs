@@ -612,7 +612,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''41''' || rowspan="4" | 1 || [[Mensur Suljović]] ||  || Stef Kosters ||  ||  ||  ||  || 
+| '''41''' || rowspan="4" | 1 || [[Mensur Suljović]] ||  || Stef Kosters || {{dart score|3|1}} ||  ||  ||  || 
 |-
 | '''42''' || [[Ritchie Edhouse]] ||  || [[Darius Labanauskas]] ||  ||  ||  ||  || 
 |-
