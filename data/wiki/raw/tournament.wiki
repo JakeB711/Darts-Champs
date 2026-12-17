@@ -637,7 +637,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''46''' || '''[[Jermaine Wattimena]]''' 91.94 || {{dart score|3|0}} || Jesús Sálate 88.25 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''47''' || [[Gerwyn Price]] ||  || [[Raymond Smith (darts player)|Raymond Smith]] ||  ||  ||  ||  || 
+| '''47''' || [[Gerwyn Price]] 90.11 || {{dart score|2|3}} || '''[[Raymond Smith (darts player)|Raymond Smith]]''' 92.52 || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|1|3}}
 |-
 | '''48''' || [[Ricky Evans (darts player)|Ricky Evans]] ||  || [[Darryl Pilgrim]] ||  ||  ||  ||  || 
 |}
