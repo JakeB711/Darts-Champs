@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T13:26:13Z",
+ "fetched_at": "2026-12-17T13:36:58Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392061017,
+ "revid": 1392063367,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1482,11 +1482,11 @@
    "index": 35,
    "p": [
     {
-     "name": "Mensur Suljovic",
+     "name": "Mensur Suljović",
      "wiki": "Mensur Suljović",
      "country": "AUT",
      "seed": null,
-     "avg": null,
+     "avg": 88.2,
      "bold": false
     },
     {
@@ -1494,18 +1494,22 @@
      "wiki": "",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 81.74,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
      3,
      1
+    ],
+    [
+     3,
+     0
     ],
     [
      3,
@@ -3054,7 +3058,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Mensur Suljović",
+     "wiki": "Mensur Suljović",
+     "country": "AUT",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

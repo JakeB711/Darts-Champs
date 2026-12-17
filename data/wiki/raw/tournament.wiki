@@ -323,7 +323,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
 * {{flagathlete|Brody Klinge|AUS}} ''(first round)''
 * '''{{flagathlete|[[Daniel Klose]]|GER}}'''
-* '''{{flagathlete|Stef Kosters|NED}}'''
+* {{flagathlete|Stef Kosters|NED}} ''(first round)''
 * '''{{flagathlete|[[Paul Krohne]]|GER}}'''
 * {{flagathlete|Fred Krueger|USA}} ''(first round)''
 * '''{{flagathlete|[[Nitin Kumar]]|IND}}'''
@@ -612,7 +612,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''41''' || rowspan="4" | 1 || [[Mensur Suljović]] ||  || Stef Kosters || {{dart score|3|1}} || {{dart score|3|0}} ||  ||  || 
+| '''41''' || rowspan="4" | 1 || '''[[Mensur Suljović]]''' 88.20 || {{dart score|3|0}} || Stef Kosters 81.74 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
 | '''42''' || [[Ritchie Edhouse]] ||  || [[Darius Labanauskas]] ||  ||  ||  ||  || 
 |-
@@ -1697,11 +1697,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team06 = {{PDCFlag|Andras Borbely|avg=82.90}}
 | RD1-score06= 0
 | RD1-seed07 = &nbsp;
-| RD1-team07 = {{PDCFlag|Mensur Suljovic|avg=}}
-| RD1-score07=
+| RD1-team07 = {{PDCFlag|Mensur Suljović|avg=88.20}}
+| RD1-score07= 3
 | RD1-seed08 = Q
-| RD1-team08 = {{PDCFlag|Stef Kosters|avg=}}
-| RD1-score08=
+| RD1-team08 = {{PDCFlag|Stef Kosters|avg=81.74}}
+| RD1-score08= 0
 | RD1-seed09 = 15
 | RD1-team09 = {{PDCFlag|Danny Noppert|avg=}}
 | RD1-score09=
@@ -1736,8 +1736,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed03 = 31
 | RD2-team03 = {{PDCFlag|Daryl Gurney|avg=}}
 | RD2-score03=
-| RD2-seed04 =
-| RD2-team04 = {{PDCFlag||avg=}}
+| RD2-seed04 = &nbsp;
+| RD2-team04 = {{PDCFlag|Mensur Suljović|avg=}}
 | RD2-score04=
 | RD2-seed05 =
 | RD2-team05 = {{PDCFlag||avg=}}
@@ -2174,7 +2174,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|United States}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Austria}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Austria}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Hong Kong}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2211,7 +2211,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 40 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 41 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
