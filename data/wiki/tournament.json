@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-17T21:11:53Z",
+ "fetched_at": "2026-12-17T22:17:16Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392122583,
+ "revid": 1392133042,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1017,7 +1017,20 @@
     3,
     0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
    "date": "2026-12-17",
    "time": "19:00",
    "match_no": 46
@@ -2103,7 +2116,7 @@
      "wiki": "Gerwyn Price",
      "country": "WAL",
      "seed": 3,
-     "avg": null,
+     "avg": 90.11,
      "bold": false
     },
     {
@@ -2111,13 +2124,13 @@
      "wiki": "Raymond Smith (darts player)",
      "country": "AUS",
      "seed": null,
-     "avg": null,
+     "avg": 92.52,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
    "sets": null,
    "date": "2026-12-17",
@@ -3328,7 +3341,14 @@
    "round": "R2",
    "index": 24,
    "p": [
-    null,
+    {
+     "name": "Raymond Smith",
+     "wiki": "Raymond Smith (darts player)",
+     "country": "AUS",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Alan Soutar",
      "wiki": "Alan Soutar",

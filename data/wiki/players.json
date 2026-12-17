@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T22:06:28Z",
+ "fetched_at": "2026-12-17T22:17:16Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4514,13 +4514,7 @@
   },
   "bradley-brooks": {
    "wiki_title": "Bradley Brooks",
-   "revid": 1392113758,
-   "nickname": "\"Bam Bam\"",
-   "birth_date": "2000-02-20",
-   "birth_place": "Blackburn, Lancashire, England",
-   "darts": "23g Shot! Signature",
-   "throws": "Right-handed",
-   "walk_on": "Life is a Highway by Rascal Flatts",
+   "revid": 1392132679,
    "timeline": {
     "years": [
      "2018",
@@ -4633,9 +4627,7 @@
       ]
      }
     ]
-   },
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_%28cropped%29.jpg/330px-Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "image_file": "Bradley_Brooks_2019-09-07_PDC_European_Darts_Matchplay_(cropped).jpg"
+   }
   },
   "paul-krohne": {
    "wiki_title": "Paul Krohne",
@@ -12508,7 +12500,7 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1390983815,
+   "revid": 1392132991,
    "nickname": "\"The Iceman\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly, Wales",
@@ -12529,7 +12521,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -12547,7 +12540,8 @@
        "QF",
        "3R",
        "QF",
-       "2R"
+       "2R",
+       "1R"
       ]
      },
      {
@@ -12565,7 +12559,8 @@
        "2R",
        "WD",
        "2R",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -12583,7 +12578,8 @@
        "5R",
        "4R",
        "4R",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -12601,7 +12597,8 @@
        "2R",
        "2R",
        "QF",
-       "F"
+       "F",
+       ""
       ]
      },
      {
@@ -12619,7 +12616,8 @@
        "F",
        "2R",
        "QF",
-       "F"
+       "F",
+       ""
       ]
      },
      {
@@ -12637,7 +12635,8 @@
        "QF",
        "1R",
        "1R",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -12655,7 +12654,8 @@
        "2R",
        "DNQ",
        "SF",
-       "W"
+       "W",
+       ""
       ]
      },
      {
@@ -12673,7 +12673,8 @@
        "2R",
        "1R",
        "SF",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -12691,7 +12692,8 @@
        "F",
        "7th",
        "SF",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -12709,7 +12711,8 @@
        "W",
        "WD",
        "F",
-       "DNP"
+       "DNP",
+       ""
       ]
      },
      {
@@ -12727,7 +12730,8 @@
        "2R",
        "2R",
        "SF",
-       "F"
+       "F",
+       ""
       ]
      },
      {
@@ -12739,6 +12743,7 @@
        "DNQ",
        "DNQ",
        "SF",
+       "NH",
        "NH",
        "NH",
        "NH",
@@ -12763,6 +12768,7 @@
        "5",
        "10",
        "12",
+       "",
        ""
       ]
      }

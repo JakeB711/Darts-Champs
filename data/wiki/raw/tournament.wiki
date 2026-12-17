@@ -221,7 +221,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 (''Top 32 seeded'')
 # '''{{flagathlete|[[Luke Littler]]|ENG}}'''
 # '''{{flagathlete|[[Gian van Veen]]|NED}}'''
-# '''{{flagathlete|[[Gerwyn Price]]|WAL}}'''
+# {{flagathlete|[[Gerwyn Price]]|WAL}} ''(first round)''
 # '''{{flagathlete|[[Luke Humphries]]|ENG}}'''
 # {{flagathlete|[[Jonny Clayton]]|WAL}} ''(first round)''
 # '''{{flagathlete|[[Michael van Gerwen]]|NED}}'''
@@ -342,7 +342,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Ben Robb]]|NZL}}'''
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
-* '''{{flagathlete|Jesús Sálate|ARG}}'''
+* {{flagathlete|Jesús Sálate|ARG}} ''(first round)''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * '''{{flagathlete|[[Adam Sevada]]|USA}}'''
 * '''{{flagathlete|[[Fallon Sherrock]]|ENG}}'''
@@ -635,7 +635,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''45''' || rowspan="4" | 1 || '''[[Bradley Brooks]]''' 82.68 || {{dart score|3|2}} || Paul Krohne 83.13 || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|0}} 
 |-
-| '''46''' || [[Jermaine Wattimena]] ||  || Jesús Sálate ||  ||  ||  ||  || 
+| '''46''' || '''[[Jermaine Wattimena]]''' 91.94 || {{dart score|3|0}} || Jesús Sálate 88.25 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
 | '''47''' || [[Gerwyn Price]] ||  || [[Raymond Smith (darts player)|Raymond Smith]] ||  ||  ||  ||  || 
 |-
@@ -1889,11 +1889,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | boldwinner = high
 
 | RD1-seed01 = 3
-| RD1-team01 = {{PDCFlag|Gerwyn Price|avg=}}
-| RD1-score01=
+| RD1-team01 = {{PDCFlag|Gerwyn Price|avg=90.11}}
+| RD1-score01= 2
 | RD1-seed02 = Q
-| RD1-team02 = {{PDCFlag|Raymond Smith|avg=}}
-| RD1-score02=
+| RD1-team02 = {{PDCFlag|Raymond Smith|avg=92.52}}
+| RD1-score02= 3
 | RD1-seed03 = &nbsp;
 | RD1-team03 = {{PDCFlag|Alan Soutar|avg=96.69}}
 | RD1-score03= 3
@@ -1936,8 +1936,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team16 = {{PDCFlag|Man Lok Leung|avg=}}
 | RD1-score16=
 
-| RD2-seed01 =
-| RD2-team01 = {{PDCFlag||avg=}}
+| RD2-seed01 = Q
+| RD2-team01 = {{PDCFlag|Raymond Smith|avg=}}
 | RD2-score01=
 | RD2-seed02 = &nbsp;
 | RD2-team02 = {{PDCFlag|Alan Soutar|avg=}}
