@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T15:59:57Z",
+ "fetched_at": "2026-12-18T16:21:47Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392246923,
+ "revid": 1392249178,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1475,7 +1475,7 @@
      "wiki": "Peter Wright (darts player)",
      "country": "SCO",
      "seed": null,
-     "avg": null,
+     "avg": 89.0,
      "bold": false
     },
     {
@@ -1483,13 +1483,13 @@
      "wiki": "Henry Coates",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 99.17,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    3
    ],
    "sets": [
     [
@@ -1498,6 +1498,14 @@
     ],
     [
      1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
      3
     ]
    ],
@@ -3255,7 +3263,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Henry Coates",
+     "wiki": "Henry Coates",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
