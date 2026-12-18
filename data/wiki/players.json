@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T00:04:57Z",
+ "fetched_at": "2026-12-18T05:45:56Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -12012,7 +12012,7 @@
   },
   "raymond-van-barneveld": {
    "wiki_title": "Raymond van Barneveld",
-   "revid": 1390985594,
+   "revid": 1392157167,
    "nickname": "\"Barney\"",
    "birth_date": "1967-04-20",
    "birth_place": "The Hague, Netherlands",
@@ -12468,8 +12468,8 @@
      }
     ]
    },
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Raymond_van_Barneveld_in_2019.png/330px-Raymond_van_Barneveld_in_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "image_file": "Raymond_van_Barneveld_in_2019.png"
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Raymond_van_Barneveld_Dec2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "image_file": "Raymond_van_Barneveld_Dec2026.png"
   },
   "gemma-hayter": {
    "wiki_title": "Gemma Hayter (darts player)",
@@ -12787,7 +12787,7 @@
   },
   "raymond-smith": {
    "wiki_title": "Raymond Smith (darts player)",
-   "revid": 1392143683,
+   "revid": 1392164295,
    "nickname": "\"Guru\"",
    "birth_date": "1979-12-06",
    "birth_place": "Brisbane, Australia",
