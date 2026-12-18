@@ -270,7 +270,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Charlie Manby]]|ENG}}'''
 # '''{{flagathlete|[[Richard Veenstra]]|NED}}'''
 # {{flagathlete|Tom Bissell|ENG}} ''(first round)''
-# '''{{flagathlete|[[Mickey Mansell]]|IRL}}'''
+# {{flagathlete|[[Mickey Mansell]]|IRL}} ''(first round)''
 # {{flagathlete|[[Brendan Dolan]]|IRL}} ''(first round)''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
@@ -679,7 +679,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=|flag=IRL}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||
+| '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=84.27|flag=IRL}} || {{dart score|0|3}} || {{PDCFlag|Cam Crabtree|avg=86.80|b=1}} || {{dart score|1|3}} || {{dart score|2|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
 | '''54''' || {{PDCFlag|Keane Barry|avg=}} ||  || {{PDCFlag|Fallon Sherrock|avg=}} ||  ||  ||  ||  ||
 |-
