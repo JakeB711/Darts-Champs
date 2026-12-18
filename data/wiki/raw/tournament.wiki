@@ -664,7 +664,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''51''' || {{PDCFlag|Peter Wright|avg=89.00}} || {{dart score|1|3}} || {{PDCFlag|Henry Coates|avg=99.17|b=1}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|0|3}} || {{n/a}}
 |-
-| '''52''' || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Mario Vandenbogaerde|avg=}} || {{dart score|2|3}} || {{dart score|3|0}} ||  ||  ||
+| '''52''' || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Mario Vandenbogaerde|avg=}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} ||  ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
