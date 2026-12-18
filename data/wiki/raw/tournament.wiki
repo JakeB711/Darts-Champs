@@ -383,13 +383,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''01''' || rowspan="4" | 1 || '''[[Joe Cullen (darts player)|Joe Cullen]]''' 96.96 || {{dart score|3|1}} || [[Tommy Morris]] 91.54 || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|0}} || {{n/a}}
+| '''01''' || rowspan="4" | 1 || {{PDCFlag|Joe Cullen|avg=96.96|b=1}} || {{dart score|3|1}} || {{PDCFlag|Tommy Morris|avg=91.54}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''02''' || '''[[Max Hopp]]''' 97.73 || {{dart score|3|2}} || Greg Ritchie 93.94 || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|0}}
+| '''02''' || {{PDCFlag|Max Hopp|avg=97.73|b=1}} || {{dart score|3|2}} || {{PDCFlag|Greg Ritchie|avg=93.94}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|0}}
 |-
-| '''03''' || '''[[Luke Littler]]''' 102.10 || {{dart score|3|0}} || [[Christian Kist]] 91.75 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
+| '''03''' || {{PDCFlag|Luke Littler|avg=102.10|b=1}} || {{dart score|3|0}} || {{PDCFlag|Christian Kist|avg=91.75}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
 |-
-| '''04''' || '''[[Jeffrey de Graaf]]''' 94.98 || {{dart score|3|0}} || David Fidler 86.31 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
+| '''04''' || '''{{PDCFlag|Jeffrey de Graaf|avg=94.98|b=1}}''' || {{dart score|3|0}} || {{PDCFlag|David Fidler|avg=86.31}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -407,13 +407,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''05''' || rowspan="4" | 1 || '''[[Scott Williams (darts player)|Scott Williams]]''' 93.59 || {{dart score|3|0}} || [[Jeffrey de Zwaan]] 85.27 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''05''' || rowspan="4" | 1 || '''{{PDCFlag|Scott Williams|avg=93.59|b=1}}''' || {{dart score|3|0}} || {{PDCFlag|Jeffrey de Zwaan|avg=85.27}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''06''' || [[Cameron Menzies]] 88.57|| {{dart score|0|3}} || '''Jack Drayton''' 89.84|| {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|0|3}} ||  colspan=2{{n/a}}
+| '''06''' || {{PDCFlag|Cameron Menzies|avg=88.57}} || {{dart score|0|3}} || {{PDCFlag|Jack Drayton|avg=89.84|b=1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|0|3}} ||  colspan=2{{n/a}}
 |-
-| '''07''' || '''[[Callan Rydz]]''' 93.24|| {{dart score|3|0}} || [[Kaya Baysal]] 92.91 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''07''' || {{PDCFlag|Callan Rydz|avg= 93.24|b=1}}|| {{dart score|3|0}} || {{PDCFlag|Kaya Baysal|avg=92.91}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''08''' || '''[[Wessel Nijman]]''' 95.55 || {{dart score|3|2}} || [[Jamai van den Herik]] 93.05|| {{dart score|3|2}}  || {{dart score|3|0}}  || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|3|0}}
+| '''08''' || {{PDCFlag|Wessel Nijman|avg=95.55|b=1}} || {{dart score|3|2}} || {{PDCFlag|Jamai van den Herik|avg=|93.05}}|| {{dart score|3|2}}  || {{dart score|3|0}}  || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|3|0}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -428,13 +428,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''09''' || rowspan="4" | 1 || [[Maik Kuivenhoven]] 83.49 || {{dart score|2|3}} || '''[[Adam Sevada]]''' 87.51 || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|1|3}}
+| '''09''' || rowspan="4" | 1 || {{PDCFlag|Maik Kuivenhoven|avg=83.49}} || {{dart score|2|3}} || {{PDCFlag|Adam Sevada|avg=87.51|b=1}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|1|3}}
 |-
-| '''10''' || '''[[Niels Zonneveld]]''' 97.73 || {{dart score|3|0}} || [[Gary Mawson]] 86.42 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|1}} || colspan=2{{n/a}}
+| '''10''' || {{PDCFlag|Niels Zonneveld|avg=97.73|b=1}}|| {{dart score|3|0}} || {{PDCFlag|Gary Mawson|avg=86.42}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''11''' || [[James Wade]] 83.34 || {{dart score|0|3}} || '''[[Beau Greaves]]''' 94.81 || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
+| '''11''' || {{PDCFlag|James Wade|avg=83.34}} || {{dart score|0|3}} || {{PDCFlag|Beau Greaves|avg=94.81|b=1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
-| '''12''' || '''[[Gabriel Clemens]]''' 89.86 || {{dart score|3|2}} || [[Mal Cuming]] 92.18 || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
+| '''12''' || {{PDCFlag|Gabriel Clemens|avg=89.86|b=1}} || {{dart score|3|2}} || {{PDCFlag|Mal Cuming|avg=92.18}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
 |}
 {{hidden end}}
 
@@ -452,13 +452,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''13''' || rowspan="4" | 1 || '''[[Ian White (darts player)|Ian White]]''' 96.39 || {{dart score|3|0}} || [[Kam Weng Cheng]] 85.97 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''13''' || rowspan="4" | 1 || {{PDCFlag|Ian White|avg=96.39|b=1}} || {{dart score|3|0}} || {{PDCFlag|Kam Weng Cheng|avg=85.97}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''14''' || '''[[Connor Scutt]]''' 100.10 || {{dart score|3|1}} || Carl Wilson 80.76 || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
+| '''14''' || {{PDCFlag|Connor Scutt|avg=100.10|b=1}} || {{dart score|3|1}} || {{PDCFlag|Carl Wilson|avg=80.76}} || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
 |-
-| '''15''' || '''[[Andrew Gilding]]''' 96.58 || {{dart score|3|0}} || [[Lok Yin Lee]] 84.91 || {{dart score|3|1}} || {{dart score|3|2}} ||  {{dart score|3|1}} || colspan=2{{n/a}}
+| '''15''' || {{PDCFlag|Andrew Gilding|avg=96.58|b=1}} || {{dart score|3|0}} || {{PDCFlag|Lok Yin Lee|avg=84.91}} || {{dart score|3|1}} || {{dart score|3|2}} ||  {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''16''' || [[Chris Dobey]] 96.58|| {{dart score|2|3}} || '''[[Cor Dekker]]''' 91.98 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|2|4}}
+| '''16''' || {{PDCFlag|Chris Dobey|avg=96.58}} || {{dart score|2|3}} || {{PDCFlag|Cor Dekker|avg=91.98|b=1}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|2|4}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -473,13 +473,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''17''' || rowspan="4" | 1 || [[Madars Razma]] 85.23 || {{dart score|1|3}} || '''[[Paolo Nebrida]]''' 87.22 || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
+| '''17''' || rowspan="4" | 1 || {{PDCFlag|Madars Razma|avg=85.23}} || {{dart score|1|3}} || {{PDCFlag|Paolo Nebrida|avg 87.22|b=1}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
 |-
-| '''18''' || '''[[Lukas Wenig]]''' 82.42|| {{dart score|3|0}} || [[Vicky Pruim]] 75.31 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''18''' || {{PDCFlag|Lukas Wenig|avg=82.42|b=1}} || {{dart score|3|0}} || {{PDCFlag|Vicky Pruim|avg=75.31}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''19''' || '''[[Gian van Veen]]''' 100.95 || {{dart score|3|0}} || Fred Krueger 78.02 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''19''' || {{PDCFlag|Gian van Veen|avg=100.95|b=1}} || {{dart score|3|0}} || {{PDCFlag|Fred Krueger|avg=78.02}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''20''' || '''[[Gary Anderson (darts player)|Gary Anderson]]''' 93.94 || {{dart score|3|0}} || [[Jurjen van der Velde]] 77.89 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''20''' || {{PDCFlag|Gary Anderson|avg=93.94|b=1}} || {{dart score|3|0}} || {{PDCFlag|Jurjen van der Velde|avg= 77.89}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -497,13 +497,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''21''' || rowspan="4" | 1 || [[Kim Huybrechts]] 86.93 || {{dart score|0|3}} || '''[[Haruki Muramatsu]]''' 92.46 || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|1|3}} || colspan=2{{n/a}}
+| '''21''' || rowspan="4" | 1 || {{PDCFlag|Kim Huybrechts||avg=86.93}} || {{dart score|0|3}} || {{PDCFlag|Haruki Muramatsu|avg=92.46|b=1}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|1|3}} || colspan=2{{n/a}}
 |-
-| '''22''' || '''[[Rob Cross]]''' 97.11 || {{dart score|3|0}} || Derek Coulson 89.81 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
+| '''22''' || {{PDCFlag|Rob Cross|avg=97.11|b=1}} || {{dart score|3|0}} || {{PDCFlag|Derek Coulson|avg=89.81}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''23''' || '''[[Ross Smith (darts player)|Ross Smith]]''' 99.47 || {{dart score|3|1}} || [[Rusty-Jake Rodriguez]] 90.57 || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
+| '''23''' || {{PDCFlag|Ross Smith|avg=99.47|b=1}} || {{dart score|3|1}} || {{PDCFlag|Rusty-Jake Rodriguez|avg= 90.57}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{n/a}}
 |-
-| '''24''' || '''[[Michael Smith (darts player)|Michael Smith]]''' 105.98 || {{dart score|3|0}} || Brody Klinge 89.30 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''24''' || {{PDCFlag|Michael Smith|avg=105.98|b=1}} || {{dart score|3|0}} || {{PDCFlag|Brody Klinge|avg=89.30}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -521,15 +521,15 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''25''' || rowspan="4" | 1 || '''[[Justin Hood (darts player)|Justin Hood]]''' 93.60 || {{dart score|3|1}} || [[Daniel Larsson (darts player)|Daniel Larsson]] 86.80 || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{n/a}}
+| '''25''' || rowspan="4" | 1 || {{PDCFlag|Justin Hood|avg=93.60|b=1}} || {{dart score|3|1}} || {{PDCFlag|Daniel Larsson |avg=86.80}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''26''' || '''[[Daryl Gurney]]''' 88.41 || {{dart score|3|0}} || András Borbély 82.90 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''26''' || {{PDCFlag|Daryl Gurney|avg=88.41|b=1}} || {{dart score|3|0}} || {{PDCFlag|András Borbély|avg= 82.90}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 
 |-
-| '''27''' || '''[[Alan Soutar]]''' 96.69 || {{dart score|3|0}} || [[Alexander Merkx]] 89.03 || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''27''' || '{{PDCFlag|Alan Soutar|avg=96.69|b=1}} || {{dart score|3|0}} || {{PDCFlag|Alexander Merkx|avg=89.03}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 
 |-
-| '''28''' || '''[[Ryan Searle (darts player)|Ryan Searle]]''' 95.96 || {{dart score|3|2}} || [[Tom Sykes (darts player)|Tom Sykes]] 100.30 || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|6|5}}
+| '''28''' || {{PDCFlag|Ryan Searle|avg=95.96|b=1}} || {{dart score|3|2}} ||{{PDCFlag|Tom Sykes|avg=100.30}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|6|5}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -544,13 +544,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''29''' || rowspan="4" | 1 || [[Cristo Reyes]] 86.46 || {{dart score|1|3}} || '''[[Archie Self]]''' 88.31 || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|1|3}} || {{n/a}}
+| '''29''' || rowspan="4" | 1 || {{PDCFlag|Cristo Reyes|avg=86.46}} || {{dart score|1|3}} || {{PDCFlag|Archie Self|avg=88.31|b=1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|1|3}} || {{n/a}}
 |-
-| '''30''' || [[James Hurrell]] 90.50 || {{dart score|2|3}} || '''[[Charlie Manby]]''' 90.69 || {{dart score|0|3}} || {{dart score|3|1}} ||  {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|5|6}}
+| '''30''' || {{PDCFlag|James Hurrell|avg=90.50}} || {{dart score|2|3}} || {{PDCFlag|Charlie Manby|avg=90.69|b=1}} || {{dart score|0|3}} || {{dart score|3|1}} ||  {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|5|6}}
 |-
-| '''31''' || [[Jonny Clayton]] 93.62 || {{dart score|2|3}} || '''Joe Hunt''' 87.45 || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|1|3}}
+| '''31''' || {{PDCFlag|Jonny Clayton|avg=93.62}} || {{dart score|2|3}} || {{PDCFlag|Joe Hunt|avg=87.45|b=1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|1|3}}
 |-
-| '''32''' || '''[[Damon Heta]]''' 92.09 || {{dart score|3|2}} || Anton Östlund 86.92 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|4|2}}
+| '''32''' || {{PDCFlag|Damon Heta|avg=92.09|b=1}} || {{dart score|3|2}} || {{PDCFlag|Anton Östlund|avg=86.92}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|4|2}}
 |}
 {{hidden end}}
 
@@ -568,13 +568,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''33''' || rowspan="4" | 1 || [[Sebastian Białecki]] 89.70 || {{dart score|1|3}} || '''[[Christian Perez (darts player)|Christian Perez]]''' 93.10 || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|0|3}} || {{n/a}}
+| '''33''' || rowspan="4" | 1 || {{PDCFlag|Sebastian Białecki|avg=89.70}} || {{dart score|1|3}} || {{PDCFlag|Christian Perez||avg=93.10|b=1}}|| {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|0|3}} || {{n/a}}
 |-
-| '''34''' || '''[[Rob Owen (darts player)|Rob Owen]]''' 104.01 || {{dart score|3|0}} || [[David Cameron (darts player)|David Cameron]] 92.53 || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
+| '''34''' || {{PDCFlag|Rob Owen|avg=104.01|b=1}} || {{dart score|3|0}} || {{PDCFlag|David Cameron|avg=92.53}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''35''' || '''[[Kevin Doets]]''' 84.45 || {{dart score|3|0}} || Dawid Herberg 74.10 || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
+| '''35''' || {{PDCFlag|Kevin Doets|avg=84.45|b=1}} || {{dart score|3|0}} || {{PDCFlag|Dawid Herberg|avg=74.10}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''36''' || [[Josh Rock]] 86.97 || {{dart score|1|3}} || '''[[Adam Gawlas]]''' 89.90 || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|1|3}} || {{n/a}}
+| '''36''' || {{PDCFlag|Josh Rock|avg=86.97}} || {{dart score|1|3}} ||{{PDCFlag|Adam Gawlas|avg=89.90|b=1}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|1|3}} || {{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -589,13 +589,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''37''' || rowspan="4" | 1 || '''[[Karel Sedláček]]''' 80.93 || {{dart score|3|0}} || [[David Munyua]] 76.27 || {{dart score|3|0}} ||{{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
+| '''37''' || rowspan="4" | 1 || {{PDCFlag|Karel Sedláček|avg=80.93|b=1}} || {{dart score|3|0}} || {{PDCFlag|David Munyua|avg=76.27}} || {{dart score|3|0}} ||{{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''38''' || '''[[Raymond van Barneveld]]''' 84.73 || {{dart score|3|1}} || [[Gemma Hayter (darts player)|Gemma Hayter]] 72.82 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
+| '''38''' || {{PDCFlag|Raymond van Barneveld|avg=84.73|b=1}} || {{dart score|3|1}} || {{PDCFlag|Gemma Hayter|avg= 72.82}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''39''' || '''[[Luke Humphries]]''' 96.76 || {{dart score|3|0}} || [[Owen Bates]] 91.84 || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
+| '''39''' || {{PDCFlag|Luke Humphries|avg= 96.76|b=1}} || {{dart score|3|0}} || {{PDCFlag|Owen Bates|avg= 91.84}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''40''' || '''[[Niko Springer]]''' 91.25 || {{dart score|3|2}} || Tom Bissell 84.55 || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
+| '''40''' || {{PDCFlag|Niko Springer|avg= 91.25|b=1}} || {{dart score|3|2}} || {{PDCFlag|Tom Bissell |avg=84.55}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|5|3}}
 |}
 {{hidden end}}
 
@@ -613,13 +613,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''41''' || rowspan="4" | 1 || '''[[Mensur Suljović]]''' 88.20 || {{dart score|3|0}} || Stef Kosters 81.74 || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
+| '''41''' || rowspan="4" | 1 || {{PDCFlag|Mensur Suljović|avg= 88.20|b=1}} || {{dart score|3|0}} || {{PDCFlag|Stef Kosters |avg=81.74}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} ||  colspan=2{{n/a}}
 |-
-| '''42''' || '''[[Ritchie Edhouse]]''' 92.25 || {{dart score|3|1}} || [[Darius Labanauskas]] 88.36 || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
+| '''42''' || {{PDCFlag|Ritchie Edhouse|avg= 92.25|b=1}} || {{dart score|3|1}} || {{PDCFlag|Darius Labanauskas|avg= 88.36}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''43''' || '''[[Dirk van Duijvenbode]]''' 88.92 || {{dart score|3|1}} || Rudie van Staden 88.83 || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
+| '''43''' || {{PDCFlag|Dirk van Duijvenbode|avg=88.92|b=1}} || {{dart score|3|1}} || {{PDCFlag|Rudie van Staden|avg=88.83}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''44''' || '''[[Stephen Bunting]]''' 86.20 || {{dart score|3|0}} || [[Motomu Sakai]] 82.87 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
+| '''44''' || {{PDCFlag|Stephen Bunting|avg= 86.20|b=1}} || {{dart score|3|0}} || {{PDCFlag|Motomu Sakai|avg=82.87}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -634,13 +634,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''45''' || rowspan="4" | 1 || '''[[Bradley Brooks]]''' 82.68 || {{dart score|3|2}} || [[Paul Krohne]] 83.13 || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|0}} 
+| '''45''' || rowspan="4" | 1 || {{PDCFlag|Bradley Brooks|avg= 82.68|b=1}} || {{dart score|3|2}} || {{PDCFlag|Paul Krohne|avg= 83.13}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|0}} 
 |-
-| '''46''' || '''[[Jermaine Wattimena]]''' 91.94 || {{dart score|3|0}} || Jesús Sálate 88.25 || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
+| '''46''' || {{PDCFlag|Jermaine Wattimena|avg= 91.94|b=1}} || {{dart score|3|0}} || {{PDCFlag|Jesús Sálate|avg= 88.25}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} ||  colspan=2{{n/a}}
 |-
-| '''47''' || [[Gerwyn Price]] 90.11 || {{dart score|2|3}} || '''[[Raymond Smith (darts player)|Raymond Smith]]''' 92.52 || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|1|3}}
+| '''47''' || {{PDCFlag|Gerwyn Price|avg= 90.11}} || {{dart score|2|3}} || {{PDCFlag|Raymond Smith|avg= 92.52|b=1}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|1|3}}
 |-
-| '''48''' || '''[[Ricky Evans (darts player)|Ricky Evans]]''' 88.27 || {{dart score|3|0}} || [[Darryl Pilgrim]] 86.10 || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''48''' || {{PDCFlag|Ricky Evans|avg= 88.27|b=1}} || {{dart score|3|0}} || {{PDCFlag|Darryl Pilgrim|avg=86.10}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -658,13 +658,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''49''' || rowspan="4" | 1 || [[Brendan Dolan]] ||  || Ryuta Arihara ||  ||  ||  ||  ||
+| '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} ||  ||  ||  ||  ||
 |-
-| '''50''' || [[Ryan Joyce]] ||  || Leon Weber ||  ||  ||  ||  ||
+| '''50''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Leon Weber|avg=}} ||  ||  ||  ||  ||
 |-
-| '''51''' || [[Peter Wright (darts player)|Peter Wright]] ||  || [[Henry Coates]] ||  ||  ||  ||  ||
+| '''51''' || {{PDCFlag|Peter Wright|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} ||  ||  ||  ||  ||
 |-
-| '''52''' || [[Martin Schindler]] ||  || [[Mario Vandenbogaerde]] ||  ||  ||  ||  ||
+| '''52''' || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Mario Vandenbogaerde|avg=}} ||  ||  ||  ||  ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -679,13 +679,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''53''' || rowspan="4" | 1 || [[Mickey Mansell]] ||  || [[Cam Crabtree]] ||  ||  ||  ||  ||
+| '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||
 |-
-| '''54''' || [[Keane Barry]] ||  || [[Fallon Sherrock]] ||  ||  ||  ||  ||
+| '''54''' || {{PDCFlag|Keane Barry|avg=}} ||  || {{PDCFlag|Fallon Sherrock|avg=}} ||  ||  ||  ||  ||
 |-
-| '''55''' || [[Michael van Gerwen]] ||  || José Marquês ||  ||  ||  ||  ||
+| '''55''' || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|José Marquês|avg=}} ||  ||  ||  ||  ||
 |-
-| '''56''' || [[William O'Connor (darts player)|William O’Connor]] ||  || Lihao Wen ||  ||  ||  ||  ||
+| '''56''' || {{PDCFlag|William O'Connor|avg=}} ||  || {{PDCFlag|Lihao Wen|avg=}} ||  ||  ||  ||  ||
 |}
 {{hidden end}}
 
@@ -703,13 +703,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''57''' || rowspan="4" | 1 || [[Richard Veenstra]] ||  || [[Man Lok Leung]] ||  ||  ||  ||  ||
+| '''57''' || rowspan="4" | 1 || {{PDCFlag|Richard Veenstra|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  ||
 |-
-| '''58''' || [[Dave Chisnall]] ||  || [[Lisa Ashton]] ||  ||  ||  ||  ||
+| '''58''' || {{PDCFlag|Dave Chisnall|avg=}} ||  || {{PDCFlag|Lisa Ashton|avg=}} ||  ||  ||  ||  ||
 |-
-| '''59''' || [[Krzysztof Ratajski]] ||  || [[Jim Long (darts player)|Jim Long]] ||  ||  ||  ||  ||
+| '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  || {{PDCFlag|Jim Long|avg=}} ||  ||  ||  ||  ||
 |-
-| '''60''' || [[Danny Noppert]] ||  || Brayden Hall ||  ||  ||  ||  ||
+| '''60''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Brayden Hall|avg=}} ||  ||  ||  ||  ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -724,13 +724,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''61''' || rowspan="4" | 1 || [[Mike De Decker]] ||  || [[Nitin Kumar]] ||  ||  ||  ||  ||
+| '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} ||  ||  ||  ||  ||
 |-
-| '''62''' || [[Ricardo Pietreczko]] ||  || [[Daniel Klose]] ||  ||  ||  ||  ||
+| '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} ||  ||  ||  ||  ||
 |-
-| '''63''' || [[Nathan Aspinall]] ||  || [[Jimmy van Schie]] ||  ||  ||  ||  ||
+| '''63''' || {{PDCFlag|Nathan Aspinall|avg=}} ||  || {{PDCFlag|Jimmy van Schie|avg=}} ||  ||  ||  ||  ||
 |-
-| '''64''' || [[Luke Woodhouse]] ||  || [[Ben Robb]] ||  ||  ||  ||  ||
+| '''64''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Ben Robb|avg=}} ||  ||  ||  ||  ||
 |}
 {{hidden end}}
 

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T05:45:56Z",
+ "fetched_at": "2026-12-18T11:26:51Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4639,7 +4639,7 @@
   },
   "paul-krohne": {
    "wiki_title": "Paul Krohne",
-   "revid": 1392113657,
+   "revid": 1392221602,
    "birth_date": "2000-12-27",
    "birth_place": "Dortmund, Germany",
    "hometown": "Münster, Germany",
@@ -12508,8 +12508,8 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1392132991,
-   "nickname": "\"The Iceman\"",
+   "revid": 1392219776,
+   "nickname": "\"The Iceman\" , \"Gezzy\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly, Wales",
    "darts": "23g Red Dragon Signature",
@@ -12787,7 +12787,7 @@
   },
   "raymond-smith": {
    "wiki_title": "Raymond Smith (darts player)",
-   "revid": 1392164295,
+   "revid": 1392220414,
    "nickname": "\"Guru\"",
    "birth_date": "1979-12-06",
    "birth_place": "Brisbane, Australia",
@@ -16686,6 +16686,98 @@
    },
    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Lisa_Ashton_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "image_file": "Lisa_Ashton_2025.png"
+  },
+  "robert-owen": {
+   "wiki_title": "Robert Owen (darts player)",
+   "revid": 1391885234,
+   "nickname": "\"Stack Attack\"",
+   "birth_date": "1984-09-23",
+   "birth_place": "Ogmore Valley, Wales",
+   "hometown": "Lewistown, Bridgend, Wales",
+   "darts": "23g Red Dragon",
+   "throws": "Right-handed",
+   "walk_on": "\"Believer\" by Imagine Dragons",
+   "timeline": {
+    "years": [
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "rows": [
+     {
+      "event": "World Championship",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "1R",
+       "DNQ",
+       "4R",
+       "DNQ"
+      ]
+     },
+     {
+      "event": "World Masters",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "Prel."
+      ]
+     },
+     {
+      "event": "UK Open",
+      "results": [
+       "DNQ",
+       "SF",
+       "3R",
+       "1R",
+       "1R",
+       "3R",
+       "6R",
+       "3R"
+      ]
+     },
+     {
+      "event": "Players Championship Finals",
+      "results": [
+       "1R",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "2R"
+      ]
+     },
+     {
+      "event": "Year-end ranking (PDC)",
+      "results": [
+       "80",
+       "76",
+       "74",
+       "",
+       "116",
+       "59",
+       "63",
+       ""
+      ]
+     }
+    ]
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Robert_Owen.png/330px-Robert_Owen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Robert_Owen.png"
   }
  }
 }
