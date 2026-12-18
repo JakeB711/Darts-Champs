@@ -1,10 +1,10 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T12:00:29Z",
+ "fetched_at": "2026-12-18T12:22:20Z",
  "matches": [
   {
    "id": "sr:sport_event:77222458",
-   "start_time": "2026-12-18T12:45:00+00:00",
+   "start_time": "2026-12-18T12:50:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
