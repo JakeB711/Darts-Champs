@@ -2147,9 +2147,9 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 24 || 3 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 25 || 3 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 7 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 8 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 5 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2157,7 +2157,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Ireland}} || 4 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Ireland}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Sweden}} || 4 || 1 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2212,7 +2212,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 52 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 56 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
