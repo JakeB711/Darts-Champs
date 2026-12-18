@@ -330,7 +330,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Daniel Larsson (darts player)|Daniel Larsson]]|SWE}} ''(first round)''
 * {{flagathlete|[[Lok Yin Lee]]|HKG}} ''(first round)''
 * '''{{flagathlete|[[Man Lok Leung]]|HKG}}'''
-* '''{{flagathlete|José Marquês|POR}}'''
+* {{flagathlete|José Marquês|POR}} ''(first round)''
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
 * {{flagathlete|[[David Munyua]]|KEN}} ''(first round)''
 * '''{{flagathlete|[[Haruki Muramatsu]]|JPN}}'''
