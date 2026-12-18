@@ -1510,9 +1510,9 @@
     "Mansell, Mickey",
     "Crabtree, Cam"
    ],
-   "start": "2026-12-18T19:15:00.000Z",
+   "start": "2026-12-18T19:19:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.57,
@@ -1582,7 +1582,7 @@
     "van Gerwen, Michael",
     "Marques, Jose"
    ],
-   "start": "2026-12-18T21:15:00.000Z",
+   "start": "2026-12-18T21:25:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1618,7 +1618,7 @@
     "O’Connor, William",
     "Wen, Lihao"
    ],
-   "start": "2026-12-18T22:15:00.000Z",
+   "start": "2026-12-18T22:25:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
