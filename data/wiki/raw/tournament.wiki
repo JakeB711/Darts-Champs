@@ -1953,8 +1953,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed05 = 14
 | RD2-team05 = {{PDCFlag|Ryan Searle|avg=}}
 | RD2-score05=
-| RD2-seed06 =
-| RD2-team06 = {{PDCFlag||avg=}}
+| RD2-seed06 = Q
+| RD2-team06 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD2-score06=
 | RD2-seed07 =
 | RD2-team07 = {{PDCFlag||avg=}}
