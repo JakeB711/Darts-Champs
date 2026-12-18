@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   ={{ubl|'''170'''|{{PDCFlag|Scott Williams}}|{{PDCFlag|Chris Dobey}}|{{PDCFlag|Jonny Clayton}}|{{PDCFlag|Ricky Evans}}}} 
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 }}
@@ -271,7 +271,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Richard Veenstra]]|NED}}'''
 # {{flagathlete|Tom Bissell|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mickey Mansell]]|IRL}}'''
-# '''{{flagathlete|[[Brendan Dolan]]|NIR}}'''
+# '''{{flagathlete|[[Brendan Dolan]]|IRL}}'''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
@@ -1908,7 +1908,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team06 = {{PDCFlag|Tom Bissell|avg=84.55}}
 | RD1-score06= 2
 | RD1-seed07 = &nbsp;
-|RD1-team07 = {{flagicon|NIR}} [[Brendan Dolan]]| RD1-score07=
+| RD1-team07 = {{PDCFlag|Brendan Dolan|flag=IRL|avg=}}
+| RD1-score07=
 | RD1-seed08 = Q
 | RD1-team08 = {{PDCFlag|Ryuta Arihara|avg=}}
 | RD1-score08=
@@ -2157,7 +2158,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Ireland}} || 3 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Ireland}} || 4 || 0 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Sweden}} || 4 || 1 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2179,7 +2180,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Hong Kong}} || 2 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Northern Ireland}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Philippines}} || 2 || 2 || 0 || 0 || 0 || 0 || 0
 |-

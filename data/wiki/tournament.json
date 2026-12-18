@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T13:48:40Z",
+ "fetched_at": "2026-12-18T13:59:37Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392232743,
+ "revid": 1392233783,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2275,7 +2275,7 @@
     {
      "name": "Brendan Dolan",
      "wiki": "Brendan Dolan",
-     "country": "NIR",
+     "country": "IRL",
      "seed": null,
      "avg": null,
      "bold": false
