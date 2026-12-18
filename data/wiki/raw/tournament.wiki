@@ -658,7 +658,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} ||  ||  ||  ||  ||
+| '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=|flag=IRL}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} ||  ||  ||  ||  ||
 |-
 | '''50''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Leon Weber|avg=}} ||  ||  ||  ||  ||
 |-
@@ -679,7 +679,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||
+| '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=|flag=IRL}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||
 |-
 | '''54''' || {{PDCFlag|Keane Barry|avg=}} ||  || {{PDCFlag|Fallon Sherrock|avg=}} ||  ||  ||  ||  ||
 |-
