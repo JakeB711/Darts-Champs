@@ -348,7 +348,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Fallon Sherrock]]|ENG}}'''
 * '''{{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}'''
 * {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
-* '''{{flagathlete|Leon Weber|GER}}'''
+* {{flagathlete|Leon Weber|GER}} ''(first round)''
 * '''{{flagathlete|Lihao Wen|CHN}}'''
 * {{flagathlete|Carl Wilson|ENG}} ''(first round)''
 * {{flagathlete|[[Jeffrey de Zwaan]]|NED}} ''(first round)''
@@ -660,9 +660,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=91.28|flag=IRL}} || {{dart score|2|3}} || {{PDCFlag|Ryuta Arihara|avg=90.99|b=1}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|2|3}} || {{dart score|3|1}}  || {{dart score|5|6}}
 |-
-| '''50''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Leon Weber|avg=}} ||  ||  ||  ||  ||
+| '''50''' || {{PDCFlag|Ryan Joyce|avg=89.49|b=1}} || {{dart score|3|2}} || {{PDCFlag|Leon Weber|avg=81.87}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}}
 |-
-| '''51''' || {{PDCFlag|Peter Wright|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} ||  ||  ||  ||  ||
+| '''51''' || {{PDCFlag|Peter Wright|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} || {{dart score|1|3}} || {{dart score|1|3}} ||  ||  ||
 |-
 | '''52''' || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Mario Vandenbogaerde|avg=}} ||  ||  ||  ||  ||
 |}
@@ -2148,7 +2148,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 22 || 3 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 23 || 3 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 7 || 1 || 0 || 0 || 0 || 0
 |-
@@ -2213,7 +2213,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 49 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 50 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
