@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T18:11:29Z",
+ "fetched_at": "2026-12-18T18:33:12Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392260446,
+ "revid": 1392263863,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3895,8 +3895,22 @@
    "round": "R4",
    "index": 0,
    "p": [
-    null,
-    null
+    {
+     "name": "Michael van Gerwen",
+     "wiki": "Michael van Gerwen",
+     "country": "NED",
+     "seed": 6,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Jose Marques",
+     "wiki": "",
+     "country": "POR",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -3909,8 +3923,22 @@
    "round": "R4",
    "index": 1,
    "p": [
-    null,
-    null
+    {
+     "name": "Keane Barry",
+     "wiki": "Keane Barry",
+     "country": "IRL",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Fallon Sherrock",
+     "wiki": "Fallon Sherrock",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -3923,8 +3951,22 @@
    "round": "R4",
    "index": 2,
    "p": [
-    null,
-    null
+    {
+     "name": "Ryan Joyce",
+     "wiki": "Ryan Joyce",
+     "country": "ENG",
+     "seed": 27,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Leon Weber",
+     "wiki": "",
+     "country": "GER",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -3937,8 +3979,22 @@
    "round": "R4",
    "index": 3,
    "p": [
-    null,
-    null
+    {
+     "name": "Mike De Decker",
+     "wiki": "Mike De Decker",
+     "country": "BEL",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Nitin Kumar",
+     "wiki": "Nitin Kumar",
+     "country": "IND",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -3951,12 +4007,26 @@
    "round": "R4",
    "index": 4,
    "p": [
-    null,
-    null
+    {
+     "name": "Wessel Nijman",
+     "wiki": "Wessel Nijman",
+     "country": "NED",
+     "seed": 11,
+     "avg": 95.55,
+     "bold": false
+    },
+    {
+     "name": "Jamai van den Herik",
+     "wiki": "Jamai van den Herik",
+     "country": "NED",
+     "seed": null,
+     "avg": 93.05,
+     "bold": false
+    }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": null
   },
@@ -3965,12 +4035,26 @@
    "round": "R4",
    "index": 5,
    "p": [
-    null,
-    null
+    {
+     "name": "Max Hopp",
+     "wiki": "Max Hopp",
+     "country": "GER",
+     "seed": null,
+     "avg": 97.73,
+     "bold": false
+    },
+    {
+     "name": "Greg Ritchie",
+     "wiki": "",
+     "country": "SCO",
+     "seed": null,
+     "avg": 93.94,
+     "bold": false
+    }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": null
   },
@@ -3979,12 +4063,26 @@
    "round": "R4",
    "index": 6,
    "p": [
-    null,
-    null
+    {
+     "name": "Damon Heta",
+     "wiki": "Damon Heta",
+     "country": "AUS",
+     "seed": 22,
+     "avg": 92.09,
+     "bold": false
+    },
+    {
+     "name": "Anton Ostlund",
+     "wiki": "",
+     "country": "SWE",
+     "seed": null,
+     "avg": 86.92,
+     "bold": false
+    }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": null
   },
@@ -3993,8 +4091,22 @@
    "round": "R4",
    "index": 7,
    "p": [
-    null,
-    null
+    {
+     "name": "Dave Chisnall",
+     "wiki": "Dave Chisnall",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Lisa Ashton",
+     "wiki": "Lisa Ashton",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -4007,8 +4119,22 @@
    "round": "QF",
    "index": 0,
    "p": [
-    null,
-    null
+    {
+     "name": "Raymond Smith",
+     "wiki": "Raymond Smith (darts player)",
+     "country": "AUS",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Alan Soutar",
+     "wiki": "Alan Soutar",
+     "country": "SCO",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -4021,8 +4147,22 @@
    "round": "QF",
    "index": 1,
    "p": [
-    null,
-    null
+    {
+     "name": "Niko Springer",
+     "wiki": "Niko Springer",
+     "country": "GER",
+     "seed": 30,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Paolo Nebrida",
+     "wiki": "Paolo Nebrida",
+     "country": "PHI",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -4035,8 +4175,22 @@
    "round": "QF",
    "index": 2,
    "p": [
-    null,
-    null
+    {
+     "name": "Wessel Nijman",
+     "wiki": "Wessel Nijman",
+     "country": "NED",
+     "seed": 11,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Max Hopp",
+     "wiki": "Max Hopp",
+     "country": "GER",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -4049,8 +4203,22 @@
    "round": "QF",
    "index": 3,
    "p": [
-    null,
-    null
+    {
+     "name": "Damon Heta",
+     "wiki": "Damon Heta",
+     "country": "AUS",
+     "seed": 22,
+     "avg": null,
+     "bold": false
+    },
+    {
+     "name": "Raymond van Barneveld",
+     "wiki": "Raymond van Barneveld",
+     "country": "NED",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
@@ -4103,7 +4271,7 @@
  ],
  "bracket_order_reliable": true,
  "notes": [],
- "bracket_blocks": 9,
+ "bracket_blocks": 16,
  "table_matches": 72,
  "prize_money": {
   "W": 1000000,
