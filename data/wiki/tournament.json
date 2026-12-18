@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T17:16:30Z",
+ "fetched_at": "2026-12-18T17:27:34Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392254594,
+ "revid": 1392256281,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1277,7 +1277,7 @@
      "wiki": "Martin Schindler",
      "country": "GER",
      "seed": 12,
-     "avg": null,
+     "avg": 95.98,
      "bold": false
     },
     {
@@ -1285,13 +1285,13 @@
      "wiki": "Mario Vandenbogaerde",
      "country": "BEL",
      "seed": null,
-     "avg": null,
+     "avg": 86.41,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -1301,6 +1301,10 @@
     [
      3,
      0
+    ],
+    [
+     3,
+     1
     ],
     [
      3,
@@ -3226,7 +3230,14 @@
    "round": "R2",
    "index": 14,
    "p": [
-    null,
+    {
+     "name": "Martin Schindler",
+     "wiki": "Martin Schindler",
+     "country": "GER",
+     "seed": 12,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Karel Sedláček",
      "wiki": "Karel Sedláček",
