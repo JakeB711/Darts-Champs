@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T14:10:41Z",
+ "fetched_at": "2026-12-18T14:32:20Z",
  "matches": [
   {
    "id": "sr:sport_event:77222458",
@@ -16,13 +16,13 @@
      "qualifier": "home",
      "seed": null,
      "stats": {
-      "average_3_darts": 92.07,
-      "checkout_percentage": 27.27,
-      "checkouts": 12,
+      "average_3_darts": 91.28,
+      "checkout_percentage": 29.17,
+      "checkouts": 14,
       "checkouts_100s_plus": 0,
       "highest_checkout": 86,
-      "scores_100s_plus": 33,
-      "scores_140s_plus": 22,
+      "scores_100s_plus": 41,
+      "scores_140s_plus": 24,
       "scores_180s": 2
      }
     },
@@ -33,27 +33,27 @@
      "qualifier": "away",
      "seed": null,
      "stats": {
-      "average_3_darts": 90.85,
-      "checkout_percentage": 50,
-      "checkouts": 11,
+      "average_3_darts": 90.99,
+      "checkout_percentage": 46.67,
+      "checkouts": 14,
       "checkouts_100s_plus": 2,
       "highest_checkout": 147,
-      "scores_100s_plus": 34,
-      "scores_140s_plus": 19,
-      "scores_180s": 1
+      "scores_100s_plus": 41,
+      "scores_140s_plus": 23,
+      "scores_180s": 2
      }
     }
    ],
-   "status": "live",
-   "match_status": "started",
+   "status": "closed",
+   "match_status": "ended",
    "home_score": 2,
-   "away_score": 2,
-   "winner_id": null,
+   "away_score": 3,
+   "winner_id": "sr:competitor:1414070",
    "periods": []
   },
   {
    "id": "sr:sport_event:77222282",
-   "start_time": "2026-12-18T14:10:00+00:00",
+   "start_time": "2026-12-18T14:35:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -84,7 +84,7 @@
   },
   {
    "id": "sr:sport_event:77222480",
-   "start_time": "2026-12-18T15:10:00+00:00",
+   "start_time": "2026-12-18T15:30:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -115,7 +115,7 @@
   },
   {
    "id": "sr:sport_event:77222468",
-   "start_time": "2026-12-18T16:10:00+00:00",
+   "start_time": "2026-12-18T16:30:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",

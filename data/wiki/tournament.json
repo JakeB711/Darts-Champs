@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T13:59:37Z",
+ "fetched_at": "2026-12-18T14:32:09Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392233783,
+ "revid": 1392236708,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2277,7 +2277,7 @@
      "wiki": "Brendan Dolan",
      "country": "IRL",
      "seed": null,
-     "avg": null,
+     "avg": 91.28,
      "bold": false
     },
     {
@@ -2285,13 +2285,13 @@
      "wiki": "",
      "country": "JPN",
      "seed": null,
-     "avg": null,
+     "avg": 90.99,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
    "sets": [
     [
@@ -2309,6 +2309,10 @@
     [
      3,
      1
+    ],
+    [
+     5,
+     6
     ]
    ],
    "date": "2026-12-18",
@@ -3459,7 +3463,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Ryuta Arihara",
+     "wiki": "",
+     "country": "JPN",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

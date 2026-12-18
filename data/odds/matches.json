@@ -1366,9 +1366,9 @@
     "Dolan, Brendan",
     "Arihara, Ryuta"
    ],
-   "start": "2026-12-18T12:45:00.000Z",
+   "start": "2026-12-18T12:49:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.57,
@@ -1402,7 +1402,7 @@
     "Joyce, Ryan",
     "Weber, Leon"
    ],
-   "start": "2026-12-18T13:45:00.000Z",
+   "start": "2026-12-18T14:35:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1411,34 +1411,34 @@
      5.5
     ],
     "betfair-ex": [
-     1.16,
-     6.8
+     1.15,
+     7.4
     ],
     "betfred": [
-     1.154,
+     1.143,
      5.5
     ],
     "paddypower": [
-     1.13,
-     6.0
+     1.11,
+     6.5
     ],
     "unibet": [
-     1.11,
-     6.75
+     1.12,
+     6.25
     ],
     "williamhill": [
      1.143,
-     5.5
+     5.0
     ]
    },
-   "fetched": "2026-12-18T12:54:43Z"
+   "fetched": "2026-12-18T14:32:20Z"
   },
   "id1900061677222480": {
    "p": [
     "Wright, Peter",
     "Coates, Henry"
    ],
-   "start": "2026-12-18T14:45:00.000Z",
+   "start": "2026-12-18T15:30:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1474,7 +1474,7 @@
     "Schindler, Martin",
     "Vandenbogaerde, Mario"
    ],
-   "start": "2026-12-18T15:45:00.000Z",
+   "start": "2026-12-18T16:30:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1735,7 +1735,7 @@
     "Gilding, Andrew",
     "Muramatsu, Haruki"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T13:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1753,7 +1753,7 @@
     "Wattimena, Jermaine",
     "Evans, Ricky"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T22:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1870,7 +1870,7 @@
     "Littler, Luke",
     "Sevada, Adam"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T21:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1879,7 +1879,7 @@
     "Cullen, Joe",
     "Williams, Scott"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T15:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1888,7 +1888,7 @@
     "Greaves, Beau",
     "Clemens, Gabriel"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T20:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1897,7 +1897,7 @@
     "Drayton, Jack",
     "de Graaf, Jeffrey"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T14:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1906,7 +1906,7 @@
     "Dekker, Cor",
     "White, Ian"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T12:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1915,7 +1915,7 @@
     "Doets, Kevin",
     "Scutt, Connor"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-20T19:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
