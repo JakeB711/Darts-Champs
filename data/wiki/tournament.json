@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T14:32:09Z",
+ "fetched_at": "2026-12-18T15:37:21Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392236708,
+ "revid": 1392244117,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2536,7 +2536,7 @@
      "wiki": "Ryan Joyce",
      "country": "ENG",
      "seed": 27,
-     "avg": null,
+     "avg": 89.49,
      "bold": false
     },
     {
@@ -2544,13 +2544,13 @@
      "wiki": "",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 81.87,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": null,
    "date": "2026-12-18",
@@ -3532,7 +3532,14 @@
    "round": "R2",
    "index": 29,
    "p": [
-    null,
+    {
+     "name": "Ryan Joyce",
+     "wiki": "Ryan Joyce",
+     "country": "ENG",
+     "seed": 27,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
