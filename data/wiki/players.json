@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T11:26:51Z",
+ "fetched_at": "2026-12-18T12:00:17Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4639,7 +4639,7 @@
   },
   "paul-krohne": {
    "wiki_title": "Paul Krohne",
-   "revid": 1392221602,
+   "revid": 1392222133,
    "birth_date": "2000-12-27",
    "birth_place": "Dortmund, Germany",
    "hometown": "Münster, Germany",
@@ -12508,7 +12508,7 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1392219776,
+   "revid": 1392223300,
    "nickname": "\"The Iceman\" , \"Gezzy\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly, Wales",
@@ -12776,7 +12776,7 @@
        "5",
        "10",
        "12",
-       "",
+       "3",
        ""
       ]
      }
