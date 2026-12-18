@@ -271,7 +271,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Richard Veenstra]]|NED}}'''
 # {{flagathlete|Tom Bissell|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mickey Mansell]]|IRL}}'''
-# '''{{flagathlete|[[Brendan Dolan]]|IRL}}'''
+# '''{{flagathlete|[[Brendan Dolan]]|NIR}}'''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
@@ -658,7 +658,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=|flag=IRL}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} ||  ||  ||  ||  ||
+| '''49''' || rowspan="4" | 1 || {{PDCFlag|Brendan Dolan|avg=|flag=IRL}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} || {{dart score|3|1}} || {{dart score|1|3}} ||  ||  ||
 |-
 | '''50''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Leon Weber|avg=}} ||  ||  ||  ||  ||
 |-
@@ -2147,15 +2147,15 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 20 || 3 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 22 || 3 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 6 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 7 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 4 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Australia}} || 4 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Ireland}} || 4 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2212,7 +2212,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 44 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 48 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
