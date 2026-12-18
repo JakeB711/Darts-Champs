@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T19:17:08Z",
+ "fetched_at": "2026-12-18T19:29:39Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -13798,7 +13798,7 @@
   },
   "mickey-mansell": {
    "wiki_title": "Mickey Mansell",
-   "revid": 1390984901,
+   "revid": 1392269319,
    "nickname": "\"Clonoe Cyclone\"",
    "birth_date": "1973-08-31",
    "birth_place": "Dungannon, Northern Ireland",
@@ -13823,7 +13823,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -13844,7 +13845,8 @@
        "2R",
        "2R",
        "2R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -13865,7 +13867,8 @@
        "",
        "",
        "Prel.",
-       "WD"
+       "WD",
+       ""
       ]
      },
      {
@@ -13886,7 +13889,8 @@
        "3R",
        "4R",
        "3R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -13896,6 +13900,7 @@
        "1R",
        "1R",
        "2R",
+       "",
        "",
        "",
        "",
@@ -13928,7 +13933,8 @@
        "",
        "SF",
        "DNQ",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -13949,7 +13955,8 @@
        "1R",
        "DNQ",
        "1R",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -13970,7 +13977,8 @@
        "DNP",
        "DNP",
        "DNP",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -13991,6 +13999,7 @@
        "56",
        "43",
        "46",
+       "",
        ""
       ]
      }
@@ -14001,7 +14010,7 @@
   },
   "cam-crabtree": {
    "wiki_title": "Cam Crabtree",
-   "revid": 1392268344,
+   "revid": 1392269904,
    "nickname": "\"Shazam\"",
    "birth_date": "2003-09-21",
    "birth_place": "London, England",
