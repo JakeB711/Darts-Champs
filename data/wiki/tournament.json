@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T13:27:04Z",
+ "fetched_at": "2026-12-18T13:37:52Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392230781,
+ "revid": 1392231735,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2275,7 +2275,7 @@
     {
      "name": "Brendan Dolan",
      "wiki": "Brendan Dolan",
-     "country": "IRL",
+     "country": "NIR",
      "seed": null,
      "avg": null,
      "bold": false
@@ -2300,6 +2300,10 @@
     ],
     [
      1,
+     3
+    ],
+    [
+     2,
      3
     ]
    ],
@@ -2789,7 +2793,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "19:00",
+   "match_no": 71
   },
   {
    "id": "R2-2",
@@ -2817,7 +2824,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "12:30",
+   "match_no": 68
   },
   {
    "id": "R2-3",
@@ -2845,7 +2855,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "12:30",
+   "match_no": 65
   },
   {
    "id": "R2-4",
@@ -2873,7 +2886,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "19:00",
+   "match_no": 69
   },
   {
    "id": "R2-5",
@@ -2901,7 +2917,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "19:00",
+   "match_no": 70
   },
   {
    "id": "R2-6",
@@ -2929,7 +2948,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "12:30",
+   "match_no": 67
   },
   {
    "id": "R2-7",
@@ -3076,7 +3098,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "19:00",
+   "match_no": 72
   },
   {
    "id": "R2-13",
@@ -3132,7 +3157,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-20",
+   "time": "12:30",
+   "match_no": 66
   },
   {
    "id": "R2-15",
@@ -3985,7 +4013,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 64,
+ "table_matches": 72,
  "prize_money": {
   "W": 1000000,
   "F": 400000,
