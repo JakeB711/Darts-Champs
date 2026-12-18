@@ -349,7 +349,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}'''
 * {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
 * {{flagathlete|Leon Weber|GER}} ''(first round)''
-* '''{{flagathlete|Lihao Wen|CHN}}'''
+* {{flagathlete|Lihao Wen|CHN}} ''(first round)''
 * {{flagathlete|Carl Wilson|ENG}} ''(first round)''
 * {{flagathlete|[[Jeffrey de Zwaan]]|NED}} ''(first round)''
 {{col-end}}
@@ -685,7 +685,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''55''' || {{PDCFlag|Michael van Gerwen|avg=96.19|b=1}} || {{dart score|3|0}} || {{PDCFlag|José Marquês|avg=93.96}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''56''' || {{PDCFlag|William O'Connor|avg=}} ||  || {{PDCFlag|Lihao Wen|avg=}} ||  ||  ||  ||  ||
+| '''56''' || {{PDCFlag|William O'Connor|avg=95.53|b=1}} || {{dart score|3|0}} || {{PDCFlag|Lihao Wen|avg=85.17}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -1482,11 +1482,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team04 = {{PDCFlag|Paul Krohne|avg=83.13}}
 | RD1-score04= 2
 | RD1-seed05 = 29
-| RD1-team05 = {{PDCFlag|William O’Connor|avg=}}
-| RD1-score05=
+| RD1-team05 = {{PDCFlag|William O’Connor|avg=95.53}}
+| RD1-score05= 3
 | RD1-seed06 = Q
-| RD1-team06 = {{PDCFlag|Lihao Wen|avg=}}
-| RD1-score06=
+| RD1-team06 = {{PDCFlag|Lihao Wen|avg=85.17}}
+| RD1-score06= 0
 | RD1-seed07 = &nbsp;
 | RD1-team07 = {{PDCFlag|Ritchie Edhouse|avg=92.25}}
 | RD1-score07= 3
@@ -1524,8 +1524,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed02 =
 | RD2-team02 = {{PDCFlag|Bradley Brooks|avg=}}
 | RD2-score02=
-| RD2-seed03 =
-| RD2-team03 = {{PDCFlag||avg=}}
+| RD2-seed03 = 29
+| RD2-team03 = {{PDCFlag|William O’Connor|avg=}}
 | RD2-score03=
 | RD2-seed04 = &nbsp;
 | RD2-team04 = {{PDCFlag|Ritchie Edhouse|avg=}}
