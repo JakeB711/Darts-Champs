@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T21:51:11Z",
+ "fetched_at": "2026-12-18T22:01:56Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392287330,
+ "revid": 1392287778,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2521,7 +2521,7 @@
      "wiki": "Michael van Gerwen",
      "country": "NED",
      "seed": 6,
-     "avg": null,
+     "avg": 96.19,
      "bold": false
     },
     {
@@ -2529,15 +2529,28 @@
      "wiki": "",
      "country": "POR",
      "seed": null,
-     "avg": null,
+     "avg": 93.96,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-18",
    "time": "19:00",
    "match_no": 55
@@ -3624,7 +3637,14 @@
    "round": "R2",
    "index": 28,
    "p": [
-    null,
+    {
+     "name": "Michael van Gerwen",
+     "wiki": "Michael van Gerwen",
+     "country": "NED",
+     "seed": 6,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Keane Barry",
      "wiki": "Keane Barry",
