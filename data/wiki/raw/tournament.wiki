@@ -345,7 +345,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|Jesús Sálate|ARG}} ''(first round)''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * '''{{flagathlete|[[Adam Sevada]]|USA}}'''
-* '''{{flagathlete|[[Fallon Sherrock]]|ENG}}'''
+* {{flagathlete|[[Fallon Sherrock]]|ENG}} ''(first round)''
 * '''{{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}'''
 * {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
 * {{flagathlete|Leon Weber|GER}} ''(first round)''
@@ -681,7 +681,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''53''' || rowspan="4" | 1 || {{PDCFlag|Mickey Mansell|avg=84.27|flag=IRL}} || {{dart score|0|3}} || {{PDCFlag|Cam Crabtree|avg=86.80|b=1}} || {{dart score|1|3}} || {{dart score|2|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
-| '''54''' || {{PDCFlag|Keane Barry|avg=}} ||  || {{PDCFlag|Fallon Sherrock|avg=}} ||  ||  ||  ||  ||
+| '''54''' || {{PDCFlag|Keane Barry|avg=94.46}} || {{dart score|3|1}} || {{PDCFlag|Fallon Sherrock|avg=85.28}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|2}} || {{n/a}}
 |-
 | '''55''' || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|José Marquês|avg=}} ||  ||  ||  ||  ||
 |-
@@ -2000,11 +2000,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team02 = {{PDCFlag|Jose Marques|avg=}}
 | RD1-score02=
 | RD1-seed03 = &nbsp;
-| RD1-team03 = {{PDCFlag|Keane Barry|avg=}}
-| RD1-score03=
+| RD1-team03 = {{PDCFlag|Keane Barry|avg=94.46}}
+| RD1-score03= 3
 | RD1-seed04 = Q
-| RD1-team04 = {{PDCFlag|Fallon Sherrock|avg=}}
-| RD1-score04=
+| RD1-team04 = {{PDCFlag|Fallon Sherrock|avg=85.28}}
+| RD1-score04= 1
 | RD1-seed05 = 27
 | RD1-team05 = {{PDCFlag|Ryan Joyce|avg=89.49}}
 | RD1-score05= 3
@@ -2046,7 +2046,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team01 = {{PDCFlag||avg=}}
 | RD2-score01=
 | RD2-seed02 =
-| RD2-team02 = {{PDCFlag||avg=}}
+| RD2-team02 = {{PDCFlag|Keane Barry|avg=}}
 | RD2-score02=
 | RD2-seed03 = 27
 | RD2-team03 = {{PDCFlag|Ryan Joyce|avg=}}
