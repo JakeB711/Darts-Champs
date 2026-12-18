@@ -1920,11 +1920,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team10 = {{PDCFlag|Tom Sykes|avg=100.30}}
 | RD1-score10= 2
 | RD1-seed11 = &nbsp;
-| RD1-team11 = {{PDCFlag|Mickey Mansell|flag=IRL|avg=}}
-| RD1-score11=
+| RD1-team11 = {{PDCFlag|Mickey Mansell|flag=IRL|avg=84.27}}
+| RD1-score11= 0
 | RD1-seed12 = Q
-| RD1-team12 = {{PDCFlag|Cam Crabtree|avg=}}
-| RD1-score12=
+| RD1-team12 = {{PDCFlag|Cam Crabtree|avg=86.80}}
+| RD1-score12= 3
 | RD1-seed13 = 19
 | RD1-team13 = {{PDCFlag|Luke Woodhouse|avg=}}
 | RD1-score13=
@@ -1970,7 +1970,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag||avg=}}
 | RD3-score02=
 | RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score03=
 | RD3-seed04 =
 | RD3-team04 = {{PDCFlag||avg=}}
@@ -2045,7 +2045,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed01 =
 | RD2-team01 = {{PDCFlag||avg=}}
 | RD2-score01=
-| RD2-seed02 =
+| RD2-seed02 = &nbsp;
 | RD2-team02 = {{PDCFlag|Keane Barry|avg=}}
 | RD2-score02=
 | RD2-seed03 = 27
