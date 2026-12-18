@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-18T13:48:53Z",
+ "fetched_at": "2026-12-18T14:10:41Z",
  "matches": [
   {
    "id": "sr:sport_event:77222458",
@@ -16,14 +16,14 @@
      "qualifier": "home",
      "seed": null,
      "stats": {
-      "average_3_darts": 91.23,
-      "checkout_percentage": 25.81,
-      "checkouts": 8,
+      "average_3_darts": 92.07,
+      "checkout_percentage": 27.27,
+      "checkouts": 12,
       "checkouts_100s_plus": 0,
-      "highest_checkout": 44,
-      "scores_100s_plus": 24,
-      "scores_140s_plus": 16,
-      "scores_180s": 1
+      "highest_checkout": 86,
+      "scores_100s_plus": 33,
+      "scores_140s_plus": 22,
+      "scores_180s": 2
      }
     },
     {
@@ -33,27 +33,27 @@
      "qualifier": "away",
      "seed": null,
      "stats": {
-      "average_3_darts": 91.61,
-      "checkout_percentage": 44.44,
-      "checkouts": 8,
+      "average_3_darts": 90.85,
+      "checkout_percentage": 50,
+      "checkouts": 11,
       "checkouts_100s_plus": 2,
       "highest_checkout": 147,
-      "scores_100s_plus": 28,
-      "scores_140s_plus": 13,
+      "scores_100s_plus": 34,
+      "scores_140s_plus": 19,
       "scores_180s": 1
      }
     }
    ],
    "status": "live",
    "match_status": "started",
-   "home_score": 1,
+   "home_score": 2,
    "away_score": 2,
    "winner_id": null,
    "periods": []
   },
   {
    "id": "sr:sport_event:77222282",
-   "start_time": "2026-12-18T14:00:00+00:00",
+   "start_time": "2026-12-18T14:10:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -84,7 +84,7 @@
   },
   {
    "id": "sr:sport_event:77222480",
-   "start_time": "2026-12-18T15:00:00+00:00",
+   "start_time": "2026-12-18T15:10:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -115,7 +115,7 @@
   },
   {
    "id": "sr:sport_event:77222468",
-   "start_time": "2026-12-18T16:00:00+00:00",
+   "start_time": "2026-12-18T16:10:00+00:00",
    "round": "round_of_128",
    "best_of": 5,
    "season_id": "sr:season:136450",
