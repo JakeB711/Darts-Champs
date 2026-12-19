@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T16:21:35Z",
+ "fetched_at": "2026-12-19T16:32:23Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4088,7 +4088,7 @@
   },
   "daniel-klose": {
    "wiki_title": "Daniel Klose",
-   "revid": 1390986278,
+   "revid": 1392399295,
    "nickname": "Dan The Man",
    "birth_date": "1979-10-30",
    "birth_place": "Ansbach, Germany",
@@ -4098,101 +4098,51 @@
    "walk_on": "\"Bang\" by Gorky Park, \"You're the Best\" by Joe Esposito",
    "timeline": {
     "years": [
-     "2019",
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
-      "event": "European Grand Prix",
+      "event": "UK Open",
       "results": [
-       "1R",
-       "DNQ",
-       "DNQ",
        "2R",
-       "DNQ"
+       "4R",
+       "DNQ",
+       "DNQ",
+       ""
       ]
      },
      {
-      "event": "European Matchplay",
+      "event": "Players Championship Finals",
       "results": [
-       "DNQ",
        "1R",
+       "",
        "",
        "",
        ""
       ]
      },
      {
-      "event": "German Open",
+      "event": "World Series Finals",
       "results": [
-       "DNQ",
        "1R",
+       "",
        "",
        "",
        ""
       ]
      },
      {
-      "event": "Belgian Open",
+      "event": "PDC Year-end ranking",
       "results": [
-       "NH",
-       "DNQ",
-       "1R",
-       "DNQ",
-       "DNQ"
-      ]
-     },
-     {
-      "event": "Austrian Open",
-      "results": [
-       "DNQ",
-       "DNQ",
-       "3R",
-       "DNQ",
-       "DNQ"
-      ]
-     },
-     {
-      "event": "European Trophy",
-      "results": [
+       "101",
+       "78",
        "",
        "",
-       "",
-       "1R",
-       "DNQ"
-      ]
-     },
-     {
-      "event": "International Open",
-      "results": [
-       "",
-       "",
-       "",
-       "1R",
-       "DNQ"
-      ]
-     },
-     {
-      "event": "Baltic Sea Open",
-      "results": [
-       "NH",
-       "",
-       "",
-       "",
-       "1R"
-      ]
-     },
-     {
-      "event": "European Open",
-      "results": [
-       "",
-       "",
-       "",
-       "",
-       "1R"
+       ""
       ]
      }
     ]
