@@ -735,7 +735,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=84.54}} || {{dart score|2|3}} || {{PDCFlag|Nitin Kumar|avg=85.88|b=1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}}
 |-
-| '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} || {{dart score|3|2}} ||  ||  ||  ||
+| '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} || {{dart score|3|2}} || {{dart score|3|1}} ||  ||  ||
 |-
 | '''63''' || {{PDCFlag|Nathan Aspinall|avg=}} ||  || {{PDCFlag|Jimmy van Schie|avg=}} ||  ||  ||  ||  ||
 |-
