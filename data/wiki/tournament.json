@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T13:59:36Z",
+ "fetched_at": "2026-12-19T14:21:15Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392384948,
+ "revid": 1392386441,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2878,7 +2878,7 @@
      "wiki": "Dave Chisnall",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 88.32,
      "bold": false
     },
     {
@@ -2886,13 +2886,13 @@
      "wiki": "Lisa Ashton",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 80.43,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -2902,6 +2902,10 @@
     [
      3,
      0
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-19",
@@ -3771,7 +3775,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Dave Chisnall",
+     "wiki": "Dave Chisnall",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

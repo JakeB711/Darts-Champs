@@ -307,7 +307,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{col-3}}
 '''International qualifiers'''
 * '''{{flagathlete|Ryuta Arihara|JPN}}'''
-* '''{{flagathlete|[[Lisa Ashton]]|ENG}}'''
+* {{flagathlete|[[Lisa Ashton]]|ENG}} ''(first round)''
 * {{flagathlete|[[Kaya Baysal]]|TUR}} ''(first round)''
 * {{flagathlete|András Borbély|HUN}} ''(first round)''
 * {{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}} ''(first round)''
@@ -714,7 +714,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''57''' || rowspan="4" | 1 || {{PDCFlag|Richard Veenstra|avg=86.48}} || {{dart score|0|3}} || {{PDCFlag|Man Lok Leung|avg=90.23|b=1}} || {{dart score|0|3}} || {{dart score|1|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |-
-| '''58''' || {{PDCFlag|Dave Chisnall|avg=}} ||  || {{PDCFlag|Lisa Ashton|avg=}} || {{dart score|3|1}} || {{dart score|3|0}}  ||  ||  ||
+| '''58''' || {{PDCFlag|Dave Chisnall|avg=88.32|b=1}} || {{dart score|3|0}} || {{PDCFlag|Lisa Ashton|avg=80.43}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
 | '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  || {{PDCFlag|Jim Long|avg=}} ||  ||  ||  ||  ||
 |-
@@ -2045,11 +2045,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|Anton Ostlund|avg=86.92}}
 | RD1-score14= 2
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Dave Chisnall|avg=}}
-| RD1-score15=
+| RD1-team15 = {{PDCFlag|Dave Chisnall|avg=88.32}}
+| RD1-score15= 3
 | RD1-seed16 = Q
-| RD1-team16 = {{PDCFlag|Lisa Ashton|avg=}}
-| RD1-score16=
+| RD1-team16 = {{PDCFlag|Lisa Ashton|avg=80.43}}
+| RD1-score16= 0
 
 | RD2-seed01 = 6
 | RD2-team01 = {{PDCFlag|Michael van Gerwen|avg=}}
@@ -2072,8 +2072,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed07 = 22
 | RD2-team07 = {{PDCFlag|Damon Heta|avg=}}
 | RD2-score07=
-| RD2-seed08 =
-| RD2-team08 = {{PDCFlag|flag=ENG|avg=}}
+| RD2-seed08 = &nbsp;
+| RD2-team08 = {{PDCFlag|Dave Chisnall|avg=}}
 | RD2-score08=
 
 | RD3-seed01 =
@@ -2222,7 +2222,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 57 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 58 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
