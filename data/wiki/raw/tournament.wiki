@@ -718,7 +718,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=97.48|b=1}} || {{dart score|3|0}} || {{PDCFlag|Jim Long|avg=88.33}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''60''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Brayden Hall|avg=}} ||  ||  ||  ||  ||
+| '''60''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Brayden Hall|avg=}} || {{dart score|3|1}} ||  ||  ||  ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
