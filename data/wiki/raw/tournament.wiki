@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|{{PDCFlag|Scott Williams}}|{{PDCFlag|Chris Dobey}}|{{PDCFlag|Jonny Clayton}}|{{PDCFlag|Ricky Evans}}}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 }}

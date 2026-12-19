@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T05:42:40Z",
+ "fetched_at": "2026-12-19T11:23:40Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2670,7 +2670,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1391645071,
+   "revid": 1392371665,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -6618,7 +6618,7 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1392035806,
+   "revid": 1392366707,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",
@@ -8603,7 +8603,7 @@
   },
   "henry-coates": {
    "wiki_title": "Henry Coates",
-   "revid": 1392260123,
+   "revid": 1392357167,
    "birth_date": "2006-07-03",
    "birth_place": "Matlock, Derbyshire, England",
    "darts": "22g Unicorn",
@@ -8651,7 +8651,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Henry_Coates.png/330px-Henry_Coates.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Henry_Coates.png"
   },
   "daryl-gurney": {
    "wiki_title": "Daryl Gurney",
@@ -12793,7 +12795,7 @@
   },
   "raymond-smith": {
    "wiki_title": "Raymond Smith (darts player)",
-   "revid": 1392227192,
+   "revid": 1392357003,
    "nickname": "\"Guru\"",
    "birth_date": "1979-12-06",
    "birth_place": "Brisbane, Australia",
@@ -12850,7 +12852,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Raymond_Smith.png/330px-Raymond_Smith.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Raymond_Smith.png"
   },
   "alan-soutar": {
    "wiki_title": "Alan Soutar",
@@ -14010,7 +14014,7 @@
   },
   "cam-crabtree": {
    "wiki_title": "Cam Crabtree",
-   "revid": 1392273260,
+   "revid": 1392357313,
    "nickname": "\"Shazam\"",
    "birth_date": "2003-09-21",
    "birth_place": "London, England",
@@ -14098,7 +14102,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cam_Crabtree.png/330px-Cam_Crabtree.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Cam_Crabtree.png"
   },
   "luke-woodhouse": {
    "wiki_title": "Luke Woodhouse",
@@ -15102,7 +15108,7 @@
   },
   "fallon-sherrock": {
    "wiki_title": "Fallon Sherrock",
-   "revid": 1392281403,
+   "revid": 1392373564,
    "nickname": "\"Queen of the Palace\"",
    "birth_date": "1994-07-02",
    "birth_place": "Milton Keynes, Buckinghamshire, England",
