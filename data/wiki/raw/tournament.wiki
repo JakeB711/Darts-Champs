@@ -716,7 +716,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''58''' || {{PDCFlag|Dave Chisnall|avg=88.32|b=1}} || {{dart score|3|0}} || {{PDCFlag|Lisa Ashton|avg=80.43}} || {{dart score|3|1}} || {{dart score|3|0}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  || {{PDCFlag|Jim Long|avg=}} ||  ||  ||  ||  ||
+| '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  || {{PDCFlag|Jim Long|avg=}} || {{dart score|3|1}} ||  ||  ||  ||
 |-
 | '''60''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Brayden Hall|avg=}} ||  ||  ||  ||  ||
 |}
