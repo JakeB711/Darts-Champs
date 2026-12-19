@@ -1728,7 +1728,7 @@
    ],
    "start": "2026-12-19T14:27:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.16,
@@ -1764,7 +1764,7 @@
    ],
    "start": "2026-12-19T15:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.062,
@@ -2002,12 +2002,12 @@
   },
   "id1900061677222260": {
    "p": [
-    "Last 64 P31",
+    "Ratajski, Krzysztof",
     "Perez, Christian"
    ],
    "start": "2026-12-21T12:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222262": {
    "p": [
