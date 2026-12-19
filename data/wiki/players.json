@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T12:54:25Z",
+ "fetched_at": "2026-12-19T13:05:08Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -16676,7 +16676,7 @@
   },
   "lisa-ashton": {
    "wiki_title": "Lisa Ashton",
-   "revid": 1390985978,
+   "revid": 1392380458,
    "nickname": "\"The Lancashire Rose\"",
    "birth_date": "1970-08-27",
    "birth_place": "Bolton, Lancashire, England",
@@ -16692,7 +16692,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -16705,7 +16706,8 @@
        "1R",
        "DNQ",
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -16714,6 +16716,7 @@
        "DNQ",
        "1R",
        "3R",
+       "",
        "",
        "",
        "",
@@ -16731,7 +16734,8 @@
        "DNQ",
        "DNQ",
        "LR",
-       "LR"
+       "LR",
+       ""
       ]
      },
      {
@@ -16744,7 +16748,8 @@
        "SF",
        "SF",
        "W",
-       "SF"
+       "SF",
+       ""
       ]
      }
     ]

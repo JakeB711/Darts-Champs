@@ -712,7 +712,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''57''' || rowspan="4" | 1 || {{PDCFlag|Richard Veenstra|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  ||
+| '''57''' || rowspan="4" | 1 || {{PDCFlag|Richard Veenstra|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} || {{dart score|0|3}} ||  ||  ||  ||
 |-
 | '''58''' || {{PDCFlag|Dave Chisnall|avg=}} ||  || {{PDCFlag|Lisa Ashton|avg=}} ||  ||  ||  ||  ||
 |-
