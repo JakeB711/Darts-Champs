@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:15:48Z",
+ "fetched_at": "2026-12-19T15:27:18Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -9549,7 +9549,7 @@
   },
   "justin-hood": {
    "wiki_title": "Justin Hood (darts player)",
-   "revid": 1390984658,
+   "revid": 1392393104,
    "nickname": "\"Pocket Rocket\"",
    "birth_date": "1993-04-29",
    "birth_place": "Bath, Somerset, England",
@@ -9562,7 +9562,8 @@
      "2020",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -9571,7 +9572,8 @@
        "DNQ",
        "DNQ",
        "DNQ",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -9580,7 +9582,8 @@
        "DNQ",
        "DNQ",
        "DNQ",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -9589,7 +9592,8 @@
        "DNQ",
        "DNQ",
        "4R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -9598,7 +9602,8 @@
        "DNQ",
        "DNQ",
        "2R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -9607,6 +9612,7 @@
        "201",
        "162",
        "50",
+       "",
        ""
       ]
      }
