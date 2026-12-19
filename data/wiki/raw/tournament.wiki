@@ -2199,7 +2199,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Hungary}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|India}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|India}} || 1 || 1 || 0 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Kenya}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2222,7 +2222,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 60 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 61 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
