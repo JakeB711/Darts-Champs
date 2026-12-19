@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19T12:00:27Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222466",
+   "start_time": "2026-12-19T12:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:239048",
+     "name": "Veenstra, Richard",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:761316",
+     "name": "Leung, Man Lok",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222292",
+   "start_time": "2026-12-19T13:40:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:46125",
+     "name": "Chisnall, Dave",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:62052",
+     "name": "Ashton, Lisa",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222482",
+   "start_time": "2026-12-19T14:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:224944",
+     "name": "Ratajski, Krzysztof",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:521418",
+     "name": "Long, Jim",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222486",
+   "start_time": "2026-12-19T15:45:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:260885",
+     "name": "Noppert, Danny",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1047535",
+     "name": "Hall, Brayden",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222284",
+   "start_time": "2026-12-19T19:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:173482",
+     "name": "de Decker, Mike",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:154252",
+     "name": "Kumar, Nitin",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222388",
+   "start_time": "2026-12-19T20:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:502996",
+     "name": "Pietreczko, Ricardo",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:579403",
+     "name": "Klose, Daniel",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222374",
+   "start_time": "2026-12-19T21:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:191294",
+     "name": "Aspinall, Nathan",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:1040649",
+     "name": "van Schie, Jimmy",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222464",
+   "start_time": "2026-12-19T22:15:00+00:00",
+   "round": "round_of_128",
+   "best_of": 5,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:141718",
+     "name": "Woodhouse, Luke",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:469199",
+     "name": "Robb, Ben",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}
