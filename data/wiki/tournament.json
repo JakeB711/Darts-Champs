@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T22:21:56Z",
+ "fetched_at": "2026-12-19T22:32:59Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392439564,
+ "revid": 1392440029,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3188,7 +3188,14 @@
    "round": "R2",
    "index": 6,
    "p": [
-    null,
+    {
+     "name": "Nathan Aspinall",
+     "wiki": "Nathan Aspinall",
+     "country": "ENG",
+     "seed": 9,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Callan Rydz",
      "wiki": "Callan Rydz",

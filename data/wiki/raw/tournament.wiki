@@ -294,7 +294,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Christian Kist]]|NED}} ''(first round)''
 # {{PDCFlag|Mario Vandenbogaerde}} ''(first round)''
 # {{flagathlete|[[Darryl Pilgrim]]|ENG}} ''(first round)''
-# '''{{flagathlete|[[Jimmy van Schie]]|NED}}'''
+# {{flagathlete|[[Jimmy van Schie]]|NED}} ''(first round)''
 # '''{{flagathlete|[[Ian White (darts player)|Ian White]]|ENG}}'''
 # '''{{flagathlete|[[Raymond van Barneveld]]|NED}}'''
 # '''{{flagathlete|[[Lukas Wenig]]|GER}}'''
@@ -1397,11 +1397,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team08 = {{PDCFlag|David Fidler|avg=86.31}}
 | RD1-score08= 0
 | RD1-seed09 = 9
-| RD1-team09 = {{PDCFlag|Nathan Aspinall|avg=}}
-| RD1-score09=
+| RD1-team09 = {{PDCFlag|Nathan Aspinall|avg=104.56}}
+| RD1-score09= 3
 | RD1-seed10 = &nbsp;
-| RD1-team10 = {{PDCFlag|Jimmy van Schie|avg=}}
-| RD1-score10=
+| RD1-team10 = {{PDCFlag|Jimmy van Schie|avg=94.95}}
+| RD1-score10= 1
 | RD1-seed11 = &nbsp;
 | RD1-team11 = {{PDCFlag|Callan Rydz|avg=93.24}}
 | RD1-score11= 3
@@ -1433,8 +1433,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed04 = &nbsp;
 | RD2-team04 = {{PDCFlag|Jeffrey de Graaf|avg=}}
 | RD2-score04=
-| RD2-seed05 =
-| RD2-team05 = {{PDCFlag||avg=}}
+| RD2-seed05 = 9
+| RD2-team05 = {{PDCFlag|Nathan Aspinall|avg=}}
 | RD2-score05=
 | RD2-seed06 = &nbsp;
 | RD2-team06 = {{PDCFlag|Callan Rydz|avg=}}
@@ -1453,7 +1453,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag||avg=}}
 | RD3-score02=
 | RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score03=
 | RD3-seed04 =
 | RD3-team04 = {{PDCFlag||avg=}}
@@ -2112,9 +2112,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
-| rowspan=6 style="text-align:center" |1
+| rowspan=7 style="text-align:center" |1
 |105.98
 |Brody Klinge
+| style="background:#CCFFCC;" |'''Won'''
+|-
+| [[Nathan Aspinall]]
+|104.56
+| [[Jimmy van Schie]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 | [[Rob Owen (darts player)|Rob Owen]]
@@ -2157,7 +2162,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 26 || 4 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 27 || 5 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 1 || 0 || 0 || 0 || 0
 |-
@@ -2222,7 +2227,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 62 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 63 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
