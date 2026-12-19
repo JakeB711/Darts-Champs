@@ -1654,9 +1654,9 @@
     "Veenstra, Richard",
     "Leung, Man Lok"
    ],
-   "start": "2026-12-19T12:45:00.000Z",
+   "start": "2026-12-19T12:49:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.53,
@@ -1690,9 +1690,9 @@
     "Chisnall, Dave",
     "Ashton, Lisa"
    ],
-   "start": "2026-12-19T13:40:00.000Z",
+   "start": "2026-12-19T13:35:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.083,
@@ -1726,7 +1726,7 @@
     "Ratajski, Krzysztof",
     "Long, Jim"
    ],
-   "start": "2026-12-19T14:45:00.000Z",
+   "start": "2026-12-19T14:27:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1762,7 +1762,7 @@
     "Noppert, Danny",
     "Hall, Brayden"
    ],
-   "start": "2026-12-19T15:45:00.000Z",
+   "start": "2026-12-19T15:30:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true,
    "books": {
@@ -1771,27 +1771,27 @@
      10.0
     ],
     "betfair-ex": [
-     1.06,
-     15.5
+     1.05,
+     19.0
     ],
     "betfred": [
-     1.056,
-     10.0
+     1.05,
+     11.0
     ],
     "paddypower": [
-     1.05,
-     9.0
+     1.04,
+     10.0
     ],
     "unibet": [
      1.04,
-     11.0
+     10.5
     ],
     "williamhill": [
      1.05,
      10.0
     ]
    },
-   "fetched": "2026-12-19T11:23:49Z"
+   "fetched": "2026-12-19T14:32:11Z"
   },
   "id1900061677222284": {
    "p": [
