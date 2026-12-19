@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T13:16:26Z",
+ "fetched_at": "2026-12-19T13:27:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392381135,
+ "revid": 1392382401,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2503,7 +2503,7 @@
      "wiki": "Richard Veenstra",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 86.48,
      "bold": false
     },
     {
@@ -2511,13 +2511,13 @@
      "wiki": "Man Lok Leung",
      "country": "HKG",
      "seed": null,
-     "avg": null,
+     "avg": 90.23,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    0,
+    3
    ],
    "sets": [
     [
@@ -2526,6 +2526,10 @@
     ],
     [
      1,
+     3
+    ],
+    [
+     2,
      3
     ]
    ],
@@ -3653,7 +3657,14 @@
    "index": 27,
    "p": [
     null,
-    null
+    {
+     "name": "Man Lok Leung",
+     "wiki": "Man Lok Leung",
+     "country": "HKG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
