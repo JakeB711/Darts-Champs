@@ -802,13 +802,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''73''' || rowspan="4" | 2 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''73''' || rowspan="4" | 2 || {{PDCFlag|Nathan Aspinall|avg=}} || || {{PDCFlag|Callan Rydz|avg=}} || || || || ||
 |-
-| '''74''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''74''' || {{PDCFlag|Rob Cross|avg=}} || || {{PDCFlag|Ricardo Pietreczko|avg=}} || || || || ||
 |-
-| '''75''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''75''' || {{PDCFlag|Luke Humphries|avg=}} || || {{PDCFlag|Bradley Brooks|avg=}} || || || || ||
 |-
-| '''76''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''76''' || {{PDCFlag|William O'Connor|avg=}} || || {{PDCFlag|Ritchie Edhouse|avg=}} || || || || ||
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -823,13 +823,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''77''' || rowspan="4" | 2 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''77''' || rowspan="4" | 2 || {{PDCFlag|Adam Gawlas|avg=}} || || {{PDCFlag|Charlie Manby|avg=}} || || || || ||
 |-
-| '''78''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''78''' || {{PDCFlag|Joe Hunt|avg=}} || || {{PDCFlag|Archie Self|avg=}} || || || || ||
 |-
-| '''79''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''79''' || {{PDCFlag|Martin Schindler|avg=}} || || {{PDCFlag|Karel Sedláček|avg=}} || || || || ||
 |-
-| '''80''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''80''' || {{PDCFlag|Krzysztof Ratajski|avg=}} || || {{PDCFlag|Christian Pérez|avg=}} || || || || ||
 |}
 {{hidden end}}
 

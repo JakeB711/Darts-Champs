@@ -1836,7 +1836,7 @@
    ],
    "start": "2026-12-19T20:15:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.8,
@@ -1870,9 +1870,9 @@
     "Aspinall, Nathan",
     "van Schie, Jimmy"
    ],
-   "start": "2026-12-19T21:35:00.000Z",
+   "start": "2026-12-19T21:40:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.14,
@@ -1908,7 +1908,7 @@
    ],
    "start": "2026-12-19T22:35:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.12,
@@ -1942,7 +1942,7 @@
     "Hunt, Joe",
     "Self, Archie"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T20:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1960,7 +1960,7 @@
     "Gawlas, Adam",
     "Manby, Charlie"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T14:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -1996,7 +1996,7 @@
     "Schindler, Martin",
     "Sedlacek, Karel"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T19:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2005,7 +2005,7 @@
     "Ratajski, Krzysztof",
     "Perez, Christian"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T13:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2140,7 +2140,7 @@
     "Humphries, Luke",
     "Brooks, Bradley"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T21:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2149,13 +2149,13 @@
     "O’Connor, William",
     "Edhouse, Ritchie"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T12:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
   "id1900061677222306": {
    "p": [
-    "Last 64 P13",
+    "Aspinall, Nathan",
     "Rydz, Callan"
    ],
    "start": "2026-12-21T12:30:00.000Z",
@@ -2165,11 +2165,11 @@
   "id1900061677222308": {
    "p": [
     "Cross, Rob",
-    "Last 64 P16"
+    "Pietreczko, Ricardo"
    ],
    "start": "2026-12-21T12:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222342": {
    "p": [
