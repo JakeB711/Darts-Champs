@@ -340,7 +340,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Christian Perez (darts player)|Christian Perez]]|PHI}}'''
 * {{flagathlete|[[Vicky Pruim]]|SWE}} ''(first round)''
 * {{flagathlete|Greg Ritchie|SCO}} ''(first round)''
-* '''{{flagathlete|[[Ben Robb]]|NZL}}'''
+* {{flagathlete|[[Ben Robb]]|NZL}} ''(first round)''
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
 * {{flagathlete|Jesús Sálate|ARG}} ''(first round)''
@@ -739,7 +739,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''63''' || {{PDCFlag|Nathan Aspinall|avg=104.56|b=1}} || {{dart score|3|1}} || {{PDCFlag|Jimmy van Schie|avg=94.95}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}} || {{n/a}}
 |-
-| '''64''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Ben Robb|avg=}} ||  ||  ||  ||  ||
+| '''64''' || {{PDCFlag|Luke Woodhouse|avg=97.54|b=1}} || {{dart score|3|1}} || {{PDCFlag|Ben Robb|avg=85.96}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |}
 {{hidden end}}
 
@@ -1935,11 +1935,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team12 = {{PDCFlag|Cam Crabtree|avg=86.80}}
 | RD1-score12= 3
 | RD1-seed13 = 19
-| RD1-team13 = {{PDCFlag|Luke Woodhouse|avg=}}
-| RD1-score13=
+| RD1-team13 = {{PDCFlag|Luke Woodhouse|avg=97.54}}
+| RD1-score13= 3
 | RD1-seed14 = Q
-| RD1-team14 = {{PDCFlag|Ben Robb|avg=}}
-| RD1-score14=
+| RD1-team14 = {{PDCFlag|Ben Robb|avg=85.96}}
+| RD1-score14= 2
 | RD1-seed15 = &nbsp;
 | RD1-team15 = {{PDCFlag|Richard Veenstra|avg=86.48}}
 | RD1-score15= 0
@@ -1965,8 +1965,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed06 = Q
 | RD2-team06 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD2-score06=
-| RD2-seed07 =
-| RD2-team07 = {{PDCFlag||avg=}}
+| RD2-seed07 = 19
+| RD2-team07 = {{PDCFlag|Luke Woodhouse|avg=}}
 | RD2-score07=
 | RD2-seed08 = Q
 | RD2-team08 = {{PDCFlag|Man Lok Leung|avg=}}
