@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:04:44Z",
+ "fetched_at": "2026-12-19T15:15:48Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -7756,7 +7756,7 @@
   },
   "jim-long": {
    "wiki_title": "Jim Long (darts player)",
-   "revid": 1392388130,
+   "revid": 1392392296,
    "nickname": "\"The Gentleman\"",
    "birth_date": "1968-05-28",
    "birth_place": "London, Ontario, Canada",
@@ -7779,7 +7779,7 @@
        "DNQ",
        "1R",
        "DNQ",
-       ""
+       "1R"
       ]
      },
      {
@@ -15172,7 +15172,7 @@
   },
   "fallon-sherrock": {
    "wiki_title": "Fallon Sherrock",
-   "revid": 1392390217,
+   "revid": 1392391920,
    "nickname": "\"Queen of the Palace\"",
    "birth_date": "1994-07-02",
    "birth_place": "Milton Keynes, Buckinghamshire, England",

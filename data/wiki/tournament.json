@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T15:04:44Z",
+ "fetched_at": "2026-12-19T15:15:48Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392390443,
+ "revid": 1392391936,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1382,7 +1382,7 @@
      "wiki": "Krzysztof Ratajski",
      "country": "POL",
      "seed": 21,
-     "avg": null,
+     "avg": 97.48,
      "bold": false
     },
     {
@@ -1390,13 +1390,13 @@
      "wiki": "Jim Long (darts player)",
      "country": "CAN",
      "seed": null,
-     "avg": null,
+     "avg": 88.33,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -1406,6 +1406,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-19",
@@ -3356,7 +3360,14 @@
    "round": "R2",
    "index": 15,
    "p": [
-    null,
+    {
+     "name": "Krzysztof Ratajski",
+     "wiki": "Krzysztof Ratajski",
+     "country": "POL",
+     "seed": 21,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Christian Perez",
      "wiki": "Christian Perez (darts player)",
