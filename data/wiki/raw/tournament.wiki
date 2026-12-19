@@ -324,7 +324,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|Dawid Herberg|POL}} ''(first round)''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
 * {{flagathlete|Brody Klinge|AUS}} ''(first round)''
-* '''{{flagathlete|[[Daniel Klose]]|GER}}'''
+* {{flagathlete|[[Daniel Klose]]|GER}} ''(first round)''
 * {{flagathlete|Stef Kosters|NED}} ''(first round)''
 * {{flagathlete|[[Paul Krohne]]|GER}} ''(first round)''
 * {{flagathlete|Fred Krueger|USA}} ''(first round)''
@@ -735,7 +735,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=84.54}} || {{dart score|2|3}} || {{PDCFlag|Nitin Kumar|avg=85.88|b=1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}}
 |-
-| '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} || {{dart score|3|2}} || {{dart score|3|1}} ||  ||  ||
+| '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=92.34|b=1}} || {{dart score|3|0}} || {{PDCFlag|Daniel Klose|avg=89.43}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
 | '''63''' || {{PDCFlag|Nathan Aspinall|avg=}} ||  || {{PDCFlag|Jimmy van Schie|avg=}} ||  ||  ||  ||  ||
 |-
@@ -1415,11 +1415,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team14 = {{PDCFlag|Derek Coulson|avg=89.81}}
 | RD1-score14= 0
 | RD1-seed15 = &nbsp;
-| RD1-team15 = {{PDCFlag|Ricardo Pietreczko|avg=}}
-| RD1-score15=
+| RD1-team15 = {{PDCFlag|Ricardo Pietreczko|avg=92.34}}
+| RD1-score15= 3
 | RD1-seed16 = Q
-| RD1-team16 = {{PDCFlag|Daniel Klose|avg=}}
-| RD1-score16=
+| RD1-team16 = {{PDCFlag|Daniel Klose|avg=89.43}}
+| RD1-score16= 0
 
 | RD2-seed01 = &nbsp;
 | RD2-team01 = {{PDCFlag|Beau Greaves|avg=}}
@@ -1442,8 +1442,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed07 = 24
 | RD2-team07 = {{PDCFlag|Rob Cross|avg=}}
 | RD2-score07=
-| RD2-seed08 =
-| RD2-team08 = {{PDCFlag|flag=GER|avg=}}
+| RD2-seed08 = &nbsp;
+| RD2-team08 = {{PDCFlag|Ricardo Pietreczko|avg=}}
 | RD2-score08=
 
 | RD3-seed01 =
@@ -2222,7 +2222,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 61 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 62 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

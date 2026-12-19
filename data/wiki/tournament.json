@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T21:05:09Z",
+ "fetched_at": "2026-12-19T21:26:52Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392429405,
+ "revid": 1392431534,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -695,7 +695,7 @@
      "wiki": "Ricardo Pietreczko",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 92.34,
      "bold": false
     },
     {
@@ -703,13 +703,13 @@
      "wiki": "Daniel Klose",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 89.43,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -719,6 +719,10 @@
     [
      3,
      1
+    ],
+    [
+     3,
+     2
     ]
    ],
    "date": "2026-12-19",
@@ -3196,7 +3200,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Ricardo Pietreczko",
+     "wiki": "Ricardo Pietreczko",
+     "country": "GER",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
