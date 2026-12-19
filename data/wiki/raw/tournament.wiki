@@ -319,7 +319,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|Jack Drayton|ENG}}'''
 * '''{{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}}'''
 * {{flagathlete|David Fidler|CZE}} ''(first round)''
-* '''{{flagathlete|Brayden Hall|CAN}}'''
+* {{flagathlete|Brayden Hall|CAN}} ''(first round)''
 * {{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}} ''(first round)''
 * {{flagathlete|Dawid Herberg|POL}} ''(first round)''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
@@ -718,7 +718,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''59''' || {{PDCFlag|Krzysztof Ratajski|avg=97.48|b=1}} || {{dart score|3|0}} || {{PDCFlag|Jim Long|avg=88.33}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=2{{n/a}}
 |-
-| '''60''' || {{PDCFlag|Danny Noppert|avg=}} || || {{PDCFlag|Brayden Hall|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|2|3}} || 
+| '''60''' || {{PDCFlag|Danny Noppert|avg=93.19|b=1}} || {{dart score|3|2}} || {{PDCFlag|Brayden Hall|avg=83.63}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1713,11 +1713,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team08 = {{PDCFlag|Stef Kosters|avg=81.74}}
 | RD1-score08= 0
 | RD1-seed09 = 15
-| RD1-team09 = {{PDCFlag|Danny Noppert|avg=}}
-| RD1-score09=
+| RD1-team09 = {{PDCFlag|Danny Noppert|avg=93.19}}
+| RD1-score09= 3
 | RD1-seed10 = Q
-| RD1-team10 = {{PDCFlag|Brayden Hall|avg=}}
-| RD1-score10=
+| RD1-team10 = {{PDCFlag|Brayden Hall|avg=83.63}}
+| RD1-score10= 2
 | RD1-seed11 = &nbsp;
 | RD1-team11 = {{PDCFlag|Justin Hood|avg=93.60}}
 | RD1-score11= 3
@@ -1749,8 +1749,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed04 = &nbsp;
 | RD2-team04 = {{PDCFlag|Mensur Suljović|avg=}}
 | RD2-score04=
-| RD2-seed05 =
-| RD2-team05 = {{PDCFlag||avg=}}
+| RD2-seed05 = 15
+| RD2-team05 = {{PDCFlag|Danny Noppert|avg=}}
 | RD2-score05=
 | RD2-seed06 = &nbsp;
 | RD2-team06 = {{PDCFlag|Justin Hood|avg=}}
@@ -2159,7 +2159,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|England}} || 40 || 26 || 4 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 8 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 9 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 0 || 0 || 0 || 0 || 0
 |-
@@ -2222,7 +2222,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 59 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 60 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==

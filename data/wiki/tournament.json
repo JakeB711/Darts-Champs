@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T16:10:38Z",
+ "fetched_at": "2026-12-19T16:21:35Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392397396,
+ "revid": 1392398224,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -1654,7 +1654,7 @@
      "wiki": "Danny Noppert",
      "country": "NED",
      "seed": 15,
-     "avg": null,
+     "avg": 93.19,
      "bold": false
     },
     {
@@ -1662,13 +1662,13 @@
      "wiki": "",
      "country": "CAN",
      "seed": null,
-     "avg": null,
+     "avg": 83.63,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -1686,6 +1686,10 @@
     [
      2,
      3
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-19",
@@ -3461,7 +3465,14 @@
    "round": "R2",
    "index": 18,
    "p": [
-    null,
+    {
+     "name": "Danny Noppert",
+     "wiki": "Danny Noppert",
+     "country": "NED",
+     "seed": 15,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Justin Hood",
      "wiki": "Justin Hood (darts player)",
