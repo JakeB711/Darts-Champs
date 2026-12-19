@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T20:10:42Z",
+ "fetched_at": "2026-12-19T20:21:26Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392422418,
+ "revid": 1392424559,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -2725,7 +2725,7 @@
      "wiki": "Mike De Decker",
      "country": "BEL",
      "seed": null,
-     "avg": null,
+     "avg": 84.54,
      "bold": false
     },
     {
@@ -2733,13 +2733,13 @@
      "wiki": "Nitin Kumar",
      "country": "IND",
      "seed": null,
-     "avg": null,
+     "avg": 85.88,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
    "sets": [
     [
@@ -2752,6 +2752,14 @@
     ],
     [
      2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
      3
     ]
    ],
@@ -3787,7 +3795,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Nitin Kumar",
+     "wiki": "Nitin Kumar",
+     "country": "IND",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

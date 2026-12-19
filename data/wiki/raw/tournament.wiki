@@ -255,7 +255,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}}'''
 # '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
 # '''{{flagathlete|[[Ricardo Pietreczko]]|GER}}'''
-# '''{{flagathlete|[[Mike De Decker]]|BEL}}'''
+# {{flagathlete|[[Mike De Decker]]|BEL}} ''(first round)''
 # {{flagathlete|[[Peter Wright (darts player)|Peter Wright]]|SCO}} ''(first round)''
 # '''{{flagathlete|[[Michael Smith (darts player)|Michael Smith]]|ENG}}'''
 # '''{{flagathlete|[[Karel Sedláček]]|CZE}}'''
@@ -733,7 +733,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} ||  ||
+| '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=84.54}} || {{dart score|2|3}} || {{PDCFlag|Nitin Kumar|avg=85.88|b=1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}}
 |-
 | '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} ||  ||  ||  ||  ||
 |-
@@ -2021,11 +2021,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team06 = {{PDCFlag|Leon Weber|avg=81.87}}
 | RD1-score06= 2
 | RD1-seed07 = &nbsp;
-| RD1-team07 = {{PDCFlag|Mike De Decker|avg=}}
-| RD1-score07=
+| RD1-team07 = {{PDCFlag|Mike De Decker|avg=84.54}}
+| RD1-score07= 2
 | RD1-seed08 = Q
-| RD1-team08 = {{PDCFlag|Nitin Kumar|avg=}}
-| RD1-score08=
+| RD1-team08 = {{PDCFlag|Nitin Kumar|avg=85.88}}
+| RD1-score08= 3
 | RD1-seed09 = 11
 | RD1-team09 = {{PDCFlag|Wessel Nijman|avg=95.55}}
 | RD1-score09= 3
@@ -2060,8 +2060,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed03 = 27
 | RD2-team03 = {{PDCFlag|Ryan Joyce|avg=}}
 | RD2-score03=
-| RD2-seed04 =
-| RD2-team04 = {{PDCFlag||avg=}}
+| RD2-seed04 = Q
+| RD2-team04 = {{PDCFlag|Nitin Kumar|avg=}}
 | RD2-score04=
 | RD2-seed05 = 11
 | RD2-team05 = {{PDCFlag|Wessel Nijman|avg=}}
