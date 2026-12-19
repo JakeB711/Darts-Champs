@@ -733,7 +733,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} ||  ||  ||
+| '''61''' || rowspan="4" | 1 || {{PDCFlag|Mike De Decker|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} ||  ||
 |-
 | '''62''' || {{PDCFlag|Ricardo Pietreczko|avg=}} ||  || {{PDCFlag|Daniel Klose|avg=}} ||  ||  ||  ||  ||
 |-
