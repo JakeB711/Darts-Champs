@@ -1334,10 +1334,10 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Scott Williams|avg=}}
 | RD2-score04=
 | RD2-seed05 = Q
-| RD2-team05 = {{PDCFlag|Cor Dekker|avg=}}
+| RD2-team05 = {{PDCFlag|Cor Dekker|avg=88.08}}
 | RD2-score05= 3
 | RD2-seed06 = &nbsp;
-| RD2-team06 = {{PDCFlag|Ian White|avg=}}
+| RD2-team06 = {{PDCFlag|Ian White|avg=88.76}}
 | RD2-score06= 1
 | RD2-seed07 = 17
 | RD2-team07 = {{PDCFlag|Kevin Doets|avg=}}
