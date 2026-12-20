@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T16:10:20Z",
+ "fetched_at": "2026-12-20T16:43:45Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392535810,
+ "revid": 1392541209,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3055,7 +3055,7 @@
      "wiki": "Joe Cullen (darts player)",
      "country": "ENG",
      "seed": 32,
-     "avg": null,
+     "avg": 96.34,
      "bold": false
     },
     {
@@ -3063,15 +3063,28 @@
      "wiki": "Scott Williams (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 93.85,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    0,
+    3
    ],
-   "sets": null,
+   "sets": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
    "date": "2026-12-20",
    "time": "12:30",
    "match_no": 68
@@ -3460,7 +3473,24 @@
     3,
     1
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
    "date": "2026-12-20",
    "time": "12:30",
    "match_no": 66

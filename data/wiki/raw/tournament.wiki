@@ -252,7 +252,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[William O'Connor (darts player)|William O'Connor]]|IRL}}'''
 # '''{{flagathlete|[[Niko Springer]]|GER}}'''
 # '''{{flagathlete|[[Daryl Gurney]]|NIR}}'''
-# '''{{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}}'''
+# {{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
 # '''{{flagathlete|[[Ricardo Pietreczko]]|GER}}'''
 # {{flagathlete|[[Mike De Decker]]|BEL}} ''(first round)''
@@ -260,7 +260,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Michael Smith (darts player)|Michael Smith]]|ENG}}'''
 # '''{{flagathlete|[[Karel Sedláček]]|CZE}}'''
 # '''{{flagathlete|[[Justin Hood (darts player)|Justin Hood]]|ENG}}'''
-# '''{{flagathlete|[[Jeffrey de Graaf]]|SWE}}'''
+# {{flagathlete|[[Jeffrey de Graaf]]|SWE}} ''(second round)''
 
 {{col-3}}
 '''Pro Tour Order of Merit'''
@@ -335,7 +335,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|José Marquês|POR}} ''(first round)''
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
 * {{flagathlete|[[David Munyua]]|KEN}} ''(first round)''
-* '''{{flagathlete|[[Haruki Muramatsu]]|JPN}}'''
+* {{flagathlete|[[Haruki Muramatsu]]|JPN}} ''(second round)''
 * '''{{flagathlete|[[Paolo Nebrida]]|PHL}}'''
 * {{flagathlete|Anton Östlund|SWE}} ''(first round)''
 * '''{{flagathlete|[[Christian Perez (darts player)|Christian Perez]]|PHI}}'''
@@ -763,11 +763,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''65''' || rowspan="4" | 2 || {{PDCFlag|Cor Dekker|avg=88.08|b=1}} || {{dart score|3|1}} || {{PDCFlag|Ian White|avg=88.76}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''66''' || {{PDCFlag|Andrew Gilding|avg=92.60}} ||  || {{PDCFlag|Haruki Muramatsu|avg=90.11}} ||  ||  ||  ||  || 
+| '''66''' || {{PDCFlag|Andrew Gilding|avg=92.60|b=1}} || {{dart score|3|1}} || {{PDCFlag|Haruki Muramatsu|avg=90.11}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |-
 | '''67''' || {{PDCFlag|Jack Drayton|avg=99.12}} ||  || {{PDCFlag|Jeffrey de Graaf|avg=91.79}} ||  ||  ||  ||  || 
 |-
-| '''68''' || {{PDCFlag|Joe Cullen|avg=}} ||  || {{PDCFlag|Scott Williams|avg=}} ||  ||  ||  ||  || 
+| '''68''' || {{PDCFlag|Joe Cullen|avg=96.34}} || {{dart score|0|3}} || {{PDCFlag|Scott Williams|avg=93.85|b=1}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|2|3}} ||  {{n/a}} ||  {{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
