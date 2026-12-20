@@ -278,7 +278,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
-# '''{{flagathlete|[[Gabriel Clemens]]|GER}}'''
+# {{flagathlete|[[Gabriel Clemens]]|GER}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
 # '''{{flagathlete|[[Keane Barry]]|IRL}}'''
 # '''{{flagathlete|[[Bradley Brooks]]|ENG}}'''
@@ -346,7 +346,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
 * {{flagathlete|Jesús Sálate|ARG}} ''(first round)''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
-* '''{{flagathlete|[[Adam Sevada]]|USA}}'''
+* {{flagathlete|[[Adam Sevada]]|USA}} ''(second round)''
 * {{flagathlete|[[Fallon Sherrock]]|ENG}} ''(first round)''
 * '''{{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}'''
 * {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
@@ -786,7 +786,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''70''' || {{PDCFlag|Beau Greaves|avg=97.88|b=1}} || {{dart score|3|2}} || {{PDCFlag|Gabriel Clemens|avg=89.59}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|0}}
 |-
-| '''71''' || {{PDCFlag|Luke Littler|avg=96.09|b=1}} || {{dart score|3|0}} || {{PDCFlag|Adam Sevada|avg=87.84}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|2}} ||  || 
+| '''71''' || {{PDCFlag|Luke Littler|avg=96.09|b=1}} || {{dart score|3|0}} || {{PDCFlag|Adam Sevada|avg=87.84}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
 | '''72''' || {{PDCFlag|Jermaine Wattimena|avg=}} ||  || {{PDCFlag|Ricky Evans|avg=}} ||  ||  ||  ||  || 
 |}
