@@ -1349,7 +1349,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag||avg=}}
 | RD3-score01=
-| RD3-seed02 =
+| RD3-seed02 = &nbsp;
 | RD3-team02 = {{PDCFlag|Scott Williams|avg=}}
 | RD3-score02=
 | RD3-seed03 = Q
@@ -1674,7 +1674,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04=
 
 | RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
 | RD4-score01=
 | RD4-seed02 =
 | RD4-team02 = {{PDCFlag||avg=}}
@@ -2166,7 +2166,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 5 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 7 || 1 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 1 || 0 || 0 || 0 || 0
 |-
