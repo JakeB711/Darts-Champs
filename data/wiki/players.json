@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:54:19Z",
+ "fetched_at": "2026-12-20T21:05:28Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2670,7 +2670,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1392371665,
+   "revid": 1392569684,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -2773,7 +2773,7 @@
   },
   "gabriel-clemens": {
    "wiki_title": "Gabriel Clemens",
-   "revid": 1392567090,
+   "revid": 1392569715,
    "nickname": "\"German Giant\"",
    "birth_date": "1983-08-16",
    "birth_place": "Saarlouis, West Germany",
@@ -2807,7 +2807,7 @@
        "3R",
        "2R",
        "3R",
-       ""
+       "2R"
       ]
      },
      {

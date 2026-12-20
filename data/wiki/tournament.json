@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T20:43:13Z",
+ "fetched_at": "2026-12-20T21:05:28Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392567326,
+ "revid": 1392569801,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3195,7 +3195,7 @@
      "wiki": "Beau Greaves",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 97.88,
      "bold": false
     },
     {
@@ -3203,13 +3203,13 @@
      "wiki": "Gabriel Clemens",
      "country": "GER",
      "seed": null,
-     "avg": null,
+     "avg": 89.59,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -4154,7 +4154,14 @@
    "round": "R3",
    "index": 2,
    "p": [
-    null,
+    {
+     "name": "Beau Greaves",
+     "wiki": "Beau Greaves",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Jack Drayton",
      "wiki": "",

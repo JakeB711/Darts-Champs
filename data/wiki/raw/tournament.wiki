@@ -1426,11 +1426,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 0
 
 | RD2-seed01 = &nbsp;
-| RD2-team01 = {{PDCFlag|Beau Greaves|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Beau Greaves|avg=97.88}}
+| RD2-score01= 3
 | RD2-seed02 = &nbsp;
-| RD2-team02 = {{PDCFlag|Gabriel Clemens|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Gabriel Clemens|avg=89.59}}
+| RD2-score02= 2
 | RD2-seed03 = Q
 | RD2-team03 = {{PDCFlag|Jack Drayton|avg=99.12}}
 | RD2-score03= 3
@@ -1451,7 +1451,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08=
 
 | RD3-seed01 =
-| RD3-team01 = {{PDCFlag||avg=}}
+| RD3-team01 = {{PDCFlag|Beau Greaves|avg=}}
 | RD3-score01=
 | RD3-seed02 = Q
 | RD3-team02 = {{PDCFlag|Jack Drayton|avg=}}
