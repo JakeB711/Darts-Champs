@@ -788,7 +788,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''71''' || {{PDCFlag|Luke Littler|avg=96.09|b=1}} || {{dart score|3|0}} || {{PDCFlag|Adam Sevada|avg=87.84}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''72''' || {{PDCFlag|Jermaine Wattimena|avg=}} ||  || {{PDCFlag|Ricky Evans|avg=}} ||  ||  ||  ||  || 
+| '''72''' || {{PDCFlag|Jermaine Wattimena|avg=89.56|b=1}} || {{dart score|3|0}} || {{PDCFlag|Ricky Evans|avg=88.19}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
