@@ -402,7 +402,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''03''' || {{PDCFlag|Luke Littler|avg=102.10|b=1}} || {{dart score|3|0}} || {{PDCFlag|Christian Kist|avg=91.75}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
 |-
-| '''04''' || '''{{PDCFlag|Jeffrey de Graaf|avg=94.98|b=1}}''' || {{dart score|3|0}} || {{PDCFlag|David Fidler|avg=86.31}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
+| '''04''' || {{PDCFlag|Jeffrey de Graaf|avg=94.98|b=1}} || {{dart score|3|0}} || {{PDCFlag|David Fidler|avg=86.31}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}
 |}
 {{hidden end}}
 
@@ -420,7 +420,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''05''' || rowspan="4" | 1 || '''{{PDCFlag|Scott Williams|avg=93.59|b=1}}''' || {{dart score|3|0}} || {{PDCFlag|Jeffrey de Zwaan|avg=85.27}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
+| '''05''' || rowspan="4" | 1 || {{PDCFlag|Scott Williams|avg=93.59|b=1}} || {{dart score|3|0}} || {{PDCFlag|Jeffrey de Zwaan|avg=85.27}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
 | '''06''' || {{PDCFlag|Cameron Menzies|avg=88.57}} || {{dart score|0|3}} || {{PDCFlag|Jack Drayton|avg=89.84|b=1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{dart score|0|3}} ||  colspan=2{{n/a}}
 |-
@@ -1265,7 +1265,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 1====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One">{{cite web|title=Day One: Littler opens bid for third consecutive World Championship crown|url=https://www.pdc.tv/news/2026/december/11/littler-opens-bid-third-consecutive-world-championship-crown/ |publisher=[[Professional Darts Corporation]] |access-date=11 December 2026}}</ref><ref name="Day Two">{{cite web|title=Day Two: Greaves thrashes Wade to make history at Ally Pally|url=https://www.pdc.tv/news/2026/december/12/Greaves-thrashes-Wade-to-make-history-at-Ally-Pally |publisher=[[Professional Darts Corporation]] |access-date=12 December 2026}}</ref><ref name="Day Three">{{cite web|title=Day Three: Van Veen & Anderson progress with ruthless displays|url=https://www.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays |publisher=[[Professional Darts Corporation]] |access-date=13 December 2026}}</ref><ref name="Day Four">{{cite web|title=Day Four: Sensational Smith sets up Anderson clash at World Darts Championship|url=https://www.pdc.tv/news/2026/december/14/sensational-smith-sets-anderson-showdown-world-darts-championship/ |publisher=[[Professional Darts Corporation]] |access-date=14 December 2026}}</ref><ref name="Day Five">{{cite web|title=Day Five: Hunt dumps out Clayton as Searle wins Ally Pally classic|url=https://www.pdc.tv/news/2026/december/15/Hunt-dumps-out-Clayton-as-Searle-wins-Ally-Pally-classic/ |publisher=[[Professional Darts Corporation]] |access-date=15 December 2026}}</ref><ref name="Day Six">{{cite web|title=Day Six: Humphries eases through on Day Six|url=https://www.pdc.tv/news/2026/december/16/Humphries-eases-through-on-Day-Six/ |publisher=[[Professional Darts Corporation]] |access-date=16 December 2026}}</ref><ref name="Day Seven">{{cite web|title=Day Seven: Nerveless Smith stuns Price on Day Seven at Alexandra Palace|url=https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/ |publisher=[[Professional Darts Corporation]] |access-date=17 December 2026}}</ref><ref name="Day Eight">{{cite web|title=Day Eight: Van Gerwen powers through as Coates knocks out Wright|url=https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright |publisher=[[Professional Darts Corporation]] |access-date=18 December 2026}}</ref>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One">{{cite web|title=Day One: Littler opens bid for third consecutive World Championship crown|url=https://www.pdc.tv/news/2026/december/11/littler-opens-bid-third-consecutive-world-championship-crown/ |publisher=[[Professional Darts Corporation]] |access-date=11 December 2026}}</ref><ref name="Day Two">{{cite web|title=Day Two: Greaves thrashes Wade to make history at Ally Pally|url=https://www.pdc.tv/news/2026/december/12/Greaves-thrashes-Wade-to-make-history-at-Ally-Pally |publisher=[[Professional Darts Corporation]] |access-date=12 December 2026}}</ref><ref name="Day Three">{{cite web|title=Day Three: Van Veen & Anderson progress with ruthless displays|url=https://www.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays |publisher=[[Professional Darts Corporation]] |access-date=13 December 2026}}</ref><ref name="Day Four">{{cite web|title=Day Four: Sensational Smith sets up Anderson clash at World Darts Championship|url=https://www.pdc.tv/news/2026/december/14/sensational-smith-sets-anderson-showdown-world-darts-championship/ |publisher=[[Professional Darts Corporation]] |access-date=14 December 2026}}</ref><ref name="Day Five">{{cite web|title=Day Five: Hunt dumps out Clayton as Searle wins Ally Pally classic|url=https://www.pdc.tv/news/2026/december/15/Hunt-dumps-out-Clayton-as-Searle-wins-Ally-Pally-classic/ |publisher=[[Professional Darts Corporation]] |access-date=15 December 2026}}</ref><ref name="Day Six">{{cite web|title=Day Six: Humphries eases through on Day Six|url=https://www.pdc.tv/news/2026/december/16/Humphries-eases-through-on-Day-Six/ |publisher=[[Professional Darts Corporation]] |access-date=16 December 2026}}</ref><ref name="Day Seven">{{cite web|title=Day Seven: Nerveless Smith stuns Price on Day Seven at Alexandra Palace|url=https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/ |publisher=[[Professional Darts Corporation]] |access-date=17 December 2026}}</ref><ref name="Day Eight">{{cite web|title=Day Eight: Van Gerwen powers through as Coates knocks out Wright|url=https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright |publisher=[[Professional Darts Corporation]] |access-date=18 December 2026}}</ref><ref name="Day Nine">{{cite web|title=Day Nine: Emotional Aspinall produces stellar display on Day Nine|url=https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine/ |publisher=[[Professional Darts Corporation]] |access-date=19 December 2026}}</ref>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1369,7 +1369,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 2====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1475,7 +1475,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 3====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1579,7 +1579,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 4====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1685,7 +1685,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 5====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1789,7 +1789,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 6====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1895,7 +1895,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 7====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -1999,7 +1999,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ====Section 8====
 {{#invoke:bracket|16TeamBracket
-| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/>
+| RD1={{nowrap|1='''First round'''<br />''(best of 5 sets)''<br />11–19 December}}<br><ref name="Day One"/><ref name="Day Two"/><ref name="Day Three"/><ref name="Day Four"/><ref name="Day Five"/><ref name="Day Six"/><ref name="Day Seven"/><ref name="Day Eight"/><ref name="Day Nine"/>
 | RD2={{nowrap|1='''Second round'''<br />''(best of 5 sets)''<br />20–23 December}}
 | RD3={{nowrap|1='''Third round'''<br />''(best of 7 sets)''<br />27–29 December}}
 | RD4={{nowrap|1='''Fourth round'''<br />''(best of 7 sets)''<br />29–30 December}}
@@ -2231,7 +2231,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 63 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 64 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
