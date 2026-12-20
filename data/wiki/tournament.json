@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T11:21:40Z",
+ "fetched_at": "2026-12-20T12:32:50Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392510907,
+ "revid": 1392517510,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3784,7 +3784,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "12:30",
+   "match_no": 91
   },
   {
    "id": "R2-26",
@@ -3812,7 +3815,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "12:30",
+   "match_no": 89
   },
   {
    "id": "R2-27",
@@ -3840,7 +3846,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "19:00",
+   "match_no": 94
   },
   {
    "id": "R2-28",
@@ -3868,7 +3877,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "12:30",
+   "match_no": 92
   },
   {
    "id": "R2-29",
@@ -3896,7 +3908,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "19:00",
+   "match_no": 95
   },
   {
    "id": "R2-30",
@@ -3924,7 +3939,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "12:30",
+   "match_no": 90
   },
   {
    "id": "R2-31",
@@ -3952,7 +3970,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "19:00",
+   "match_no": 93
   },
   {
    "id": "R2-32",
@@ -3980,7 +4001,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-23",
+   "time": "19:00",
+   "match_no": 96
   },
   {
    "id": "R3-1",
@@ -4420,7 +4444,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 88,
+ "table_matches": 96,
  "prize_money": {
   "W": 1000000,
   "F": 400000,

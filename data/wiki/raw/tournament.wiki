@@ -896,13 +896,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''89''' || rowspan="4" | 2 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''89''' || rowspan="4" | 2 || {{PDCFlag|Niko Springer|avg=}} ||  || {{PDCFlag|Ryuta Arihara|avg=}} ||  ||  ||  ||  || 
 |-
-| '''90''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''90''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} ||  ||  ||  ||  || 
 |-
-| '''91''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''91''' || {{PDCFlag|Raymond Smith|avg=}} ||  || {{PDCFlag|Alan Soutar|avg=}} ||  ||  ||  ||  || 
 |-
-| '''92''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''92''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -917,13 +917,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''93''' || rowspan="4" | 2 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''93''' || rowspan="4" | 2 || {{PDCFlag|Wessel Nijman|avg=}} ||  || {{PDCFlag|Max Hopp|avg=}} ||  ||  ||  ||  || 
 |-
-| '''94''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''94''' || {{PDCFlag|Ryan Searle|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  || 
 |-
-| '''95''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''95''' || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|Keane Barry|avg=}} ||  ||  ||  ||  || 
 |-
-| '''96''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  || 
+| '''96''' || {{PDCFlag|Damon Heta|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -2231,7 +2231,7 @@ This table shows the number of players by country in the tournament. A total of 
 | align="left" | {{Flag|Turkey}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! Total
-! 128 !! 64 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
 == Notes ==
