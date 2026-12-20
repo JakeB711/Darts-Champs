@@ -782,7 +782,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''69''' || rowspan="4" | 2 || {{PDCFlag|Kevin Doets|avg=}} ||  || {{PDCFlag|Connor Scutt|avg=}} ||  ||  ||  ||  || 
+| '''69''' || rowspan="4" | 2 || {{PDCFlag|Kevin Doets|avg=}} ||  || {{PDCFlag|Connor Scutt|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} ||  ||  || 
 |-
 | '''70''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Gabriel Clemens|avg=}} ||  ||  ||  ||  || 
 |-
