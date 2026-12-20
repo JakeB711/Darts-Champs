@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T19:59:23Z",
+ "fetched_at": "2026-12-20T20:10:28Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392561985,
+ "revid": 1392563262,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3147,7 +3147,7 @@
      "wiki": "Kevin Doets",
      "country": "NED",
      "seed": 17,
-     "avg": null,
+     "avg": 100.3,
      "bold": false
     },
     {
@@ -3155,13 +3155,13 @@
      "wiki": "Connor Scutt",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 94.03,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -3175,6 +3175,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-20",
@@ -4121,7 +4125,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Kevin Doets",
+     "wiki": "Kevin Doets",
+     "country": "NED",
+     "seed": 17,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

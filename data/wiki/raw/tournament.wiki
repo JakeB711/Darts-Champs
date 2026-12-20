@@ -284,7 +284,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Bradley Brooks]]|ENG}}'''
 # '''{{flagathlete|[[Callan Rydz]]|ENG}}'''
 # {{flagathlete|[[James Hurrell]]|ENG}} ''(first round)''
-# '''{{flagathlete|[[Connor Scutt]]|ENG}}'''
+# {{flagathlete|[[Connor Scutt]]|ENG}} ''(second round)''
 # '''{{flagathlete|Joe Hunt|ENG}}'''
 # {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
 # '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
@@ -767,7 +767,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''67''' || {{PDCFlag|Jack Drayton|avg=99.12|b=1}} || {{dart score|3|2}} || {{PDCFlag|Jeffrey de Graaf|avg=91.79}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|0}}
 |-
-| '''68''' || {{PDCFlag|Joe Cullen|avg=96.34}} || {{dart score|0|3}} || {{PDCFlag|Scott Williams|avg=93.85|b=1}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|2|3}} ||  {{n/a}} ||  {{n/a}}
+| '''68''' || {{PDCFlag|Joe Cullen|avg=96.34}} || {{dart score|0|3}} || {{PDCFlag|Scott Williams|avg=93.85|b=1}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|2|3}} || colspan=2{{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -782,7 +782,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''69''' || rowspan="4" | 2 || {{PDCFlag|Kevin Doets|avg=}} ||  || {{PDCFlag|Connor Scutt|avg=}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|2}} ||  || 
+| '''69''' || rowspan="4" | 2 || {{PDCFlag|Kevin Doets|avg=100.30|b=1}} || {{dart score|3|1}} || {{PDCFlag|Connor Scutt|avg=94.03}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|1}} || {{n/a}}
 |-
 | '''70''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Gabriel Clemens|avg=}} ||  ||  ||  ||  || 
 |-
@@ -1340,11 +1340,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team06 = {{PDCFlag|Ian White|avg=88.76}}
 | RD2-score06= 1
 | RD2-seed07 = 17
-| RD2-team07 = {{PDCFlag|Kevin Doets|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Kevin Doets|avg=100.30}}
+| RD2-score07= 3
 | RD2-seed08 = &nbsp;
-| RD2-team08 = {{PDCFlag|Connor Scutt|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Connor Scutt|avg=94.03}}
+| RD2-score08= 1
 
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag||avg=}}
@@ -1355,8 +1355,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed03 = Q
 | RD3-team03 = {{PDCFlag|Cor Dekker|avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = 17
+| RD3-team04 = {{PDCFlag|Kevin Doets|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
@@ -2116,7 +2116,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
-| rowspan=7 style="text-align:center" |1
+| rowspan=6 style="text-align:center" |1
 |105.98
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
@@ -2146,7 +2146,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Ryan Searle (darts player)|Ryan Searle]]
 | style="background:#FFccCC;" |''Lost''
 |-
+|[[Kevin Doets]]
+| style="text-align:center" |2
+|100.30
 |[[Connor Scutt]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
+|[[Connor Scutt]]
+| style="text-align:center" |1
 |100.10
 |Carl Wilson
 | style="background:#CCFFCC;" |'''Won'''
@@ -2168,7 +2175,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|England}} || 40 || 28 || 7 || 1 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 9 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 9 || 2 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 0 || 0 || 0 || 0 || 0
 |-
