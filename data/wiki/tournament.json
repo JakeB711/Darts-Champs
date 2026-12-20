@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T22:22:30Z",
+ "fetched_at": "2026-12-20T22:44:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392578701,
+ "revid": 1392581309,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3467,7 +3467,7 @@
      "wiki": "Jermaine Wattimena",
      "country": "NED",
      "seed": 20,
-     "avg": null,
+     "avg": 89.56,
      "bold": false
     },
     {
@@ -3475,13 +3475,13 @@
      "wiki": "Ricky Evans (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 88.19,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": null,
    "date": "2026-12-20",
@@ -4243,7 +4243,14 @@
    "index": 5,
    "p": [
     null,
-    null
+    {
+     "name": "Jermaine Wattimena",
+     "wiki": "Jermaine Wattimena",
+     "country": "NED",
+     "seed": 20,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

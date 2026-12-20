@@ -317,7 +317,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 *{{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
 * '''{{flagathlete|[[Cor Dekker]]|NOR}}'''
 * '''{{flagathlete|Jack Drayton|ENG}}'''
-* '''{{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}}'''
+* {{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}} ''(second round)''
 * {{flagathlete|David Fidler|CZE}} ''(first round)''
 * {{flagathlete|Brayden Hall|CAN}} ''(first round)''
 * {{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}} ''(first round)''
@@ -1360,7 +1360,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04=
 
 | RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
 | RD4-score01=
 | RD4-seed02 =
 | RD4-team02 = {{PDCFlag||avg=}}
@@ -1550,11 +1550,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team06 = {{PDCFlag|Charlie Manby|avg=}}
 | RD2-score06=
 | RD2-seed07 = 20
-| RD2-team07 = {{PDCFlag|Jermaine Wattimena|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Jermaine Wattimena|avg=89.56}}
+| RD2-score07= 3
 | RD2-seed08 = Q
-| RD2-team08 = {{PDCFlag|Ricky Evans|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Ricky Evans|avg=88.19}}
+| RD2-score08= 0 
 
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag|flag=ENG|avg=}}
@@ -1565,8 +1565,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = 20
+| RD3-team04 = {{PDCFlag|Jermaine Wattimena|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
