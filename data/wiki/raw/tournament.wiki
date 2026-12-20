@@ -1642,11 +1642,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team02 = {{PDCFlag|Archie Self|avg=}}
 | RD2-score02=
 | RD2-seed03 = 28
-| RD2-team03 = {{PDCFlag|Andrew Gilding|avg=}}
-| RD2-score03=
+| RD2-team03 = {{PDCFlag|Andrew Gilding|avg=92.60}}
+| RD2-score03= 3
 | RD2-seed04 = Q
-| RD2-team04 = {{PDCFlag|Haruki Muramatsu|avg=}}
-| RD2-score04=
+| RD2-team04 = {{PDCFlag|Haruki Muramatsu|avg=90.11}}
+| RD2-score04= 1
 | RD2-seed05 = 12
 | RD2-team05 = {{PDCFlag|Martin Schindler|avg=}}
 | RD2-score05=
@@ -1663,8 +1663,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score01=
-| RD3-seed02 =
-| RD3-team02 = {{PDCFlag||avg=}}
+| RD3-seed02 = 28
+| RD3-team02 = {{PDCFlag|Andrew Gilding|avg=}}
 | RD3-score02=
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
