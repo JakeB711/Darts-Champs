@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T16:43:45Z",
+ "fetched_at": "2026-12-20T16:54:30Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392541209,
+ "revid": 1392541773,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3225,7 +3225,28 @@
     3,
     2
    ],
-   "sets": null,
+   "sets": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-20",
    "time": "12:30",
    "match_no": 67
@@ -4059,7 +4080,14 @@
    "index": 0,
    "p": [
     null,
-    null
+    {
+     "name": "Scott Williams",
+     "wiki": "Scott Williams (darts player)",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
