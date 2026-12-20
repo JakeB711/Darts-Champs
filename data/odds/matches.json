@@ -1953,7 +1953,34 @@
    ],
    "start": "2026-12-20T13:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     1.36,
+     3.2
+    ],
+    "betfair-ex": [
+     1.44,
+     3.2
+    ],
+    "betfred": [
+     1.333,
+     3.2
+    ],
+    "paddypower": [
+     1.33,
+     3.25
+    ],
+    "unibet": [
+     1.38,
+     3.0
+    ],
+    "williamhill": [
+     1.333,
+     3.3
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222250": {
    "p": [
@@ -1976,18 +2003,18 @@
   "id1900061677222254": {
    "p": [
     "van Veen, Gian",
-    "Last 64 P34"
+    "Coates, Henry"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T21:15:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222256": {
    "p": [
     "Gurney, Daryl",
     "Suljovic, Mensur"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T12:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2014,7 +2041,7 @@
     "Smith, Ross",
     "Owen, Rob"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T22:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2023,25 +2050,25 @@
     "Zonneveld, Niels",
     "Nebrida, Paolo"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T13:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
   "id1900061677222266": {
    "p": [
-    "Last 64 P37",
+    "Noppert, Danny",
     "Hood, Justin"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T14:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222268": {
    "p": [
     "Anderson, Gary",
     "Smith, Michael"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T20:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2052,7 +2079,34 @@
    ],
    "start": "2026-12-20T12:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     2.0,
+     1.8
+    ],
+    "betfair-ex": [
+     2.06,
+     1.92
+    ],
+    "betfred": [
+     1.833,
+     1.952
+    ],
+    "paddypower": [
+     1.83,
+     1.91
+    ],
+    "unibet": [
+     2.0,
+     1.8
+    ],
+    "williamhill": [
+     1.952,
+     1.833
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222272": {
    "p": [
@@ -2068,7 +2122,7 @@
     "Bunting, Stephen",
     "Wenig, Lukas"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T15:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2077,7 +2131,7 @@
     "van Duijvenbode, Dirk",
     "van Barneveld, Raymond"
    ],
-   "start": "2026-12-20T12:30:00.000Z",
+   "start": "2026-12-22T19:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2097,7 +2151,34 @@
    ],
    "start": "2026-12-20T15:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     2.1,
+     1.72
+    ],
+    "betfair-ex": [
+     2.2,
+     1.81
+    ],
+    "betfred": [
+     2.0,
+     1.8
+    ],
+    "paddypower": [
+     2.1,
+     1.73
+    ],
+    "unibet": [
+     2.02,
+     1.8
+    ],
+    "williamhill": [
+     2.0,
+     1.8
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222294": {
    "p": [
@@ -2115,7 +2196,34 @@
    ],
    "start": "2026-12-20T14:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     2.62,
+     1.5
+    ],
+    "betfair-ex": [
+     2.8,
+     1.55
+    ],
+    "betfred": [
+     2.625,
+     1.5
+    ],
+    "paddypower": [
+     2.63,
+     1.5
+    ],
+    "unibet": [
+     2.75,
+     1.46
+    ],
+    "williamhill": [
+     2.5,
+     1.526
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222298": {
    "p": [
@@ -2124,7 +2232,34 @@
    ],
    "start": "2026-12-20T12:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     2.0,
+     1.8
+    ],
+    "betfair-ex": [
+     2.06,
+     1.92
+    ],
+    "betfred": [
+     1.909,
+     1.909
+    ],
+    "paddypower": [
+     1.91,
+     1.83
+    ],
+    "unibet": [
+     1.98,
+     1.83
+    ],
+    "williamhill": [
+     1.8,
+     2.0
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222300": {
    "p": [
@@ -2158,16 +2293,16 @@
     "Aspinall, Nathan",
     "Rydz, Callan"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T22:15:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222308": {
    "p": [
     "Cross, Rob",
     "Pietreczko, Ricardo"
    ],
-   "start": "2026-12-21T12:30:00.000Z",
+   "start": "2026-12-21T15:45:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2214,7 +2349,30 @@
    ],
    "start": "2026-12-20T12:30:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     1.16,
+     5.0
+    ],
+    "betfair-ex": [
+     1.2,
+     5.4
+    ],
+    "betfred": [
+     1.2,
+     4.5
+    ],
+    "paddypower": [
+     1.2,
+     4.5
+    ],
+    "unibet": [
+     1.18,
+     5.0
+    ]
+   },
+   "fetched": "2026-12-20T05:40:56Z"
   },
   "id1900061677222356": {
    "p": [

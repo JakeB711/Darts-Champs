@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T00:00:00Z",
+ "fetched_at": "2026-12-20T05:40:47Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -8196,7 +8196,7 @@
   },
   "peter-wright": {
    "wiki_title": "Peter Wright (darts player)",
-   "revid": 1390984591,
+   "revid": 1392479104,
    "nickname": "\"Snakebite\"",
    "birth_date": "1970-03-10",
    "birth_place": "Livingston, West Lothian, Scotland",
@@ -15646,7 +15646,7 @@
   },
   "nitin-kumar": {
    "wiki_title": "Nitin Kumar",
-   "revid": 1392424777,
+   "revid": 1392463197,
    "nickname": "\"The Royal Bengal\"",
    "birth_date": "1985-11-14",
    "birth_place": "Chennai, India",
@@ -15696,7 +15696,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Nitin_Kumar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "image_file": "Nitin_Kumar.png"
   },
   "wessel-nijman": {
    "wiki_title": "Wessel Nijman",

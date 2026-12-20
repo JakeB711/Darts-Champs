@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T00:00:00Z",
+ "fetched_at": "2026-12-20T05:40:47Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392453818,
+ "revid": 1392482090,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3228,8 +3228,8 @@
    ],
    "sets": null,
    "date": "2026-12-21",
-   "time": "12:30",
-   "match_no": 73
+   "time": "19:00",
+   "match_no": 80
   },
   {
    "id": "R2-8",
@@ -3260,7 +3260,7 @@
    "sets": null,
    "date": "2026-12-21",
    "time": "12:30",
-   "match_no": 74
+   "match_no": 76
   },
   {
    "id": "R2-9",
@@ -3290,8 +3290,8 @@
    ],
    "sets": null,
    "date": "2026-12-21",
-   "time": "12:30",
-   "match_no": 75
+   "time": "19:00",
+   "match_no": 79
   },
   {
    "id": "R2-10",
@@ -3322,7 +3322,7 @@
    "sets": null,
    "date": "2026-12-21",
    "time": "12:30",
-   "match_no": 76
+   "match_no": 73
   },
   {
    "id": "R2-11",
@@ -3352,8 +3352,8 @@
    ],
    "sets": null,
    "date": "2026-12-21",
-   "time": "19:00",
-   "match_no": 77
+   "time": "12:30",
+   "match_no": 75
   },
   {
    "id": "R2-12",
@@ -3477,7 +3477,7 @@
    "sets": null,
    "date": "2026-12-21",
    "time": "19:00",
-   "match_no": 79
+   "match_no": 77
   },
   {
    "id": "R2-16",
@@ -3507,8 +3507,8 @@
    ],
    "sets": null,
    "date": "2026-12-21",
-   "time": "19:00",
-   "match_no": 80
+   "time": "12:30",
+   "match_no": 74
   },
   {
    "id": "R2-17",
@@ -3536,7 +3536,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "19:00",
+   "match_no": 87
   },
   {
    "id": "R2-18",
@@ -3564,7 +3567,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "12:30",
+   "match_no": 81
   },
   {
    "id": "R2-19",
@@ -3592,7 +3598,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "12:30",
+   "match_no": 83
   },
   {
    "id": "R2-20",
@@ -3620,7 +3629,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "19:00",
+   "match_no": 86
   },
   {
    "id": "R2-21",
@@ -3648,7 +3660,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "19:00",
+   "match_no": 88
   },
   {
    "id": "R2-22",
@@ -3676,7 +3691,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "12:30",
+   "match_no": 82
   },
   {
    "id": "R2-23",
@@ -3704,7 +3722,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "12:30",
+   "match_no": 84
   },
   {
    "id": "R2-24",
@@ -3732,7 +3753,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-22",
+   "time": "19:00",
+   "match_no": 85
   },
   {
    "id": "R2-25",
@@ -4396,7 +4420,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 80,
+ "table_matches": 88,
  "prize_money": {
   "W": 1000000,
   "F": 400000,
