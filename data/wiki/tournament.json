@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T15:25:34Z",
+ "fetched_at": "2026-12-20T16:10:20Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392532295,
+ "revid": 1392535810,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3196,7 +3196,7 @@
      "wiki": "",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 99.12,
      "bold": false
     },
     {
@@ -3204,13 +3204,13 @@
      "wiki": "Jeffrey de Graaf",
      "country": "SWE",
      "seed": null,
-     "avg": null,
+     "avg": 91.79,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": null,
    "date": "2026-12-20",
@@ -4064,7 +4064,14 @@
    "index": 2,
    "p": [
     null,
-    null
+    {
+     "name": "Jack Drayton",
+     "wiki": "",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
