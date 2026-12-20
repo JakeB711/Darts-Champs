@@ -224,9 +224,10 @@
   "2026-12-19T22:33:08Z",
   "2026-12-19T22:54:39Z",
   "2026-12-19T23:16:31Z",
-  "2026-12-19T23:38:01Z"
+  "2026-12-19T23:38:01Z",
+  "2026-12-20T12:00:31Z"
  ],
- "requests_last_30_days": 225,
+ "requests_last_30_days": 226,
  "seen_competitions": {
   "2026-12-11": [
    "International | Modus Super Series | Modus Super Series 2026",
@@ -261,6 +262,9 @@
   ],
   "2026-12-19": [
    "International | Modus Super Series | Modus Super Series 2026",
+   "International | PDC World Championship | PDC World Championship 26/27"
+  ],
+  "2026-12-20": [
    "International | PDC World Championship | PDC World Championship 26/27"
   ]
  },
