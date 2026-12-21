@@ -254,11 +254,11 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Daryl Gurney]]|NIR}}'''
 # {{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
-# {{flagathlete|[[Ricardo Pietreczko]]|GER}} ''(second round)''
+# {{PDCFlag|Ricardo Pietreczko}} ''(second round)''
 # {{flagathlete|[[Mike De Decker]]|BEL}} ''(first round)''
 # {{flagathlete|[[Peter Wright (darts player)|Peter Wright]]|SCO}} ''(first round)''
 # '''{{flagathlete|[[Michael Smith (darts player)|Michael Smith]]|ENG}}'''
-# '''{{flagathlete|[[Karel Sedláček]]|CZE}}'''
+# {{flagathlete|[[Karel Sedláček]]|CZE}} ''(second round)''
 # '''{{flagathlete|[[Justin Hood (darts player)|Justin Hood]]|ENG}}'''
 # {{flagathlete|[[Jeffrey de Graaf]]|SWE}} ''(second round)''
 
@@ -278,7 +278,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
-# {{flagathlete|[[Gabriel Clemens]]|GER}} ''(second round)''
+# {{PDCFlag|Gabriel Clemens}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
 # '''{{flagathlete|[[Keane Barry]]|IRL}}'''
 # '''{{flagathlete|[[Bradley Brooks]]|ENG}}'''
@@ -830,7 +830,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''77''' || rowspan="4" | 2 || {{PDCFlag|Martin Schindler|avg=}} || || {{PDCFlag|Karel Sedláček|avg=}} || {{dart score|3|2}} || {{dart score|3|1}} || || ||
+| '''77''' || rowspan="4" | 2 || {{PDCFlag|Martin Schindler|avg=94.88|b=1}} || {{dart score|3|0}} || {{PDCFlag|Karel Sedláček|avg=94.88}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
 | '''78''' || {{PDCFlag|Joe Hunt|avg=}} || || {{PDCFlag|Archie Self|avg=}} || || || || ||
 |-
@@ -1651,11 +1651,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Haruki Muramatsu|avg=90.11}}
 | RD2-score04= 1
 | RD2-seed05 = 12
-| RD2-team05 = {{PDCFlag|Martin Schindler|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Martin Schindler|avg=94.88}}
+| RD2-score05= 3
 | RD2-seed06 = &nbsp;
-| RD2-team06 = {{PDCFlag|Karel Sedláček|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Karel Sedláček|avg=94.88}}
+| RD2-score06= 0
 | RD2-seed07 = 21
 | RD2-team07 = {{PDCFlag|Krzysztof Ratajski|avg=93.76}}
 | RD2-score07= 3
@@ -1669,8 +1669,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed02 = 28
 | RD3-team02 = {{PDCFlag|Andrew Gilding|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-seed03 = 12
+| RD3-team03 = {{PDCFlag|Martin Schindler|avg=}}
 | RD3-score03=
 | RD3-seed04 = 21
 | RD3-team04 = {{PDCFlag|Krzysztof Ratajski|avg=}}
@@ -2180,7 +2180,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 2 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 6 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 6 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 0 || 0 || 0 || 0 || 0
 |-
