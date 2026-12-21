@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-21T15:59:30Z",
+ "fetched_at": "2026-12-21T16:10:37Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392699120,
+ "revid": 1392700370,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3457,7 +3457,7 @@
      "wiki": "Adam Gawlas",
      "country": "CZE",
      "seed": null,
-     "avg": null,
+     "avg": 94.95,
      "bold": false
     },
     {
@@ -3465,15 +3465,32 @@
      "wiki": "Charlie Manby",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 94.38,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-21",
    "time": "12:30",
    "match_no": 75
@@ -4300,7 +4317,14 @@
    "round": "R3",
    "index": 5,
    "p": [
-    null,
+    {
+     "name": "Adam Gawlas",
+     "wiki": "Adam Gawlas",
+     "country": "CZE",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Jermaine Wattimena",
      "wiki": "Jermaine Wattimena",

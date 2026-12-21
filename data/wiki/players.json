@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T15:59:30Z",
+ "fetched_at": "2026-12-21T16:10:37Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5617,7 +5617,7 @@
   },
   "charlie-manby": {
    "wiki_title": "Charlie Manby",
-   "revid": 1392699403,
+   "revid": 1392700026,
    "nickname": "\"Champagne\"",
    "birth_date": "2005-08-04",
    "birth_place": "Huddersfield, England",
@@ -5669,6 +5669,14 @@
       "results": [
        "DNQ",
        "1R",
+       ""
+      ]
+     },
+     {
+      "event": "Season-end ranking (PDC)",
+      "results": [
+       "–",
+       "81",
        ""
       ]
      }
