@@ -278,7 +278,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
-# {{PDCFlag|Gabriel Clemens}} ''(second round)''
+# {{flagathlete|[[Gabriel Clemens]]|GER}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
 # '''{{flagathlete|[[Keane Barry]]|IRL}}'''
 # '''{{flagathlete|[[Bradley Brooks]]|ENG}}'''
