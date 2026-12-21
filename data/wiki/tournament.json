@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-21T21:29:03Z",
+ "fetched_at": "2026-12-21T22:13:23Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392740698,
+ "revid": 1392746299,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3387,7 +3387,7 @@
      "wiki": "Luke Humphries",
      "country": "ENG",
      "seed": 4,
-     "avg": null,
+     "avg": 98.58,
      "bold": false
     },
     {
@@ -3395,15 +3395,28 @@
      "wiki": "Bradley Brooks",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 90.79,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     0
+    ]
+   ],
    "date": "2026-12-21",
    "time": "19:00",
    "match_no": 79
@@ -3578,7 +3591,28 @@
     2,
     3
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
    "date": "2026-12-21",
    "time": "19:00",
    "match_no": 78
@@ -4329,7 +4363,14 @@
    "round": "R3",
    "index": 4,
    "p": [
-    null,
+    {
+     "name": "Luke Humphries",
+     "wiki": "Luke Humphries",
+     "country": "ENG",
+     "seed": 4,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Ritchie Edhouse",
      "wiki": "Ritchie Edhouse",
