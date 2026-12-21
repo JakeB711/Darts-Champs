@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T16:21:48Z",
+ "fetched_at": "2026-12-21T16:33:02Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5403,7 +5403,7 @@
   },
   "adam-gawlas": {
    "wiki_title": "Adam Gawlas",
-   "revid": 1392699464,
+   "revid": 1392703907,
    "nickname": "\"Flawlas\"",
    "birth_date": "2002-02-18",
    "birth_place": "Třinec, Czech Republic",
@@ -5414,132 +5414,112 @@
    "timeline": {
     "years": [
      "2019",
+     "2020",
      "2021",
      "2022",
      "2023",
+     "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
-      "event": "Czech Open",
+      "event": "World Championship",
       "results": [
+       "",
+       "",
+       "",
+       "",
+       "2R",
        "DNQ",
-       "NH",
-       "QF",
+       "DNQ",
        "1R",
-       "DNP",
-       "1R"
+       ""
       ]
      },
      {
-      "event": "Austrian Championship",
+      "event": "UK Open",
       "results": [
+       "DNP",
+       "DNP",
+       "1R",
+       "4R",
+       "SF",
+       "4R",
+       "DNQ",
+       "3R",
+       ""
+      ]
+     },
+     {
+      "event": "European Championship",
+      "results": [
+       "DNQ",
+       "DNQ",
        "2R",
        "",
        "",
        "",
        "",
-       ""
-      ]
-     },
-     {
-      "event": "Hungarian Trophy",
-      "results": [
-       "NH",
-       "QF",
-       "",
-       "",
        "",
        ""
       ]
      },
      {
-      "event": "International Open",
+      "event": "Grand Slam",
       "results": [
        "DNQ",
-       "NH",
-       "1R",
+       "RR",
+       "DNQ",
+       "RR",
+       "",
+       "",
        "",
        "",
        ""
       ]
      },
      {
-      "event": "German Grand Prix",
+      "event": "World Cup",
       "results": [
        "DNP",
-       "NH",
        "1R",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "European Open",
-      "results": [
-       "DNP",
-       "NH",
        "1R",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "European Grand Prix",
-      "results": [
-       "DNP",
+       "1R",
+       "RR",
+       "2R",
        "DNQ",
        "2R",
-       "",
-       "",
        ""
       ]
      },
      {
-      "event": "Dutch Championship",
+      "event": "World Youth Championship",
       "results": [
-       "",
-       "",
-       "DNQ",
-       "1R",
-       "",
+       "F",
+       "2R",
+       "QF",
+       "RR",
+       "RR",
+       "QF",
+       "4R",
+       "RR",
        ""
       ]
      },
      {
-      "event": "Flanders Trophy",
+      "event": "PDC Season-end ranking",
       "results": [
+       "186",
+       "148",
+       "104",
+       "62",
+       "61",
+       "76",
+       "141",
        "",
-       "",
-       "",
-       "",
-       "1R",
-       "DNQ"
-      ]
-     },
-     {
-      "event": "Poland Open",
-      "results": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "2R"
-      ]
-     },
-     {
-      "event": "Belgian Open",
-      "results": [
-       "NH",
-       "NH",
-       "DNQ",
-       "DNQ",
-       "DNQ",
-       "1R"
+       ""
       ]
      }
     ]
