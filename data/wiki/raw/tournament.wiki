@@ -229,7 +229,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Michael van Gerwen]]|NED}}'''
 # '''{{flagathlete|[[Ross Smith (darts player)|Ross Smith]]|ENG}}'''
 # {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
-# '''{{flagathlete|[[Nathan Aspinall]]|ENG}}'''
+# {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
 # '''{{flagathlete|[[Wessel Nijman]]|NED}}'''
 # '''{{flagathlete|[[Martin Schindler]]|GER}}'''
