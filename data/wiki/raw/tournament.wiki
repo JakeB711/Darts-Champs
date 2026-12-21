@@ -836,7 +836,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''79''' || {{PDCFlag|Luke Humphries|avg=98.58|b=1}} || {{dart score|3|0}} || {{PDCFlag|Bradley Brooks|avg=90.79}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''80''' || {{PDCFlag|Nathan Aspinall|avg=}} ||  || {{PDCFlag|Callan Rydz|avg=}} || || || || ||
+| '''80''' || {{PDCFlag|Nathan Aspinall|avg=97.09}} || {{dart score|1|3}} || {{PDCFlag|Callan Rydz|b=1|avg=90.96}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{n/a}}
 |}
 {{hidden end}}
 
@@ -1441,11 +1441,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Jeffrey de Graaf|avg=91.79}}
 | RD2-score04= 2
 | RD2-seed05 = 9
-| RD2-team05 = {{PDCFlag|Nathan Aspinall|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Nathan Aspinall|avg=97.09}}
+| RD2-score05= 1
 | RD2-seed06 = &nbsp;
-| RD2-team06 = {{PDCFlag|Callan Rydz|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Callan Rydz|avg=90.96}}
+| RD2-score06= 3
 | RD2-seed07 = 24
 | RD2-team07 = {{PDCFlag|Rob Cross|avg=98.36}}
 | RD2-score07= 3
@@ -1460,10 +1460,10 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag|Jack Drayton|avg=}}
 | RD3-score02=
 | RD3-seed03 =
-| RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
+| RD3-team03 = {{PDCFlag|Callan Rydz|avg=}}
 | RD3-score03=
 | RD3-seed04 = 24
-| RD3-team04 = {{PDCFlag|ROb Cross|avg=}}
+| RD3-team04 = {{PDCFlag|Rob Cross|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
