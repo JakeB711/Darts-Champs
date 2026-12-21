@@ -285,7 +285,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Callan Rydz]]|ENG}}'''
 # {{flagathlete|[[James Hurrell]]|ENG}} ''(first round)''
 # {{flagathlete|[[Connor Scutt]]|ENG}} ''(second round)''
-# '''{{flagathlete|Joe Hunt|ENG}}'''
+# {{flagathlete|Joe Hunt|ENG}} ''(second round)''
 # {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
 # '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
 # {{flagathlete|[[Darius Labanauskas]]|LTU}} ''(first round)''
