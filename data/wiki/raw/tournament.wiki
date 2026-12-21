@@ -269,7 +269,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Kim Huybrechts]]|BEL}} ''(first round)''
 # '''{{flagathlete|[[Beau Greaves]]|ENG}}'''
 # {{flagathlete|[[Maik Kuivenhoven]]|NED}} ''(first round)''
-# '''{{flagathlete|[[Charlie Manby]]|ENG}}'''
+# {{flagathlete|[[Charlie Manby]]|ENG}} ''(second round)''
 # {{flagathlete|[[Richard Veenstra]]|NED}} ''(first round)''
 # {{flagathlete|Tom Bissell|ENG}} ''(first round)''
 # {{flagathlete|[[Mickey Mansell]]|IRL}} ''(first round)''

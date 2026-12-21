@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T15:48:39Z",
+ "fetched_at": "2026-12-21T15:59:30Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
-   "revid": 1391890242,
+   "revid": 1392699886,
    "nickname": "The Nuke",
    "birth_date": "2007-01-21",
    "birth_place": "Warrington, Cheshire, England",
@@ -5403,7 +5403,7 @@
   },
   "adam-gawlas": {
    "wiki_title": "Adam Gawlas",
-   "revid": 1391902750,
+   "revid": 1392699464,
    "nickname": "\"Flawlas\"",
    "birth_date": "2002-02-18",
    "birth_place": "Třinec, Czech Republic",
@@ -5617,7 +5617,7 @@
   },
   "charlie-manby": {
    "wiki_title": "Charlie Manby",
-   "revid": 1392036138,
+   "revid": 1392699403,
    "nickname": "\"Champagne\"",
    "birth_date": "2005-08-04",
    "birth_place": "Huddersfield, England",
@@ -5628,42 +5628,48 @@
    "timeline": {
     "years": [
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
       "event": "World Championship",
       "results": [
        "DNQ",
-       "4R"
+       "4R",
+       "2R"
       ]
      },
      {
       "event": "World Masters",
       "results": [
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
       "event": "UK Open",
       "results": [
        "1R",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
       "event": "Grand Slam",
       "results": [
        "DNQ",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
       "event": "Players Championship Finals",
       "results": [
        "DNQ",
-       "1R"
+       "1R",
+       ""
       ]
      }
     ]
