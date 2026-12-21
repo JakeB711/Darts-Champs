@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "fetched_at": "2026-12-21T20:01:08Z",
+ "fetched_at": "2026-12-21T20:23:03Z",
  "matches": [
   {
    "id": "sr:sport_event:77222304",
@@ -212,13 +212,13 @@
      "qualifier": "home",
      "seed": null,
      "stats": {
-      "average_3_darts": 96.18,
-      "checkout_percentage": 35,
-      "checkouts": 7,
+      "average_3_darts": 94.88,
+      "checkout_percentage": 32.14,
+      "checkouts": 9,
       "checkouts_100s_plus": 2,
       "highest_checkout": 170,
       "scores_100s_plus": 12,
-      "scores_140s_plus": 6,
+      "scores_140s_plus": 9,
       "scores_180s": 4
      }
     },
@@ -229,27 +229,27 @@
      "qualifier": "away",
      "seed": null,
      "stats": {
-      "average_3_darts": 97.33,
-      "checkout_percentage": 29.41,
+      "average_3_darts": 94.88,
+      "checkout_percentage": 26.32,
       "checkouts": 5,
       "checkouts_100s_plus": 0,
       "highest_checkout": 60,
-      "scores_100s_plus": 21,
-      "scores_140s_plus": 13,
+      "scores_100s_plus": 24,
+      "scores_140s_plus": 14,
       "scores_180s": 1
      }
     }
    ],
-   "status": "live",
-   "match_status": "started",
-   "home_score": 2,
+   "status": "closed",
+   "match_status": "ended",
+   "home_score": 3,
    "away_score": 0,
-   "winner_id": null,
+   "winner_id": "sr:competitor:163422",
    "periods": []
   },
   {
    "id": "sr:sport_event:77222246",
-   "start_time": "2026-12-21T20:15:00+00:00",
+   "start_time": "2026-12-21T20:25:00+00:00",
    "round": "round_of_64",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -280,7 +280,7 @@
   },
   {
    "id": "sr:sport_event:77222302",
-   "start_time": "2026-12-21T21:15:00+00:00",
+   "start_time": "2026-12-21T21:25:00+00:00",
    "round": "round_of_64",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -311,7 +311,7 @@
   },
   {
    "id": "sr:sport_event:77222306",
-   "start_time": "2026-12-21T22:15:00+00:00",
+   "start_time": "2026-12-21T22:25:00+00:00",
    "round": "round_of_64",
    "best_of": 5,
    "season_id": "sr:season:136450",
