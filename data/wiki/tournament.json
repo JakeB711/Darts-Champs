@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-21T20:11:53Z",
+ "fetched_at": "2026-12-21T21:17:47Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392731605,
+ "revid": 1392739274,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3562,7 +3562,7 @@
      "wiki": "",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 96.13,
      "bold": false
     },
     {
@@ -3570,13 +3570,13 @@
      "wiki": "Archie Self",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 96.0,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
    "sets": null,
    "date": "2026-12-21",
@@ -4378,7 +4378,14 @@
    "round": "R3",
    "index": 6,
    "p": [
-    null,
+    {
+     "name": "Archie Self",
+     "wiki": "Archie Self",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Andrew Gilding",
      "wiki": "Andrew Gilding",

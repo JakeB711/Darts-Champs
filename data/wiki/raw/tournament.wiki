@@ -1639,11 +1639,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 3
 
 | RD2-seed01 = &nbsp;
-| RD2-team01 = {{PDCFlag|Joe Hunt|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Joe Hunt|avg=96.13}}
+| RD2-score01= 2
 | RD2-seed02 = Q
-| RD2-team02 = {{PDCFlag|Archie Self|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Archie Self|avg=96.00}}
+| RD2-score02= 3
 | RD2-seed03 = 28
 | RD2-team03 = {{PDCFlag|Andrew Gilding|avg=92.60}}
 | RD2-score03= 3
@@ -1663,8 +1663,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team08 = {{PDCFlag|Christian Perez|avg=84.28}}
 | RD2-score08= 1
 
-| RD3-seed01 =
-| RD3-team01 = {{PDCFlag|flag=ENG|avg=}}
+| RD3-seed01 = Q
+| RD3-team01 = {{PDCFlag|Archie Self|avg=}}
 | RD3-score01=
 | RD3-seed02 = 28
 | RD3-team02 = {{PDCFlag|Andrew Gilding|avg=}}
