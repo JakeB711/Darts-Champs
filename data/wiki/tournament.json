@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-21T11:22:27Z",
+ "fetched_at": "2026-12-21T13:59:51Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392669128,
+ "revid": 1392684811,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3405,7 +3405,7 @@
      "wiki": "William O'Connor (darts player)",
      "country": "IRL",
      "seed": 29,
-     "avg": null,
+     "avg": 95.21,
      "bold": false
     },
     {
@@ -3413,15 +3413,36 @@
      "wiki": "Ritchie Edhouse",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 95.48,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    3
    ],
-   "sets": null,
+   "sets": [
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
    "date": "2026-12-21",
    "time": "12:30",
    "match_no": 73
@@ -4242,7 +4263,14 @@
    "index": 4,
    "p": [
     null,
-    null
+    {
+     "name": "Ritchie Edhouse",
+     "wiki": "Ritchie Edhouse",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
