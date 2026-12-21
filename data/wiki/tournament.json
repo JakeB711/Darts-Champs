@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T22:55:04Z",
+ "fetched_at": "2026-12-21T05:41:25Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392581565,
+ "revid": 1392620962,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4643,5 +4643,14 @@
   "R2": 25000,
   "R1": 15000
  },
- "nine_darters": []
+ "nine_darters": [
+  {
+   "player": "",
+   "text": "Littler admitted that his three-dart average dropped during the match due to him getting \"a bit cocky\" and wanting to win with a nine-dart finish or a 170 checkout."
+  },
+  {
+   "player": "Kevin Doets",
+   "text": "Kevin Doets hit 13 maximums, the most in a World Championship second-round match, and missed double 12 for a nine-dart finish during his 3–1 win against Connor Scutt."
+  }
+ ]
 }
