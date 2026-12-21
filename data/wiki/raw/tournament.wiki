@@ -278,7 +278,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
-# {{flagathlete|[[Gabriel Clemens]]|GER}} ''(second round)''
+# {{PDCFlag|Gabriel Clemens}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
 # '''{{flagathlete|[[Keane Barry]]|IRL}}'''
 # '''{{flagathlete|[[Bradley Brooks]]|ENG}}'''
@@ -1657,11 +1657,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team06 = {{PDCFlag|Karel Sedláček|avg=}}
 | RD2-score06=
 | RD2-seed07 = 21
-| RD2-team07 = {{PDCFlag|Krzysztof Ratajski|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Krzysztof Ratajski|avg=93.76}}
+| RD2-score07= 3
 | RD2-seed08 = Q
-| RD2-team08 = {{PDCFlag|Christian Perez|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Christian Perez|avg=84.28}}
+| RD2-score08= 1
 
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag|flag=ENG|avg=}}
@@ -1672,8 +1672,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = 21
+| RD3-team04 = {{PDCFlag|Krzysztof Ratajski|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
@@ -2200,7 +2200,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Japan}} || 3 || 2 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Poland}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Poland}} || 3 || 1 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|United States}} || 3 || 1 || 0 || 0 || 0 || 0 || 0
 |-

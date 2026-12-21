@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-21T14:54:16Z",
+ "fetched_at": "2026-12-21T15:05:21Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392691541,
+ "revid": 1392692133,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4343,7 +4343,14 @@
    "index": 7,
    "p": [
     null,
-    null
+    {
+     "name": "Krzysztof Ratajski",
+     "wiki": "Krzysztof Ratajski",
+     "country": "POL",
+     "seed": 21,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

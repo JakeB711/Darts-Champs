@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T14:54:16Z",
+ "fetched_at": "2026-12-21T15:05:21Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -7975,7 +7975,7 @@
   },
   "christian-perez": {
    "wiki_title": "Christian Perez (darts player)",
-   "revid": 1392688665,
+   "revid": 1392692571,
    "nickname": "\"The Titan\"",
    "birth_date": "1982-01-17",
    "birth_place": "Koronadal, Philippines",
@@ -7989,7 +7989,8 @@
      "2015",
      "2022",
      "2023",
-     "2024"
+     "2024",
+     "2027"
     ],
     "rows": [
      {
@@ -8000,7 +8001,8 @@
        "Prel.",
        "DNQ",
        "1R",
-       "DNQ"
+       "DNQ",
+       "1R"
       ]
      },
      {
@@ -8011,7 +8013,8 @@
        "",
        "",
        "WD",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -8022,7 +8025,8 @@
        "",
        "RR",
        "DNQ",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8033,7 +8037,8 @@
        "DNP",
        "DNP",
        "2R",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -8044,6 +8049,7 @@
        "",
        "127",
        "181",
+       "121",
        ""
       ]
      }
