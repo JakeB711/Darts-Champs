@@ -1852,11 +1852,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 1
 
 | RD2-seed01 = 7
-| RD2-team01 = {{PDCFlag|Ross Smith|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Ross Smith|avg=102.00}}
+| RD2-score01= 3
 | RD2-seed02 = &nbsp;
-| RD2-team02 = {{PDCFlag|Robert Owen|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Robert Owen|avg=92.35}}
+| RD2-score02= 1
 | RD2-seed03 = 26
 | RD2-team03 = {{PDCFlag|Niels Zonneveld|avg=88.24}}
 | RD2-score03= 3
@@ -1876,8 +1876,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team08 = {{PDCFlag|Raymond van Barneveld|avg=93.33}}
 | RD2-score08= 3
 
-| RD3-seed01 =
-| RD3-team01 = {{PDCFlag||avg=}}
+| RD3-seed01 = 7
+| RD3-team01 = {{PDCFlag|Ross Smith|avg=}}
 | RD3-score01=
 | RD3-seed02 = 26
 | RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=}}
@@ -2123,59 +2123,57 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
 | rowspan=3 style="text-align:center" |1
-|105.98
+| style="text-align:center" |105.98
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Nathan Aspinall]]
-|104.56
+| style="text-align:center" |104.56
 |[[Jimmy van Schie]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Rob Owen (darts player)|Rob Owen]]
-|104.01
+| style="text-align:center" |104.01
 |[[David Cameron (darts player)|David Cameron]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gian van Veen]]
 | style="text-align:center" |2
-|103.64
+| style="text-align:center" |103.64
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Ross Smith (darts player)|Ross Smith]]
-|2
-| style="text-align: center;" |102.00
+| style="text-align:center" |2
+| style="text-align:center" |102.00
 |[[Robert Owen (darts player)|Robert Owen]]
-|r
+| style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Luke Littler]]
-| style="text-align:center" |1
-|102.10
+| rowspan=3 style="text-align:center" |1
+| style="text-align:center" |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gian van Veen]] (2)
-|
-|100.95 
+| style="text-align:center" |100.95 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Tom Sykes (darts player)|Tom Sykes]]
-|1
-|100.30
+| style="text-align:center" |100.30
 |[[Ryan Searle (darts player)|Ryan Searle]]
 | style="background:#FFccCC;" |''Lost''
 |-
 |[[Kevin Doets]]
 | style="text-align:center" |2
-|100.30
+| style="text-align:center" |100.30
 |[[Connor Scutt]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Connor Scutt]]
 | style="text-align:center" |1
-|100.10
+| style="text-align:center" |100.10
 |Carl Wilson
 | style="background:#CCFFCC;" |'''Won'''
 |}
