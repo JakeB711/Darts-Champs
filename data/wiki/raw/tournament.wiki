@@ -861,7 +861,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''82''' || {{PDCFlag|Niels Zonneveld|avg=88.24|b=1}} || {{dart score|3|2}} || {{PDCFlag|Paolo Nebrida|avg=86.58}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|3|0}}
 |-
-| '''83''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Justin Hood|avg=}} || {{dart score|2|3}} || {{dart score|3|1}} || || ||
+| '''83''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Justin Hood|avg=}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|2|3}} || ||
 |-
 | '''84''' || {{PDCFlag|Stephen Bunting|avg=}} ||  || {{PDCFlag|Lukas Wenig|avg=}} || || || || ||
 |}
