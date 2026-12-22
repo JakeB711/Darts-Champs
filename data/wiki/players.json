@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T17:39:31Z",
+ "fetched_at": "2026-12-22T17:50:41Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -10679,7 +10679,7 @@
   },
   "ross-smith": {
    "wiki_title": "Ross Smith (darts player)",
-   "revid": 1390983907,
+   "revid": 1392866769,
    "nickname": "\"Smudger\"",
    "birth_date": "1989-01-12",
    "birth_place": "Chatham, Kent, England",
@@ -11780,7 +11780,7 @@
   },
   "lukas-wenig": {
    "wiki_title": "Lukas Wenig",
-   "revid": 1391355324,
+   "revid": 1392866137,
    "nickname": "Luu",
    "birth_date": "1994-09-18",
    "birth_place": "Marburg, Germany",
@@ -11795,7 +11795,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -11806,7 +11807,8 @@
        "",
        "",
        "",
-       "1R"
+       "1R",
+       "2R"
       ]
      },
      {
@@ -11817,7 +11819,8 @@
        "",
        "",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -11828,7 +11831,8 @@
        "1R",
        "1R",
        "3R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -11839,7 +11843,8 @@
        "",
        "",
        "QF",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -11850,6 +11855,7 @@
        "174",
        "102",
        "63",
+       "",
        ""
       ]
      }
