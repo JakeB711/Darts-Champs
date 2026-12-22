@@ -275,7 +275,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Mickey Mansell]]|NIR}} ''(first round)''
 # {{flagathlete|[[Brendan Dolan]]|NIR}} ''(first round)''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
-# '''{{flagathlete|[[Mensur Suljović]]|AUT}}'''
+# {{flagathlete|[[Mensur Suljović]]|AUT}} ''(second round)''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
 # {{PDCFlag|Gabriel Clemens}} ''(second round)''
@@ -857,7 +857,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''81''' || rowspan="4" | 2 || {{PDCFlag|Daryl Gurney|avg=}} ||  || {{PDCFlag|Mensur Suljovic|avg=}} || || || || ||
+| '''81''' || rowspan="4" | 2 || {{PDCFlag|Daryl Gurney|avg=96.40|b=1}} || {{dart score|3|2}}  || {{PDCFlag|Mensur Suljovic|avg=96.31}} || {{dart score|0|3}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|1}}
 |-
 | '''82''' || {{PDCFlag|Niels Zonneveld|avg=}} ||  || {{PDCFlag|Paolo Nebrida|avg=}} || || || || ||
 |-
@@ -1754,11 +1754,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team02 = {{PDCFlag|Henry Coates|avg=}}
 | RD2-score02=
 | RD2-seed03 = 31
-| RD2-team03 = {{PDCFlag|Daryl Gurney|avg=}}
-| RD2-score03=
+| RD2-team03 = {{PDCFlag|Daryl Gurney|avg=96.40}}
+| RD2-score03= 3
 | RD2-seed04 = &nbsp;
-| RD2-team04 = {{PDCFlag|Mensur Suljović|avg=}}
-| RD2-score04=
+| RD2-team04 = {{PDCFlag|Mensur Suljović|avg=96.33}}
+| RD2-score04= 2
 | RD2-seed05 = 15
 | RD2-team05 = {{PDCFlag|Danny Noppert|avg=}}
 | RD2-score05=
@@ -1775,8 +1775,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag||avg=}}
 | RD3-score01=
-| RD3-seed02 =
-| RD3-team02 = {{PDCFlag||avg=}}
+| RD3-seed02 = 31
+| RD3-team02 = {{PDCFlag|Daryl Gurney|avg=}}
 | RD3-score02=
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
@@ -2211,7 +2211,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Hong Kong}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Philippines}} || 2 || 2 || 0 || 0 || 0 || 0 || 0
 |-
