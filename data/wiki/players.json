@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T22:03:03Z",
+ "fetched_at": "2026-12-22T22:13:51Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4124,7 +4124,7 @@
   },
   "daniel-klose": {
    "wiki_title": "Daniel Klose",
-   "revid": 1392901325,
+   "revid": 1392901628,
    "nickname": "Dan The Man",
    "birth_date": "1979-10-30",
    "birth_place": "Ansbach, Germany",
@@ -4141,6 +4141,16 @@
      "2027"
     ],
     "rows": [
+     {
+      "event": "World Championship",
+      "results": [
+       "",
+       "",
+       "",
+       "",
+       "1R"
+      ]
+     },
      {
       "event": "UK Open",
       "results": [
