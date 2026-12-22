@@ -336,7 +336,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
 * {{flagathlete|[[David Munyua]]|KEN}} ''(first round)''
 * {{flagathlete|[[Haruki Muramatsu]]|JPN}} ''(second round)''
-* '''{{flagathlete|[[Paolo Nebrida]]|PHL}}'''
+* {{flagathlete|[[Paolo Nebrida]]|PHL}} ''(second round)''
 * {{flagathlete|Anton Östlund|SWE}} ''(first round)''
 * {{flagathlete|[[Christian Perez (darts player)|Christian Perez]]|PHI}} ''(second round)''
 * {{flagathlete|[[Vicky Pruim]]|SWE}} ''(first round)''
@@ -859,7 +859,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''81''' || rowspan="4" | 2 || {{PDCFlag|Daryl Gurney|avg=96.40|b=1}} || {{dart score|3|2}}  || {{PDCFlag|Mensur Suljovic|avg=96.31}} || {{dart score|0|3}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|1}}
 |-
-| '''82''' || {{PDCFlag|Niels Zonneveld|avg=}} ||  || {{PDCFlag|Paolo Nebrida|avg=}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} ||
+| '''82''' || {{PDCFlag|Niels Zonneveld|avg=88.24|b=1}} || {{dart score|3|2}} || {{PDCFlag|Paolo Nebrida|avg=86.58}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|3|0}}
 |-
 | '''83''' || {{PDCFlag|Danny Noppert|avg=}} ||  || {{PDCFlag|Justin Hood|avg=}} || || || || ||
 |-
@@ -1858,11 +1858,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team02 = {{PDCFlag|Robert Owen|avg=}}
 | RD2-score02=
 | RD2-seed03 = 26
-| RD2-team03 = {{PDCFlag|Niels Zonneveld|avg=}}
-| RD2-score03=
+| RD2-team03 = {{PDCFlag|Niels Zonneveld|avg=88.24}}
+| RD2-score03= 3
 | RD2-seed04 = Q
-| RD2-team04 = {{PDCFlag|Paolo Nebrida|avg=}}
-| RD2-score04=
+| RD2-team04 = {{PDCFlag|Paolo Nebrida|avg=86.58}}
+| RD2-score04= 2
 | RD2-seed05 = 10
 | RD2-team05 = {{PDCFlag|Stephen Bunting|avg=}}
 | RD2-score05=
@@ -1879,8 +1879,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag||avg=}}
 | RD3-score01=
-| RD3-seed02 =
-| RD3-team02 = {{PDCFlag||avg=}}
+| RD3-seed02 = 26
+| RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=}}
 | RD3-score02=
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
@@ -2181,7 +2181,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|England}} || 40 || 28 || 11 || 5 || 1 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 9 || 3 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 9 || 4 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 1 || 0 || 0 || 0 || 0
 |-

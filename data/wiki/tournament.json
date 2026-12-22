@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-22T15:17:03Z",
+ "fetched_at": "2026-12-22T15:27:58Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392849861,
+ "revid": 1392851050,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3960,7 +3960,7 @@
      "wiki": "Niels Zonneveld",
      "country": "NED",
      "seed": 26,
-     "avg": null,
+     "avg": 88.24,
      "bold": false
     },
     {
@@ -3968,13 +3968,13 @@
      "wiki": "Paolo Nebrida",
      "country": "PHI",
      "seed": null,
-     "avg": null,
+     "avg": 86.58,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    2
    ],
    "sets": [
     [
@@ -3992,6 +3992,10 @@
     [
      0,
      3
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-22",
@@ -4573,7 +4577,14 @@
    "index": 10,
    "p": [
     null,
-    null
+    {
+     "name": "Niels Zonneveld",
+     "wiki": "Niels Zonneveld",
+     "country": "NED",
+     "seed": 26,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
