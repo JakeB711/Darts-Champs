@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T05:43:49Z",
+ "fetched_at": "2026-12-22T11:25:04Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -3284,7 +3284,7 @@
   },
   "nathan-aspinall": {
    "wiki_title": "Nathan Aspinall",
-   "revid": 1392755797,
+   "revid": 1392821573,
    "nickname": "The Asp",
    "birth_date": "1991-07-15",
    "birth_place": "Stockport, England",
@@ -3304,7 +3304,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -3321,7 +3322,8 @@
        "3R",
        "2R",
        "QF",
-       "3R"
+       "3R",
+       "2R"
       ]
      },
      {
@@ -3338,7 +3340,8 @@
        "1R",
        "SF",
        "QF",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -3355,7 +3358,8 @@
        "QF",
        "5R",
        "QF",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
@@ -3372,7 +3376,8 @@
        "W",
        "2R",
        "1R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -3389,7 +3394,8 @@
        "1R",
        "2R",
        "1R",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -3406,7 +3412,8 @@
        "2R",
        "1R",
        "2R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -3423,7 +3430,8 @@
        "2R",
        "DNQ",
        "RR",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -3440,7 +3448,8 @@
        "DNQ",
        "2R",
        "F",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -3457,7 +3466,8 @@
        "5th",
        "5th",
        "SF",
-       "DNP"
+       "DNP",
+       ""
       ]
      },
      {
@@ -3474,13 +3484,15 @@
        "F",
        "WD",
        "1R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
       "event": "World Youth Championship",
       "results": [
        "F",
+       "",
        "",
        "",
        "",
@@ -3508,6 +3520,7 @@
        "4",
        "11",
        "14",
+       "",
        ""
       ]
      }
@@ -8003,7 +8016,7 @@
   },
   "christian-perez": {
    "wiki_title": "Christian Perez (darts player)",
-   "revid": 1392692571,
+   "revid": 1392817398,
    "nickname": "\"The Titan\"",
    "birth_date": "1982-01-17",
    "birth_place": "Koronadal, Philippines",
@@ -8030,7 +8043,7 @@
        "DNQ",
        "1R",
        "DNQ",
-       "1R"
+       "2R"
       ]
      },
      {
@@ -12615,7 +12628,7 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1392529097,
+   "revid": 1392821101,
    "nickname": "\"The Iceman\" , \"Gezzy\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly County Borough, Wales",
@@ -12808,7 +12821,7 @@
        "7th",
        "SF",
        "SF",
-       ""
+       "WD"
       ]
      },
      {
