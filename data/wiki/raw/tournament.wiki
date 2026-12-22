@@ -1864,11 +1864,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Paolo Nebrida|avg=86.58}}
 | RD2-score04= 2
 | RD2-seed05 = 10
-| RD2-team05 = {{PDCFlag|Stephen Bunting|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Stephen Bunting|avg=93.19}}
+| RD2-score05= 3
 | RD2-seed06 = &nbsp;
-| RD2-team06 = {{PDCFlag|Lukas Wenig|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Lukas Wenig|avg=83.81}}
+| RD2-score06= 0
 | RD2-seed07 = 23
 | RD2-team07 = {{PDCFlag|Dirk van Duijvenbode|avg=}}
 | RD2-score07=
@@ -1882,8 +1882,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed02 = 26
 | RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-seed03 = 10
+| RD3-team03 = {{PDCFlag|Stephen Bunting|avg=}}
 | RD3-score03=
 | RD3-seed04 =
 | RD3-team04 = {{PDCFlag|flag=NED|avg=}}
@@ -2179,7 +2179,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 12 || 4 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 13 || 4 || 1 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 5 || 0 || 0 || 0 || 0
 |-
