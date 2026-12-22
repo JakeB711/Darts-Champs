@@ -303,7 +303,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Alexander Merkx]]|NED}} ''(first round)''
 # {{flagathlete|[[Owen Bates]]|ENG}} ''(first round)''
 # {{PDCFlag|Jurjen van der Velde}} ''(first round)''
-# '''{{flagathlete|[[Henry Coates]]|ENG}}'''
+# {{flagathlete|[[Henry Coates]]|ENG}} ''(second round)''
 {{col-3}}
 '''International qualifiers'''
 * '''{{flagathlete|Ryuta Arihara|JPN}}'''
@@ -882,7 +882,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''86''' || {{PDCFlag|Gary Anderson|avg=98.18|b=1}} || {{dart score|3|0}} || {{PDCFlag|Michael Smith|avg=89.25}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''87''' || {{PDCFlag|Gian van Veen|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} || {{dart score|3|2}} || {{dart score|3|2}} || || ||
+| '''87''' || {{PDCFlag|Gian van Veen|avg=103.64|b=1}} || {{dart score|3|0}} || {{PDCFlag|Henry Coates|avg=92.78}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
 | '''88''' || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Rob Owen|avg=}} || || || || ||
 |}
@@ -1748,11 +1748,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 0
 
 | RD2-seed01 = 2
-| RD2-team01 = {{PDCFlag|Gian van Veen|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Gian van Veen|avg=103.64}}
+| RD2-score01= 3
 | RD2-seed02 = &nbsp;
-| RD2-team02 = {{PDCFlag|Henry Coates|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Henry Coates|avg=92.78}}
+| RD2-score02= 0
 | RD2-seed03 = 31
 | RD2-team03 = {{PDCFlag|Daryl Gurney|avg=96.40}}
 | RD2-score03= 3
@@ -1772,8 +1772,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team08 = {{PDCFlag|Michael Smith|avg=89.25}}
 | RD2-score08= 0
 
-| RD3-seed01 =
-| RD3-team01 = {{PDCFlag||avg=}}
+| RD3-seed01 = 2
+| RD3-team01 = {{PDCFlag|Gian van Veen|avg=}}
 | RD3-score01=
 | RD3-seed02 = 31
 | RD3-team02 = {{PDCFlag|Daryl Gurney|avg=}}
