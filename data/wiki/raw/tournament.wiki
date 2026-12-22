@@ -882,7 +882,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''86''' || {{PDCFlag|Gary Anderson|avg=98.18|b=1}} || {{dart score|3|0}} || {{PDCFlag|Michael Smith|avg=89.25}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |-
-| '''87''' || {{PDCFlag|Gian van Veen|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} || {{dart score|3|2}} || || || ||
+| '''87''' || {{PDCFlag|Gian van Veen|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} || {{dart score|3|2}} || {{dart score|3|2}} || || ||
 |-
 | '''88''' || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Rob Owen|avg=}} || || || || ||
 |}
