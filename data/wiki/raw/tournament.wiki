@@ -277,7 +277,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
 # {{flagathlete|[[Mensur Suljović]]|AUT}} ''(second round)''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
-# '''{{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}}'''
+# {{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}} ''(second round)''
 # {{PDCFlag|Gabriel Clemens}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
 # '''{{flagathlete|[[Keane Barry]]|IRL}}'''
@@ -884,7 +884,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''87''' || {{PDCFlag|Gian van Veen|avg=103.64|b=1}} || {{dart score|3|0}} || {{PDCFlag|Henry Coates|avg=92.78}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''88''' || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Rob Owen|avg=}} || || || || ||
+| '''88''' || {{PDCFlag|Ross Smith|avg=102.00|b=1}} || {{dart score|3|1}} || {{PDCFlag|Rob Owen|avg=92.35}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|1}} || {{n/a}}
 |}
 {{hidden end}}
 
