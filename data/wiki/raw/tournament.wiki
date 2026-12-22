@@ -297,7 +297,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Jimmy van Schie]]|NED}} ''(first round)''
 # {{flagathlete|[[Ian White (darts player)|Ian White]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Raymond van Barneveld]]|NED}}'''
-# '''{{flagathlete|[[Lukas Wenig]]|GER}}'''
+# {{flagathlete|[[Lukas Wenig]]|GER}} ''(second round)''
 # {{flagathlete|[[Jim Long (darts player)|Jim Long]]|CAN}} ''(first round)''
 # '''{{flagathlete|[[Adam Gawlas]]|CZE}}'''
 # {{flagathlete|[[Alexander Merkx]]|NED}} ''(first round)''
@@ -863,7 +863,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''83''' || {{PDCFlag|Danny Noppert|avg=94.35}} || {{dart score|1|3}} || {{PDCFlag|Justin Hood|avg=97.18|b=1}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|2|3}} || {{n/a}}
 |-
-| '''84''' || {{PDCFlag|Stephen Bunting|avg=}} ||  || {{PDCFlag|Lukas Wenig|avg=}} || {{dart score|3|0}} || {{dart score|3|1}} || || ||
+| '''84''' || {{PDCFlag|Stephen Bunting|avg=93.19|b=1}} || {{dart score|3|0}} || {{PDCFlag|Lukas Wenig|avg=83.81}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
