@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T22:46:30Z",
+ "fetched_at": "2026-12-22T22:57:22Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -10703,7 +10703,7 @@
   },
   "ross-smith": {
    "wiki_title": "Ross Smith (darts player)",
-   "revid": 1392866769,
+   "revid": 1392908631,
    "nickname": "\"Smudger\"",
    "birth_date": "1989-01-12",
    "birth_place": "Chatham, Kent, England",
@@ -11035,7 +11035,7 @@
   },
   "rob-owen": {
    "wiki_title": "Robert Owen (darts player)",
-   "revid": 1391885234,
+   "revid": 1392908576,
    "nickname": "\"Stack Attack\"",
    "birth_date": "1984-09-23",
    "birth_place": "Ogmore Valley, Wales",
@@ -11052,7 +11052,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -11065,7 +11066,8 @@
        "1R",
        "DNQ",
        "4R",
-       "DNQ"
+       "DNQ",
+       "2R"
       ]
      },
      {
@@ -11078,7 +11080,8 @@
        "",
        "",
        "",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -11091,7 +11094,8 @@
        "1R",
        "3R",
        "6R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -11104,7 +11108,8 @@
        "",
        "",
        "",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -11117,6 +11122,7 @@
        "116",
        "59",
        "63",
+       "",
        ""
       ]
      }
@@ -16955,7 +16961,7 @@
   },
   "robert-owen": {
    "wiki_title": "Robert Owen (darts player)",
-   "revid": 1391885234,
+   "revid": 1392908576,
    "nickname": "\"Stack Attack\"",
    "birth_date": "1984-09-23",
    "birth_place": "Ogmore Valley, Wales",
@@ -16972,7 +16978,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -16985,7 +16992,8 @@
        "1R",
        "DNQ",
        "4R",
-       "DNQ"
+       "DNQ",
+       "2R"
       ]
      },
      {
@@ -16998,7 +17006,8 @@
        "",
        "",
        "",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -17011,7 +17020,8 @@
        "1R",
        "3R",
        "6R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -17024,7 +17034,8 @@
        "",
        "",
        "",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -17037,6 +17048,7 @@
        "116",
        "59",
        "63",
+       "",
        ""
       ]
      }
