@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "fetched_at": "2026-12-22T16:22:55Z",
+ "fetched_at": "2026-12-22T16:45:03Z",
  "matches": [
   {
    "id": "sr:sport_event:77222256",
@@ -114,14 +114,14 @@
      "qualifier": "home",
      "seed": null,
      "stats": {
-      "average_3_darts": 93.47,
-      "checkout_percentage": 30.43,
-      "checkouts": 7,
+      "average_3_darts": 94.35,
+      "checkout_percentage": 32.14,
+      "checkouts": 9,
       "checkouts_100s_plus": 1,
       "highest_checkout": 130,
-      "scores_100s_plus": 15,
-      "scores_140s_plus": 9,
-      "scores_180s": 4
+      "scores_100s_plus": 18,
+      "scores_140s_plus": 13,
+      "scores_180s": 5
      }
     },
     {
@@ -131,27 +131,27 @@
      "qualifier": "away",
      "seed": null,
      "stats": {
-      "average_3_darts": 98.93,
-      "checkout_percentage": 58.33,
-      "checkouts": 7,
+      "average_3_darts": 97.18,
+      "checkout_percentage": 58.82,
+      "checkouts": 10,
       "checkouts_100s_plus": 1,
       "highest_checkout": 167,
-      "scores_100s_plus": 12,
-      "scores_140s_plus": 12,
+      "scores_100s_plus": 15,
+      "scores_140s_plus": 15,
       "scores_180s": 3
      }
     }
    ],
-   "status": "live",
-   "match_status": "started",
+   "status": "closed",
+   "match_status": "ended",
    "home_score": 1,
-   "away_score": 2,
-   "winner_id": null,
+   "away_score": 3,
+   "winner_id": "sr:competitor:655641",
    "periods": []
   },
   {
    "id": "sr:sport_event:77222274",
-   "start_time": "2026-12-22T16:30:00+00:00",
+   "start_time": "2026-12-22T16:40:00+00:00",
    "round": "round_of_64",
    "best_of": 5,
    "season_id": "sr:season:136450",
@@ -162,7 +162,16 @@
      "country_code": null,
      "qualifier": "home",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 102.71,
+      "checkout_percentage": 50,
+      "checkouts": 1,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 25,
+      "scores_100s_plus": 0,
+      "scores_140s_plus": 1,
+      "scores_180s": 1
+     }
     },
     {
      "id": "sr:competitor:572935",
@@ -170,13 +179,22 @@
      "country_code": null,
      "qualifier": "away",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 92.6,
+      "checkout_percentage": 0,
+      "checkouts": 0,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 0,
+      "scores_100s_plus": 3,
+      "scores_140s_plus": 0,
+      "scores_180s": 0
+     }
     }
    ],
-   "status": "not_started",
-   "match_status": "not_started",
-   "home_score": null,
-   "away_score": null,
+   "status": "live",
+   "match_status": "started",
+   "home_score": 0,
+   "away_score": 0,
    "winner_id": null,
    "periods": []
   },

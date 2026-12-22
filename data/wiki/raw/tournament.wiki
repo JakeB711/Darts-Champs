@@ -2179,7 +2179,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 12 || 5 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 12 || 4 || 1 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 5 || 0 || 0 || 0 || 0
 |-
