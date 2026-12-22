@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-22T20:46:21Z",
+ "fetched_at": "2026-12-22T20:57:24Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392890563,
+ "revid": 1392892111,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -3915,7 +3915,7 @@
      "wiki": "Gary Anderson (darts player)",
      "country": "SCO",
      "seed": 18,
-     "avg": null,
+     "avg": 98.18,
      "bold": false
     },
     {
@@ -3923,13 +3923,13 @@
      "wiki": "Michael Smith (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 89.25,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    0
    ],
    "sets": [
     [
@@ -3939,6 +3939,10 @@
     [
      3,
      1
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-22",
@@ -4626,7 +4630,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Gary Anderson",
+     "wiki": "Gary Anderson (darts player)",
+     "country": "SCO",
+     "seed": 18,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

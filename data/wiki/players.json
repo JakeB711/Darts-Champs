@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T20:46:21Z",
+ "fetched_at": "2026-12-22T20:57:24Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -10306,7 +10306,7 @@
   },
   "michael-smith": {
    "wiki_title": "Michael Smith (darts player)",
-   "revid": 1392719215,
+   "revid": 1392892587,
    "nickname": "Bully Boy",
    "birth_date": "1990-09-18",
    "birth_place": "St Helens, Merseyside, England",
@@ -10357,7 +10357,7 @@
        "4R",
        "2R",
        "2R",
-       ""
+       "2R"
       ]
      },
      {
@@ -11570,7 +11570,7 @@
   },
   "stephen-bunting": {
    "wiki_title": "Stephen Bunting",
-   "revid": 1392088194,
+   "revid": 1392892182,
    "nickname": "\"The Bullet\"",
    "birth_date": "1985-04-09",
    "birth_place": "Liverpool, Merseyside, England",
