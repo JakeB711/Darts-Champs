@@ -2122,27 +2122,34 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
-| rowspan=6 style="text-align:center" |1
+| rowspan=3 style="text-align:center" |1
 |105.98
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
 |-
-| [[Nathan Aspinall]]
+|[[Nathan Aspinall]]
 |104.56
-| [[Jimmy van Schie]]
+|[[Jimmy van Schie]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-| [[Rob Owen (darts player)|Rob Owen]]
+|[[Rob Owen (darts player)|Rob Owen]]
 |104.01
-| [[David Cameron (darts player)|David Cameron]]
+|[[David Cameron (darts player)|David Cameron]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
+|[[Gian van Veen]]
+| style="text-align:center" |2
+|103.64
+|[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Luke Littler]]
+| rowspan=3 style="text-align:center" |1
 |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Gian van Veen]]
+|[[Gian van Veen]] (2)
 |100.95
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
