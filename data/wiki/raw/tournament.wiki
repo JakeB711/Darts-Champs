@@ -878,7 +878,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''85''' || rowspan="4" | 2 || {{PDCFlag|Dirk van Duijvenbode|avg=}} ||  || {{PDCFlag|Raymond van Barneveld|avg=}} || {{dart score|0|3}} || {{dart score|3|2}} || || ||
+| '''85''' || rowspan="4" | 2 || {{PDCFlag|Dirk van Duijvenbode|avg=}} ||  || {{PDCFlag|Raymond van Barneveld|avg=}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|0|3}} || ||
 |-
 | '''86''' || {{PDCFlag|Gary Anderson|avg=}} ||  || {{PDCFlag|Michael Smith|avg=}} || || || || ||
 |-
