@@ -2143,18 +2143,26 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|[[Ross Smith (darts player)|Ross Smith]]
+|2
+| style="text-align: center;" |102.00
+|[[Robert Owen (darts player)|Robert Owen]]
+|r
+|-
 |[[Luke Littler]]
-| rowspan=3 style="text-align:center" |1
+| style="text-align:center" |1
 |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gian van Veen]] (2)
-|100.95
+|
+|100.95 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Tom Sykes (darts player)|Tom Sykes]]
+|1
 |100.30
 |[[Ryan Searle (darts player)|Ryan Searle]]
 | style="background:#FFccCC;" |''Lost''
