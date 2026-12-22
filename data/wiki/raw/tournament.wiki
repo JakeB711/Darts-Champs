@@ -880,7 +880,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''85''' || rowspan="4" | 2 || {{PDCFlag|Dirk van Duijvenbode|avg=93.54}} || {{dart score|1|3}} || {{PDCFlag|Raymond van Barneveld|avg=93.33|b=1}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|2|3}} || {{n/a}}
 |-
-| '''86''' || {{PDCFlag|Gary Anderson|avg=}} ||  || {{PDCFlag|Michael Smith|avg=}} || {{dart score|3|0}} || || || ||
+| '''86''' || {{PDCFlag|Gary Anderson|avg=}} ||  || {{PDCFlag|Michael Smith|avg=}} || {{dart score|3|0}} || {{dart score|3|1}} || || ||
 |-
 | '''87''' || {{PDCFlag|Gian van Veen|avg=}} ||  || {{PDCFlag|Henry Coates|avg=}} || || || || ||
 |-
