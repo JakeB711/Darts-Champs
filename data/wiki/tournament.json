@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-22T20:02:37Z",
+ "fetched_at": "2026-12-22T20:13:31Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392881856,
+ "revid": 1392883909,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4073,7 +4073,7 @@
      "wiki": "Dirk van Duijvenbode",
      "country": "NED",
      "seed": 23,
-     "avg": null,
+     "avg": 93.54,
      "bold": false
     },
     {
@@ -4081,13 +4081,13 @@
      "wiki": "Raymond van Barneveld",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 93.33,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    3
    ],
    "sets": [
     [
@@ -4100,6 +4100,10 @@
     ],
     [
      0,
+     3
+    ],
+    [
+     2,
      3
     ]
    ],
@@ -4655,7 +4659,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Raymond van Barneveld",
+     "wiki": "Raymond van Barneveld",
+     "country": "NED",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
