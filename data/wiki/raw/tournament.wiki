@@ -951,11 +951,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''97''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''98''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''98''' || {{PDCFlag|Cor Dekker|avg=}} ||  || {{PDCFlag|Kevin Doets|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''99''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''99''' || {{PDCFlag|Callan Rydz|avg=}} ||  || {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -972,11 +972,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''100''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''101''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''102''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''102''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Scott Williams|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
