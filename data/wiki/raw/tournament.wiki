@@ -925,7 +925,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''93''' || rowspan="4" | 2 || {{PDCFlag|Wessel Nijman|avg=}} ||  || {{PDCFlag|Max Hopp|avg=}} ||  ||  ||  ||  || 
+| '''93''' || rowspan="4" | 2 || {{PDCFlag|Wessel Nijman|avg=91.32}} || {{dart score|0|3}} || {{PDCFlag|Max Hopp|avg=100.64|b=1}} || {{dart score|0|3}} || {{dart score|2|3}} || {{dart score|1|3}} || colspan=2{{n/a}}
 |-
 | '''94''' || {{PDCFlag|Ryan Searle|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  || 
 |-
@@ -2076,11 +2076,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Nitin Kumar|avg=78.84}}
 | RD2-score04= 0
 | RD2-seed05 = 11
-| RD2-team05 = {{PDCFlag|Wessel Nijman|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Wessel Nijman|avg=91.32}}
+| RD2-score05= 0
 | RD2-seed06 =  
-| RD2-team06 = {{PDCFlag|Max Hopp|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Max Hopp|avg=100.64}}
+| RD2-score06= 3
 | RD2-seed07 = 22
 | RD2-team07 = {{PDCFlag|Damon Heta|avg=}}
 | RD2-score07=
@@ -2094,8 +2094,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed02 = 27
 | RD3-team02 = {{PDCFlag|Ryan Joyce|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-seed03 = &nbsp;
+| RD3-team03 = {{PDCFlag|Max Hopp|avg=}}
 | RD3-score03=
 | RD3-seed04 =
 | RD3-team04 = {{PDCFlag||avg=}}
@@ -2151,7 +2151,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Luke Littler]]
-| rowspan=3 style="text-align:center" |1
+| rowspan=2 style="text-align:center" |1
 | style="text-align:center" |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2161,7 +2161,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|[[Max Hopp]]
+| style="text-align:center" |2
+| style="text-align:center" |100.64
+|[[Wessel Nijman]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Tom Sykes (darts player)|Tom Sykes]]
+| style="text-align:center" |1
 | style="text-align:center" |100.30
 |[[Ryan Searle (darts player)|Ryan Searle]]
 | style="background:#FFccCC;" |''Lost''
