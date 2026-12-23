@@ -328,7 +328,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|Stef Kosters|NED}} ''(first round)''
 * {{flagathlete|[[Paul Krohne]]|GER}} ''(first round)''
 * {{flagathlete|Fred Krueger|USA}} ''(first round)''
-* '''{{flagathlete|[[Nitin Kumar]]|IND}}'''
+* {{flagathlete|[[Nitin Kumar]]|IND}} ''(second round)''
 * {{flagathlete|[[Daniel Larsson (darts player)|Daniel Larsson]]|SWE}} ''(first round)''
 * {{flagathlete|[[Lok Yin Lee]]|HKG}} ''(first round)''
 * '''{{flagathlete|[[Man Lok Leung]]|HKG}}'''
