@@ -231,7 +231,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
 # {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
-# '''{{flagathlete|[[Wessel Nijman]]|NED}}'''
+# {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Martin Schindler]]|GER}}'''
 # {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
 # '''{{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}}'''
@@ -2204,7 +2204,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 5 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 6 || 2 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 0 || 0 || 0 || 0
 |-
