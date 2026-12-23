@@ -2223,7 +2223,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Austria}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Hong Kong}} || 2 || 1 || 0 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Hong Kong}} || 2 || 1 || 1 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 1 || 0 || 0 || 0 || 0
 |-
