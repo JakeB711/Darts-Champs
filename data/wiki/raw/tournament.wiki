@@ -906,7 +906,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''90''' || {{PDCFlag|Ryan Joyce|avg=88.82|b=1}} || {{dart score|3|0}} || {{PDCFlag|Nitin Kumar|avg=78.84}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''91''' || {{PDCFlag|Raymond Smith|avg=}} ||  || {{PDCFlag|Alan Soutar|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|2|3}} ||  || 
+| '''91''' || {{PDCFlag|Raymond Smith|avg=88.70}} || {{dart score|2|3}} || {{PDCFlag|Alan Soutar|avg=89.35|b=1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}}
 |-
 | '''92''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  || 
 |}
