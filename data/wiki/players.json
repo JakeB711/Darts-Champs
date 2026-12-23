@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T20:22:49Z",
+ "fetched_at": "2026-12-23T20:33:46Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -12982,7 +12982,7 @@
   },
   "raymond-smith": {
    "wiki_title": "Raymond Smith (darts player)",
-   "revid": 1392518880,
+   "revid": 1393028489,
    "nickname": "\"Guru\"",
    "birth_date": "1979-12-06",
    "birth_place": "Brisbane, Australia",
@@ -13005,7 +13005,7 @@
        "1R",
        "4R",
        "1R",
-       "DNQ"
+       ""
       ]
      },
      {
