@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-23T21:39:14Z",
+ "fetched_at": "2026-12-23T21:50:04Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393038125,
+ "revid": 1393038717,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4918,7 +4918,14 @@
    "round": "R3",
    "index": 14,
    "p": [
-    null,
+    {
+     "name": "Michael van Gerwen",
+     "wiki": "Michael van Gerwen",
+     "country": "NED",
+     "seed": 6,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Ryan Joyce",
      "wiki": "Ryan Joyce",
