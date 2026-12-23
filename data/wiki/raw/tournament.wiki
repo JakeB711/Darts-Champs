@@ -931,7 +931,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''95''' || {{PDCFlag|Michael van Gerwen|avg=97.61|b=1}} || {{dart score|3|1}} || {{PDCFlag|Keane Barry|avg=99.73}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''96''' || {{PDCFlag|Damon Heta|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} || {{dart score|3|0}} ||  ||  ||  || 
+| '''96''' || {{PDCFlag|Damon Heta|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} || {{dart score|3|0}} || {{dart score|0|3}}  ||  ||  || 
 |}
 {{hidden end}}
 
