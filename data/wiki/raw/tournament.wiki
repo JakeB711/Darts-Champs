@@ -348,7 +348,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * {{flagathlete|[[Adam Sevada]]|USA}} ''(second round)''
 * {{flagathlete|[[Fallon Sherrock]]|ENG}} ''(first round)''
-* '''{{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}'''
+* {{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}} ''(second round)''
 * {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
 * {{flagathlete|Leon Weber|GER}} ''(first round)''
 * {{flagathlete|Lihao Wen|CHN}} ''(first round)''
@@ -1958,11 +1958,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 3
 
 | RD2-seed01 = Q
-| RD2-team01 = {{PDCFlag|Raymond Smith|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Raymond Smith|avg=88.70}}
+| RD2-score01= 2
 | RD2-seed02 = &nbsp;
-| RD2-team02 = {{PDCFlag|Alan Soutar|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Alan Soutar|avg=89.35}}
+| RD2-score02= 3
 | RD2-seed03 = 30
 | RD2-team03 = {{PDCFlag|Niko Springer|avg=92.99}}
 | RD2-score03= 3
@@ -1983,7 +1983,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08=
 
 | RD3-seed01 =
-| RD3-team01 = {{PDCFlag||avg=}}
+| RD3-team01 = {{PDCFlag|Alan Soutar|avg=}}
 | RD3-score01=
 | RD3-seed02 = 30
 | RD3-team02 = {{PDCFlag|Niko Springer|avg=}}
@@ -2197,7 +2197,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 2 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Scotland}} || 5 || 2 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
