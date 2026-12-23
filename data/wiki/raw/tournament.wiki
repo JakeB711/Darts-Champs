@@ -239,7 +239,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Chris Dobey]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Kevin Doets]]|NED}}'''
 # '''{{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}}'''
-# '''{{flagathlete|[[Luke Woodhouse]]|ENG}}'''
+# {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
 # '''{{flagathlete|[[Krzysztof Ratajski]]|POL}}'''
 # '''{{flagathlete|[[Damon Heta]]|AUS}}'''
@@ -910,7 +910,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''91''' || {{PDCFlag|Raymond Smith|avg=88.70}} || {{dart score|2|3}} || {{PDCFlag|Alan Soutar|avg=89.35|b=1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|0|3}}
 |-
-| '''92''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  || 
+| '''92''' || {{PDCFlag|Luke Woodhouse|avg=93.35}} || {{dart score|2|3}} || {{PDCFlag|Man Lok Leung|avg=92.84|b=1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|2|4}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1978,11 +1978,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team06 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD2-score06=
 | RD2-seed07 = 19
-| RD2-team07 = {{PDCFlag|Luke Woodhouse|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Luke Woodhouse|avg=93.35}}
+| RD2-score07= 2
 | RD2-seed08 = Q
-| RD2-team08 = {{PDCFlag|Man Lok Leung|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Man Lok Leung|avg=92.84}}
+| RD2-score08= 3
 
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag|Alan Soutar|avg=}}
@@ -1993,8 +1993,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = Q
+| RD3-team04 = {{PDCFlag|Man Lok Leung|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
