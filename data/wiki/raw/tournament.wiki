@@ -234,7 +234,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Martin Schindler]]|GER}}'''
 # {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
-# '''{{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}}'''
+# '''{{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}}'''''(second round)''
 # {{flagathlete|[[Danny Noppert]]|NED}} ''(second round)''
 # {{flagathlete|[[Chris Dobey]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Kevin Doets]]|NED}}'''
@@ -1972,11 +1972,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Ryuta Arihara|avg=88.75}}
 | RD2-score04= 1
 | RD2-seed05 = 14
-| RD2-team05 = {{PDCFlag|Ryan Searle|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Ryan Searle|avg=93.88}}
+| RD2-score05= 1
 | RD2-seed06 = Q
-| RD2-team06 = {{PDCFlag|Cam Crabtree|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Cam Crabtree|avg=91.23}}
+| RD2-score06= 3
 | RD2-seed07 = 19
 | RD2-team07 = {{PDCFlag|Luke Woodhouse|avg=93.35}}
 | RD2-score07= 2
@@ -1990,8 +1990,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed02 = 30
 | RD3-team02 = {{PDCFlag|Niko Springer|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
+| RD3-seed03 = Q
+| RD3-team03 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD3-score03=
 | RD3-seed04 = Q
 | RD3-team04 = {{PDCFlag|Man Lok Leung|avg=}}
@@ -2000,7 +2000,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD4-seed01 =
 | RD4-team01 = {{PDCFlag||avg=}}
 | RD4-score01=
-| RD4-seed02 =
+| RD4-seed02 = Q
 | RD4-team02 = {{PDCFlag||avg=}}
 | RD4-score02=
 }}
