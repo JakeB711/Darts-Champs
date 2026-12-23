@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-23T16:00:43Z",
+ "fetched_at": "2026-12-23T16:33:27Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1392999245,
+ "revid": 1393002747,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5103,6 +5103,10 @@
   {
    "player": "",
    "text": "Bradley Brooks missed nine darts at double to level his match with Luke Humphries at 1–1, allowing Humphries to take the set and later seal a 3–0 victory."
+  },
+  {
+   "player": "Dirk van Duijvenbode",
+   "text": "Dirk van Duijvenbode, the 23rd seed, hit 10 maximums and missed double 18 for a nine-dart finish, but problems with his finishing led to him losing 3–1 to Dutch compatriot Raymond van Barneveld."
   }
  ]
 }
