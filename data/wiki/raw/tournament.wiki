@@ -242,7 +242,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
 # '''{{flagathlete|[[Krzysztof Ratajski]]|POL}}'''
-# '''{{flagathlete|[[Damon Heta]]|AUS}}'''
+# {{flagathlete|[[Damon Heta]]|AUS}} ''(second round)''
 # {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Rob Cross]]|ENG}}'''
 # {{flagathlete|[[Cameron Menzies]]|SCO}} ''(first round)''
@@ -931,7 +931,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''95''' || {{PDCFlag|Michael van Gerwen|avg=97.61|b=1}} || {{dart score|3|1}} || {{PDCFlag|Keane Barry|avg=99.73}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''96''' || {{PDCFlag|Damon Heta|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|1|3}} ||  || 
+| '''96''' || {{PDCFlag|Damon Heta|avg=87.98}} || {{dart score|1|3}} || {{PDCFlag|Dave Chisnall|avg=94.96|b=1}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|1|3}} || {{dart score|2|3}} || {{n/a}}
 |}
 {{hidden end}}
 
@@ -2082,11 +2082,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team06 = {{PDCFlag|Max Hopp|avg=100.64}}
 | RD2-score06= 3
 | RD2-seed07 = 22
-| RD2-team07 = {{PDCFlag|Damon Heta|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Damon Heta|avg=87.98}}
+| RD2-score07= 1
 | RD2-seed08 = &nbsp;
-| RD2-team08 = {{PDCFlag|Dave Chisnall|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Dave Chisnall|avg=94.96}}
+| RD2-score08= 3
 
 | RD3-seed01 = 6
 | RD3-team01 = {{PDCFlag|Michael van Gerwen|avg=}}
@@ -2097,8 +2097,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed03 = &nbsp;
 | RD3-team03 = {{PDCFlag|Max Hopp|avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = &nbsp;
+| RD3-team04 = {{PDCFlag|Dave Chisnall|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
@@ -2200,7 +2200,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 15 || 4 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 4 || 1 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 0 || 0 || 0 || 0
 |-
