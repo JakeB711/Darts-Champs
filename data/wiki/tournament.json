@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-23T21:28:23Z",
+ "fetched_at": "2026-12-23T21:39:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393036601,
+ "revid": 1393038125,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4364,7 +4364,7 @@
      "wiki": "Michael van Gerwen",
      "country": "NED",
      "seed": 6,
-     "avg": null,
+     "avg": 97.61,
      "bold": false
     },
     {
@@ -4372,13 +4372,13 @@
      "wiki": "Keane Barry",
      "country": "IRL",
      "seed": null,
-     "avg": null,
+     "avg": 99.73,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    3,
+    1
    ],
    "sets": [
     [
@@ -4388,6 +4388,14 @@
     [
      3,
      1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     2
     ]
    ],
    "date": "2026-12-23",
