@@ -243,7 +243,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
 # '''{{flagathlete|[[Krzysztof Ratajski]]|POL}}'''
 # '''{{flagathlete|[[Damon Heta]]|AUS}}'''
-# {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
+# {{PDCFlag|Dirk van Duijvenbode}} ''(second round)''
 # '''{{flagathlete|[[Rob Cross]]|ENG}}'''
 # {{flagathlete|[[Cameron Menzies]]|SCO}} ''(first round)''
 # '''{{flagathlete|[[Niels Zonneveld]]|NED}}'''
