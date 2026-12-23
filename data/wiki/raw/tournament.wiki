@@ -904,9 +904,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''89''' || rowspan="4" | 2 || {{PDCFlag|Niko Springer|avg=92.99|b=1}} || {{dart score|3|1}} || {{PDCFlag|Ryuta Arihara|avg=88.75}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''90''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Nitin Kumar|avg=}} ||  ||  ||  ||  || 
+| '''90''' || {{PDCFlag|Ryan Joyce|avg=88.82|b=1}} || {{dart score|3|0}} || {{PDCFlag|Nitin Kumar|avg=78.84}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}}
 |-
-| '''91''' || {{PDCFlag|Raymond Smith|avg=}} ||  || {{PDCFlag|Alan Soutar|avg=}} ||  ||  ||  ||  || 
+| '''91''' || {{PDCFlag|Raymond Smith|avg=}} ||  || {{PDCFlag|Alan Soutar|avg=}} || {{dart score|2|3}} ||  ||  ||  || 
 |-
 | '''92''' || {{PDCFlag|Luke Woodhouse|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  || 
 |}
@@ -2068,11 +2068,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team02 = {{PDCFlag|Keane Barry|avg=}}
 | RD2-score02=
 | RD2-seed03 = 27
-| RD2-team03 = {{PDCFlag|Ryan Joyce|avg=}}
-| RD2-score03=
+| RD2-team03 = {{PDCFlag|Ryan Joyce|avg=88.82}}
+| RD2-score03= 3
 | RD2-seed04 = Q
-| RD2-team04 = {{PDCFlag|Nitin Kumar|avg=}}
-| RD2-score04=
+| RD2-team04 = {{PDCFlag|Nitin Kumar|avg=78.84}}
+| RD2-score04= 0
 | RD2-seed05 = 11
 | RD2-team05 = {{PDCFlag|Wessel Nijman|avg=}}
 | RD2-score05=
@@ -2089,8 +2089,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed01 =
 | RD3-team01 = {{PDCFlag||avg=}}
 | RD3-score01=
-| RD3-seed02 =
-| RD3-team02 = {{PDCFlag||avg=}}
+| RD3-seed02 = 27
+| RD3-team02 = {{PDCFlag|Ryan Joyce|avg=}}
 | RD3-score02=
 | RD3-seed03 =
 | RD3-team03 = {{PDCFlag||avg=}}
@@ -2138,13 +2138,12 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gian van Veen]]
-| style="text-align:center" |2
+| rowspan=2 style="text-align:center" |2
 | style="text-align:center" |103.64
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Ross Smith (darts player)|Ross Smith]]
-| style="text-align:center" |2
 | style="text-align:center" |102.00
 |[[Robert Owen (darts player)|Robert Owen]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2192,11 +2191,11 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 13 || 4 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 14 || 4 || 1 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 5 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 6 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 6 || 2 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 1 || 0 || 0 || 0 || 0
 |-
