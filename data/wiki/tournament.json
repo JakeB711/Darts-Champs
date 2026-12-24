@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-23T23:50:33Z",
+ "fetched_at": "2026-12-24T05:42:21Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393052979,
+ "revid": 1393061260,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4688,7 +4688,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "19:00",
+   "match_no": 107
   },
   {
    "id": "R3-6",
@@ -4747,7 +4750,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "12:30",
+   "match_no": 104
   },
   {
    "id": "R3-8",
@@ -4806,7 +4812,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "19:00",
+   "match_no": 108
   },
   {
    "id": "R3-10",
@@ -4834,7 +4843,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "12:30",
+   "match_no": 105
   },
   {
    "id": "R3-11",
@@ -4862,7 +4874,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "19:00",
+   "match_no": 106
   },
   {
    "id": "R3-12",
@@ -4890,7 +4905,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "12:30",
+   "match_no": 111
   },
   {
    "id": "R3-13",
@@ -4918,7 +4936,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-28",
+   "time": "12:30",
+   "match_no": 103
   },
   {
    "id": "R3-14",
@@ -4946,7 +4967,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "12:30",
+   "match_no": 109
   },
   {
    "id": "R3-15",
@@ -4974,7 +4998,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "match_no": 112
   },
   {
    "id": "R3-16",
@@ -5002,7 +5029,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "12:30",
+   "match_no": 110
   },
   {
    "id": "R4-1",
@@ -5218,7 +5248,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 102,
+ "table_matches": 112,
  "prize_money": {
   "W": 1000000,
   "F": 400000,

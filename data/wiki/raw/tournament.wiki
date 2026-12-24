@@ -547,7 +547,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 | '''26''' || {{PDCFlag|Daryl Gurney|avg=88.41|b=1}} || {{dart score|3|0}} || {{PDCFlag|András Borbély|avg= 82.90}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 
 |-
-| '''27''' || '{{PDCFlag|Alan Soutar|avg=96.69|b=1}} || {{dart score|3|0}} || {{PDCFlag|Alexander Merkx|avg=89.03}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''27''' || {{PDCFlag|Alan Soutar|avg=96.69|b=1}} || {{dart score|3|0}} || {{PDCFlag|Alexander Merkx|avg=89.03}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 
 |-
 | '''28''' || {{PDCFlag|Ryan Searle|avg=95.96|b=1}} || {{dart score|3|2}} ||{{PDCFlag|Tom Sykes|avg=100.30}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|6|5}}
@@ -996,11 +996,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''103''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''103''' || rowspan="3" | 3 || {{PDCFlag|Alan Soutar|avg=}} ||  || {{PDCFlag|Niko Springer|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''104''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''104''' || {{PDCFlag|Archie Self|avg=}} ||  || {{PDCFlag|Andrew Gilding|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''105''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''105''' || {{PDCFlag|Justin Hood|avg=}} ||  || {{PDCFlag|Gary Anderson|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1017,11 +1017,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''106''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''106''' || rowspan="3" | 3 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Niels Zonneveld|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''107''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''107''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Ritchie Edhouse|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''108''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''108''' || {{PDCFlag|Gian van Veen|avg=}} ||  || {{PDCFlag|Daryl Gurney|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -1041,11 +1041,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''109''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''109''' || rowspan="3" | 3 || {{PDCFlag|Cam Crabtree|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''110''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''110''' || {{PDCFlag|Max Hopp|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''111''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''111''' || {{PDCFlag|Stephen Bunting|avg=}} ||  || {{PDCFlag|Raymond van Barneveld|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1062,7 +1062,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''112''' || 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''112''' || 3 || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|Ryan Joyce|avg=}} ||  ||  ||  ||  ||  ||  || 
 |- style="border-top:2px solid #a2a9b1;"
 | '''113''' || rowspan="2" | 4 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
 |-
