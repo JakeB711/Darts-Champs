@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T05:42:21Z",
+ "fetched_at": "2026-12-24T11:23:11Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -14618,7 +14618,7 @@
   },
   "man-lok-leung": {
    "wiki_title": "Man Lok Leung",
-   "revid": 1393005629,
+   "revid": 1393098356,
    "nickname": "\"The Challenger\"",
    "birth_date": "1999-03-29",
    "birth_place": "Hong Kong",
@@ -14673,11 +14673,11 @@
        "2R",
        "DNQ",
        "QF",
-       "DNP",
-       "DNP",
-       "DNP",
-       "DNP",
-       "DNP"
+       "",
+       "",
+       "",
+       "",
+       ""
       ]
      },
      {
