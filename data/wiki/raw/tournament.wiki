@@ -119,11 +119,11 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | rowspan=3|[[2026 PDC Development Tour series|PDC Development Tour]] || rowspan=3|{{Date table sorting|4 Oct|format=hide}}20 February – 4 October || Fourth place{{Efn|name=Bialecki|As Development Tour winner [[Sebastian Białecki]], second-place finisher [[Jurjen van der Velde]], and fifth-place finisher [[Owen Bates]] qualified via the [[PDC Pro Tour]] rankings, and third-place finisher Cam Crabtree qualified via winning the PDC World Youth Championship, extra places were awarded to the Development Tour.<ref name="6Oct">{{cite web |last=Simpson |first=Will |date=6 October 2026 |title=Van der Velde & Kumar among recent World Championship qualifiers |url=https://pdc.tv/news/2026/october/06/van-der-velde---kumar-among-recent-world-championship-qualifiers/ |website=Professional Darts Corporation |access-date=7 October 2026}}</ref><ref>{{cite web |last=Gorton |first=Josh |date=29 November 2026 |title=Crabtree wins 2026 Winmau World Youth Championship |url=https://www.pdc.tv/news/2026/november/29/crabtree-wins-2026-winmau-world-youth-championship/ |website=Professional Darts Corporation |access-date=10 December 2026}}</ref><ref>{{cite web |title=Development Tour Order of Merit |url=https://www.dartsrankings.com/developmenttour |website=dartsrankings.com |access-date=10 December 2026}}</ref>}}||{{flagathlete|[[Jamai van den Herik]]|NED}}
 |-
-| Sixth place{{Efn|name=Bialecki}}||  {{flagathlete|Jack Drayton|ENG}}
+| Sixth place{{Efn|name=Bialecki}}||  {{flagathlete|[[Jack Drayton]]|ENG}}
 |- 
-| Seventh place{{Efn|name=Bialecki}}||  {{flagathlete|Leon Weber|GER}}
+| Seventh place{{Efn|name=Bialecki}}||  {{flagathlete|[[Leon Weber]]|GER}}
 |-
-| rowspan=3|[[2026 PDC Challenge Tour series|PDC Challenge Tour]] || rowspan=3|{{Date table sorting|27 Sep|format=hide}}16 January – 27 September || Second place || {{flagathlete|Derek Coulson|WAL}}
+| rowspan=3|[[2026 PDC Challenge Tour series|PDC Challenge Tour]] || rowspan=3|{{Date table sorting|27 Sep|format=hide}}16 January – 27 September || Second place || {{flagathlete|[[Derek Coulson]]|WAL}}
 |-
 | Fourth place{{Efn|name=Hunt|As Challenge Tour winner Joe Hunt and third-place finisher [[Tommy Morris]] qualified via the PDC Pro Tour rankings, two extra places were awarded to the Challenge Tour.<ref name="HuntCT"/><ref>{{cite web |last=Wood |first=Kieran |date=31 October 2026 |title=16-year-old Archie Self enjoys dream week: historic record, PDC World Darts Championship debut in sight and praise from football legend Wayne Rooney |url=https://dartsnews.com/pdc/16-year-old-archie-self-enjoys-dream-week-historic-record-pdc-world-darts-championship-debut-in-sight-and-praise-from-football-legend-wayne-rooney |website=dartsnews.com |access-date=10 December 2026}}</ref>}} || {{flagathlete|[[Daniel Klose]]|GER}}
 |- 
@@ -141,7 +141,7 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | [[2026 in PDC#Steel Tour Japan|Steel Tour Japan]] || {{Date table sorting|23 Sep|format=hide}}5 May – 23 September || Winner || {{flagathlete|[[Motomu Sakai]]|JPN}}
 |-
-| [[2026 in PDC#China Championship|PDC China Championship]] || {{Date table sorting|2 Nov|format=hide}}2 November || Winner || {{flagathlete|Lihao Wen|CHN}}
+| [[2026 in PDC#China Championship|PDC China Championship]] || {{Date table sorting|2 Nov|format=hide}}2 November || Winner || {{flagathlete|[[Lihao Wen]]|CHN}}
 |-
 | IDC Indian Qualifier || {{Date table sorting|4 Oct|format=hide}}2–4 October || Winner || {{flagathlete| [[Nitin Kumar]]|IND}}
 |-
@@ -149,7 +149,7 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | Runner-up || {{flagathlete|[[Kam Weng Cheng]]|MAC}}
 |-
-| rowspan=5|[[2026 in PDC#Asian Tour|PDC Asian Tour]] || rowspan=5|{{Date table sorting|13 Sep|format=hide}}24 January – 13 September || First place || {{flagathlete|Ryuta Arihara|JPN}}
+| rowspan=5|[[2026 in PDC#Asian Tour|PDC Asian Tour]] || rowspan=5|{{Date table sorting|13 Sep|format=hide}}24 January – 13 September || First place || {{flagathlete|[[Ryuta Arihara]]|JPN}}
 |-
 | Third place || {{flagathlete|[[Christian Perez (darts player)|Christian Perez]]|PHI}}
 |- 
@@ -159,21 +159,21 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | Seventh place{{Efn|name=Asia|As second-place finisher Motomu Sakai and sixth-place finisher Paolo Nebrida qualified by virtue of winning the Steel Tour Japan and the Asian Championship respectively, one place below the original Asian Tour top five qualified for the World Championship.<ref name="AsianT">{{cite web |last=Gorton |first=Josh |date=13 September 2026 |title=Arihara, Sakai, Perez, Muramatsu & Lee secure Ally Pally spots |url=https://www.pdc.tv/news/2026/september/13/arihara-sakai-perez-muramatsu-lee-secure-ally-pally-spots/ |website=Professional Darts Corporation |access-date=7 October 2026}}</ref>}} || {{flagathlete|[[Man Lok Leung]]|HKG}}
 |-
-| PDCE Netherlands & Belgium Qualifier || {{Date table sorting|14 Nov|format=hide}}14 November || Winner || {{flagathlete|Stef Kosters|NED}}
+| PDCE Netherlands & Belgium Qualifier || {{Date table sorting|14 Nov|format=hide}}14 November || Winner || {{flagathlete|[[Stef Kosters]]|NED}}
 |-
-| PDCE Mediterranean Qualifier || {{Date table sorting|8 Nov|format=hide}}6–8 November || Winner || {{flagathlete|José Marquês|POR}}
+| PDCE Mediterranean Qualifier || {{Date table sorting|8 Nov|format=hide}}6–8 November || Winner || {{flagathlete|[[José Marquês]]|POR}}
 |-
 | PDCE South-East Europe Qualifier || {{Date table sorting|28 Nov|format=hide}}28 November || Winner || {{flagathlete|[[Kaya Baysal]]|TUR}}
 |-
-| PDCE Czechia Qualifier || {{Date table sorting|29 Nov|format=hide}}29 November || Winner || {{flagathlete|David Fidler|CZE}}
+| PDCE Czechia Qualifier || {{Date table sorting|29 Nov|format=hide}}29 November || Winner || {{flagathlete|[[David Fidler]]|CZE}}
 |-
-| PDO Polish Qualifier || {{Date table sorting|13 Nov|format=hide}}13 November || Winner || {{flagathlete|Dawid Herberg|POL}}
+| PDO Polish Qualifier || {{Date table sorting|13 Nov|format=hide}}13 November || Winner || {{flagathlete|[[Dawid Herberg]]|POL}}
 |-
 | PDCE DACH Super League || {{Date table sorting|13 Nov|format=hide}}10–13 November || Winner || {{flagathlete|[[Paul Krohne]]|GER}}
 |-
-| Hungarian Super League || {{Date table sorting|31 Oct|format=hide}}7 March – 31 October || Winner || {{flagathlete|András Borbély|HUN}}
+| Hungarian Super League || {{Date table sorting|31 Oct|format=hide}}7 March – 31 October || Winner || {{flagathlete|[[András Borbély]]|HUN}}
 |-
-| PDC UK&IRE TCH & AM Qualifier || {{Date table sorting|28 Sep|format=hide}}28 September || Winner || {{flagathlete|Carl Wilson|ENG}}
+| PDC UK&IRE TCH & AM Qualifier || {{Date table sorting|28 Sep|format=hide}}28 September || Winner || {{flagathlete|[[Carl Wilson (Darts Player)|Carl Wilson]]|ENG}}
 |-
 | [[2026 in PDC#North American Championship|PDC North American Championship]] ||  {{Date table sorting|26 Jun|format=hide}}26 June || Winner || {{flagathlete|[[Adam Sevada]]|USA}}
 |-
@@ -181,13 +181,13 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | [[2026 in PDC#Cross-Border Darts Challenge|CDC Cross-Border Challenge]] || {{Date table sorting|18 Apr|format=hide}}17–18 April || Winner || {{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}}
 |-
-| rowspan=2|[[2026 in PDC#Championship Darts Circuit (CDC)|CDC Pro Tour]] || rowspan=2|{{Date table sorting|18 Oct|format=hide}}8 May – 18 October || Top ranked American || {{flagathlete|Fred Krueger|USA}}
+| rowspan=2|[[2026 in PDC#Championship Darts Circuit (CDC)|CDC Pro Tour]] || rowspan=2|{{Date table sorting|18 Oct|format=hide}}8 May – 18 October || Top ranked American || {{flagathlete|[[Fred Krueger (Darts Player)|Fred Krueger]]|USA}}
 |-
-| Top ranked Canadian || {{flagathlete|Brayden Hall|CAN}}
+| Top ranked Canadian || {{flagathlete|[[Brayden Hall]]|CAN}}
 |-
-| [[2026 in PDC#Championship Darts Latin America and Caribbean (CDLC) Tour|CDLC Tour]] || {{Date table sorting|26 Jul|format=hide}}23 April – 26 July || Winner || {{flagathlete|Jesús Sálate|ARG}}
+| [[2026 in PDC#Championship Darts Latin America and Caribbean (CDLC) Tour|CDLC Tour]] || {{Date table sorting|26 Jul|format=hide}}23 April – 26 July || Winner || {{flagathlete|[[Jesús Sálate]]|ARG}}
 |-
-| [[2026 in PDC#Nordic & Baltic Darts Championship|PDC Nordic & Baltic Championship]] || {{Date table sorting|8 Nov|format=hide}}6–8 November || Winner || {{flagathlete|Anton Östlund|SWE}}
+| [[2026 in PDC#Nordic & Baltic Darts Championship|PDC Nordic & Baltic Championship]] || {{Date table sorting|8 Nov|format=hide}}6–8 November || Winner || {{flagathlete|[[Anton Östlund]]|SWE}}
 |-
 | rowspan=2|[[2026 in PDC#Nordic & Baltic Tour|PDCNB Pro Tour]] || rowspan=2|{{Date table sorting|27 Sep|format=hide}}7 February – 27 September || Winner || {{flagathlete|[[Daniel Larsson (darts player)|Daniel Larsson]]|SWE}}
 |-
@@ -195,7 +195,7 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | [[2026 in PDC#ANZ Premier League|ANZ Premier League]] || {{Date table sorting|31 Oct|format=hide}}26 September – 31 October || Winner || {{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}}
 |-
-| [[2026 in PDC#Australian Darts Association (ADA) Tour|ADA Tour]] || {{Date table sorting|13 Sep|format=hide}}20 February – 13 September || Winner || {{flagathlete|Brody Klinge|AUS}}
+| [[2026 in PDC#Australian Darts Association (ADA) Tour|ADA Tour]] || {{Date table sorting|13 Sep|format=hide}}20 February – 13 September || Winner || {{flagathlete|[[Brody Klinge]]|AUS}}
 |-
 | [[2026 in PDC#Dartplayers New Zealand (DPNZ) Pro Tour|DPNZ Pro Tour]] || {{Date table sorting|6 Sep|format=hide}}14 February – 6 September || Winner || {{flagathlete|[[Ben Robb]]|NZL}}
 |-
@@ -203,13 +203,13 @@ Macau and Turkey were represented for the first time after [[Kam Weng Cheng]] an
 |-
 | African Darts Group – Northern Africa Qualifier || {{Date table sorting|20 Sep|format=hide}}20 September || Winner || {{flagathlete|[[David Munyua]]|KEN}}
 |-
-| African Darts Group – Southern Africa Qualifier || {{Date table sorting|1 Nov|format=hide}}1 November || Winner || {{flagathlete|Rudie van Staden|RSA}}
+| African Darts Group – Southern Africa Qualifier || {{Date table sorting|1 Nov|format=hide}}1 November || Winner || {{flagathlete|[[Rudie van Staden]]|RSA}}
 |-
 | rowspan=4|PDC Tour Card Holder Qualifier || rowspan=4|{{Date table sorting|30 Nov|format=hide}}30 November || 1 || {{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}}
 |-
 | 2 || {{flagathlete|[[Jeffrey de Zwaan]]|NED}}
 |-
-| 3 || {{flagathlete|Greg Ritchie|SCO}}
+| 3 || {{flagathlete|[[Greg Ritchie (Darts Player)|Greg Ritchie]]|SCO}}
 |-
 | 4 || {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}}
 |}
@@ -271,7 +271,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Maik Kuivenhoven]]|NED}} ''(first round)''
 # {{flagathlete|[[Charlie Manby]]|ENG}} ''(second round)''
 # {{flagathlete|[[Richard Veenstra]]|NED}} ''(first round)''
-# {{flagathlete|Tom Bissell|ENG}} ''(first round)''
+# {{flagathlete|[[Tom Bissell]]|ENG}} ''(first round)''
 # {{flagathlete|[[Mickey Mansell]]|IRL}} ''(first round)''
 # {{flagathlete|[[Brendan Dolan]]|IRL}} ''(first round)''
 # {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
@@ -285,7 +285,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Callan Rydz]]|ENG}}'''
 # {{flagathlete|[[James Hurrell]]|ENG}} ''(first round)''
 # {{flagathlete|[[Connor Scutt]]|ENG}} ''(second round)''
-# {{flagathlete|Joe Hunt|ENG}} ''(second round)''
+# {{flagathlete|[[Joe Hunt]]|ENG}} ''(second round)''
 # {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
 # '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
 # {{flagathlete|[[Darius Labanauskas]]|LTU}} ''(first round)''
@@ -306,53 +306,53 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Henry Coates]]|ENG}} ''(second round)''
 {{col-3}}
 '''International qualifiers'''
-* {{flagathlete|Ryuta Arihara|JPN}} ''(second round)''
+* {{flagathlete|[[Ryuta Arihara]]|JPN}} ''(second round)''
 * {{flagathlete|[[Lisa Ashton]]|ENG}} ''(first round)''
 * {{flagathlete|[[Kaya Baysal]]|TUR}} ''(first round)''
-* {{flagathlete|András Borbély|HUN}} ''(first round)''
+* {{flagathlete|[[András Borbély]]|HUN}} ''(first round)''
 * {{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}} ''(first round)''
 * {{flagathlete|[[Kam Weng Cheng]]|MAC}} ''(first round)''
-* {{flagathlete|Derek Coulson|WAL}} ''(first round)''
+* {{flagathlete|[[Derek Coulson]]|WAL}} ''(first round)''
 * '''{{flagathlete|[[Cam Crabtree]]|ENG}}'''
 *{{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
 * '''{{flagathlete|[[Cor Dekker]]|NOR}}'''
-* '''{{flagathlete|Jack Drayton|ENG}}'''
+* '''{{flagathlete|[[Jack Drayton]]|ENG}}'''
 * {{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}} ''(second round)''
-* {{flagathlete|David Fidler|CZE}} ''(first round)''
-* {{flagathlete|Brayden Hall|CAN}} ''(first round)''
+* {{flagathlete|[[David Fidler]]|CZE}} ''(first round)''
+* {{flagathlete|[[Brayden Hall]]|CAN}} ''(first round)''
 * {{flagathlete|[[Gemma Hayter (darts player)|Gemma Hayter]]|ENG}} ''(first round)''
-* {{flagathlete|Dawid Herberg|POL}} ''(first round)''
+* {{flagathlete|[[Dawid Herberg]]|POL}} ''(first round)''
 * {{flagathlete|[[Jamai van den Herik]]|NED}} ''(first round)''
-* {{flagathlete|Brody Klinge|AUS}} ''(first round)''
+* {{flagathlete|[[Brody Klinge]]|AUS}} ''(first round)''
 * {{flagathlete|[[Daniel Klose]]|GER}} ''(first round)''
-* {{flagathlete|Stef Kosters|NED}} ''(first round)''
+* {{flagathlete|[[Stef Kosters]]|NED}} ''(first round)''
 * {{flagathlete|[[Paul Krohne]]|GER}} ''(first round)''
-* {{flagathlete|Fred Krueger|USA}} ''(first round)''
+* {{flagathlete|[[Fred Krueger (darts player)|Fred Krueger]]|USA}} ''(first round)''
 * {{flagathlete|[[Nitin Kumar]]|IND}} ''(second round)''
 * {{flagathlete|[[Daniel Larsson (darts player)|Daniel Larsson]]|SWE}} ''(first round)''
 * {{flagathlete|[[Lok Yin Lee]]|HKG}} ''(first round)''
 * '''{{flagathlete|[[Man Lok Leung]]|HKG}}'''
-* {{flagathlete|José Marquês|POR}} ''(first round)''
+* {{flagathlete|[[José Marquês]]|POR}} ''(first round)''
 * {{flagathlete|[[Gary Mawson]]|USA}} ''(first round)''
 * {{flagathlete|[[David Munyua]]|KEN}} ''(first round)''
 * {{flagathlete|[[Haruki Muramatsu]]|JPN}} ''(second round)''
 * {{flagathlete|[[Paolo Nebrida]]|PHL}} ''(second round)''
-* {{flagathlete|Anton Östlund|SWE}} ''(first round)''
+* {{flagathlete|[[Anton Östlund]]|SWE}} ''(first round)''
 * {{flagathlete|[[Christian Perez (darts player)|Christian Perez]]|PHI}} ''(second round)''
 * {{flagathlete|[[Vicky Pruim]]|SWE}} ''(first round)''
-* {{flagathlete|Greg Ritchie|SCO}} ''(first round)''
+* {{flagathlete|[[Greg Ritchie (darts player)|Greg Ritchie]]|SCO}} ''(first round)''
 * {{flagathlete|[[Ben Robb]]|NZL}} ''(first round)''
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
-* {{flagathlete|Jesús Sálate|ARG}} ''(first round)''
+* {{flagathlete|[[Jesús Sálate]]|ARG}} ''(first round)''
 * '''{{flagathlete|[[Archie Self]]|ENG}}'''
 * {{flagathlete|[[Adam Sevada]]|USA}} ''(second round)''
 * {{flagathlete|[[Fallon Sherrock]]|ENG}} ''(first round)''
 * {{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}} ''(second round)''
-* {{flagathlete|Rudie van Staden|RSA}} ''(first round)''
-* {{flagathlete|Leon Weber|GER}} ''(first round)''
-* {{flagathlete|Lihao Wen|CHN}} ''(first round)''
-* {{flagathlete|Carl Wilson|ENG}} ''(first round)''
+* {{flagathlete|[[Rudie van Staden]]|RSA}} ''(first round)''
+* {{flagathlete|[[Leon Weber]]|GER}} ''(first round)''
+* {{flagathlete|[[Lihao Wen]]|CHN}} ''(first round)''
+* {{flagathlete|[[Carl Wilson (Darts Player)|Carl Wilson]]|ENG}} ''(first round)''
 * {{flagathlete|[[Jeffrey de Zwaan]]|NED}} ''(first round)''
 {{col-end}}
 
