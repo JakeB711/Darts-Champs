@@ -587,11 +587,12 @@
   "2026-12-24T23:46:41Z",
   "2026-12-24T23:57:26Z",
   "2026-12-25T00:08:32Z",
-  "2026-12-25T05:49:34Z"
+  "2026-12-25T05:49:34Z",
+  "2026-12-25T11:30:37Z"
  ],
  "fixtures_fetched": "2026-12-20T11:21:50Z",
  "last_error": {
-  "at": "2026-12-25T05:49:34Z",
+  "at": "2026-12-25T11:30:37Z",
   "message": "odds: OddsPapi answered 429 for fixtures: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}"
  }
 }
