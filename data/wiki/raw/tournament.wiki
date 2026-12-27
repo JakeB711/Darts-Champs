@@ -954,7 +954,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} || {{dart score|2|3}} ||  ||  ||  ||  ||  || 
 |-
 | '''98''' || {{PDCFlag|Cor Dekker|avg=}} ||  || {{PDCFlag|Kevin Doets|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
