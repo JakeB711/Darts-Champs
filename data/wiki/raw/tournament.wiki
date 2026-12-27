@@ -2286,7 +2286,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
-== Age representation ==
+== Age Representation ==
 This table shows the number of players by age group in the tournament as of opening day.
 
 {| class="wikitable sortable" style="text-align:center;"
@@ -2334,7 +2334,7 @@ This table shows the number of players by age group in the tournament as of open
 ! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
-== Player ages ==
+== Player Ages ==
 The following table lists all 128 players in the field as of opening day. <ref name="mastercaller">{{cite web |title=Mastercaller: All results and interesting statistics from the BDO, PDC |url=https://mastercaller.com/ |website=Mastercaller |access-date=27 December 2026}}</ref><ref name="cswdarts">{{cite web |title=Youngest and Oldest Darts Players in the PDC Top 40 |url=https://cswdarts.co.uk/darts-players-ages |website=CSW Darts |access-date=27 December 2026}}</ref><ref name="dartsuk">{{cite web |title=Youngest & Oldest Darts World Champions: Ages Ranked |url=https://dartsuk.co.uk/records/youngest-and-oldest-world-champions/ |website=Darts UK |access-date=27 December 2026}}</ref>
 
 {| class="wikitable sortable" style="font-size:90%;"
