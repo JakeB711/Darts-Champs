@@ -13,10 +13,10 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans]]|[[Martin Schindler]]}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
-}}
+|nine_dart=[[Martin Schindler]]}}
 
 The '''2027 PDC World Darts Championship''' (known for sponsorship reasons as the '''2026/27 Paddy Power World Darts Championship''')<ref>{{cite web |last=Simpson |first=Will |date=7 August 2026 |title=2026/27 Paddy Power World Darts Championship ticket prices confirmed |url=https://www.pdc.tv/news/2026/august/07/2026-27-paddy-power-world-darts-championship-ticket-prices-confirmed/ |website=Professional Darts Corporation |access-date=9 August 2026}}</ref> is an ongoing professional [[darts]] tournament that is taking place from 11 December 2026 to 3 January 2027 at [[Alexandra Palace]] in London, England. The 34th [[PDC World Darts Championship|World Darts Championship]] organised by the [[Professional Darts Corporation]] (PDC), it is the 20th to be staged at Alexandra Palace, where it is being held in the venue's Great Hall for the first time ever. The tournament's total prize fund is £5,000,000, of which the winner will receive £1,000,000.
 
@@ -2543,7 +2543,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="050" | 33
 | data-sort-value="095" | International Qualifier
 |-
-| data-sort-value="Hood, Justin" | {{flagicon|ENG}} [[Justin Hood]]
+| data-sort-value="Hood, Justin" | {{flagicon|ENG}} [[Justin Hood (darts player)|Justin Hood]]
 | style="text-align:center;" data-sort-value="051" | 33
 | data-sort-value="039" | Main Order of Merit #39
 |-
@@ -2583,11 +2583,11 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="060" | 36
 | data-sort-value="024" | Main Order of Merit #24
 |-
-| data-sort-value="Smith, Michael" | {{flagicon|ENG}} [[Michael Smith]]
+| data-sort-value="Smith, Michael" | {{flagicon|ENG}} [[Michael Smith (darts player)|Michael Smith]]
 | style="text-align:center;" data-sort-value="061" | 36
 | data-sort-value="037" | Main Order of Merit #37
 |-
-| data-sort-value="Evans, Ricky" | {{flagicon|ENG}} [[Ricky Evans]]
+| data-sort-value="Evans, Ricky" | {{flagicon|ENG}} [[Ricky Evans (darts player)|Ricky Evans]]
 | style="text-align:center;" data-sort-value="062" | 36
 | data-sort-value="092" | International Qualifier
 |-
@@ -2595,11 +2595,11 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="063" | 36
 | data-sort-value="016" | Main Order of Merit #16
 |-
-| data-sort-value="Williams, Scott" | {{flagicon|ENG}} [[Scott Williams]]
+| data-sort-value="Williams, Scott" | {{flagicon|ENG}} [[Scott Williams (darts player)|Scott Williams]]
 | style="text-align:center;" data-sort-value="064" | 36
 | data-sort-value="066" | Pro Tour Order of Merit #26
 |-
-| data-sort-value="Cullen, Joe" | {{flagicon|ENG}} [[Joe Cullen]]
+| data-sort-value="Cullen, Joe" | {{flagicon|ENG}} [[Joe Cullen (darts player)|Joe Cullen]]
 | style="text-align:center;" data-sort-value="065" | 37
 | data-sort-value="032" | Main Order of Merit #32
 |-
@@ -2615,7 +2615,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="068" | 37
 | data-sort-value="006" | Main Order of Merit #6
 |-
-| data-sort-value="Smith, Ross" | {{flagicon|ENG}} [[Ross Smith]]
+| data-sort-value="Smith, Ross" | {{flagicon|ENG}} [[Ross Smith (darts player)|Ross Smith]]
 | style="text-align:center;" data-sort-value="069" | 37
 | data-sort-value="007" | Main Order of Merit #7
 |-
@@ -2643,7 +2643,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="075" | 38
 | data-sort-value="020" | Main Order of Merit #20
 |-
-| data-sort-value="Searle, Ryan" | {{flagicon|ENG}} [[Ryan Searle]]
+| data-sort-value="Searle, Ryan" | {{flagicon|ENG}} [[Ryan Searle (darts player)|Ryan Searle]]
 | style="text-align:center;" data-sort-value="076" | 39
 | data-sort-value="014" | Main Order of Merit #14
 |-
@@ -2667,7 +2667,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="081" | 39
 | data-sort-value="070" | Pro Tour Order of Merit #30
 |-
-| data-sort-value="O'Connor, William" | {{flagicon|IRL}} [[William O'Connor]]
+| data-sort-value="O'Connor, William" | {{flagicon|IRL}} [[William O'Connor (darts player)|William O'Connor]]
 | style="text-align:center;" data-sort-value="082" | 40
 | data-sort-value="029" | Main Order of Merit #29
 |-
@@ -2703,7 +2703,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="090" | 41
 | data-sort-value="003" | Main Order of Merit #3
 |-
-| data-sort-value="Owen, Rob" | {{flagicon|WAL}} [[Rob Owen]]
+| data-sort-value="Owen, Rob" | {{flagicon|WAL}} [[Robert Owen (darts player)|Rob Owen]]
 | style="text-align:center;" data-sort-value="091" | 42
 | data-sort-value="054" | Pro Tour Order of Merit #14
 |-
@@ -2755,7 +2755,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="103" | 46
 | data-sort-value="033" | Main Order of Merit #33
 |-
-| data-sort-value="Smith, Raymond" | {{flagicon|AUS}} [[Raymond Smith]]
+| data-sort-value="Smith, Raymond" | {{flagicon|AUS}} [[Raymond Smith (darts player)|Raymond Smith]]
 | style="text-align:center;" data-sort-value="104" | 47
 | data-sort-value="123" | International Qualifier
 |-
@@ -2831,7 +2831,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="122" | 56
 | data-sort-value="072" | Pro Tour Order of Merit #32
 |-
-| data-sort-value="Wright, Peter" | {{flagicon|SCO}} [[Peter Wright]]
+| data-sort-value="Wright, Peter" | {{flagicon|SCO}} [[Peter Wright (darts player)|Peter Wright]]
 | style="text-align:center;" data-sort-value="123" | 56
 | data-sort-value="036" | Main Order of Merit #36
 |-
@@ -2843,7 +2843,7 @@ The following table lists all 128 players in the field as of opening day. <ref n
 | style="text-align:center;" data-sort-value="125" | 58
 | data-sort-value="087" | International Qualifier
 |-
-| data-sort-value="Long, Jim" | {{flagicon|CAN}} [[Jim Long]]
+| data-sort-value="Long, Jim" | {{flagicon|CAN}} [[Jim Long (darts player)|Jim Long]]
 | style="text-align:center;" data-sort-value="126" | 58
 | data-sort-value="075" | Pro Tour Order of Merit #35
 |-
