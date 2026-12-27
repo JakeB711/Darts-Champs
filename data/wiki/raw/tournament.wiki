@@ -2189,7 +2189,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |}
 
-==Representation==
+==National Representation==
 This table shows the number of players by country in the tournament. A total of 32 nationalities are to be represented.<ref name="PDCField"/>
 
 {| class="wikitable sortable" style="text-align:center;"
@@ -2269,6 +2269,54 @@ This table shows the number of players by country in the tournament. A total of 
 |- class="sortbottom"
 ! Total
 ! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
+|}
+
+== Age representation ==
+This table shows the number of players by age group in the tournament (as of December 26, 2026).
+
+{| class="wikitable sortable" style="text-align:center;"
+|-
+! scope="col" | Age range
+! scope="col" | Round 1
+! scope="col" | Round 2
+! scope="col" | Round 3
+! scope="col" | Round 4
+! scope="col" | Quarter-final
+! scope="col" | Semi-final
+! scope="col" | Final
+|-
+! scope="row" | 16–20
+| 5 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 21–25
+| 17 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 26–30
+| 15 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 31–35
+| 19 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 36–40
+| 29 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 41–45
+| 14 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 46–50
+| 11 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 51–55
+| 5 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 56–60
+| 12 || 0 || 0 || 0 || 0 || 0 || 0
+|-
+! scope="row" | 61+
+| 1 || 0 || 0 || 0 || 0 || 0 || 0
+|- class="sortbottom"
+! scope="row" | Total
+! 128 !! 0 !! 0 !! 0 !! 0 !! 0 !! 0
 |}
 
 == Notes ==
