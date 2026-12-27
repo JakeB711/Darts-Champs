@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27T15:16:37Z",
+ "fetched_at": "2026-12-27T15:27:50Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393544500,
+ "revid": 1393546107,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4579,7 +4579,7 @@
      "wiki": "Cor Dekker",
      "country": "NOR",
      "seed": null,
-     "avg": null,
+     "avg": 97.34,
      "bold": false
     },
     {
@@ -4587,13 +4587,13 @@
      "wiki": "Kevin Doets",
      "country": "NED",
      "seed": 17,
-     "avg": null,
+     "avg": 96.56,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    1
    ],
    "sets": [
     [
@@ -4611,6 +4611,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-27",
@@ -5082,7 +5086,14 @@
    "index": 0,
    "p": [
     null,
-    null
+    {
+     "name": "Cor Dekker",
+     "wiki": "Cor Dekker",
+     "country": "NOR",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
