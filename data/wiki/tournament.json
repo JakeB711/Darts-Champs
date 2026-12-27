@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27T13:27:17Z",
+ "fetched_at": "2026-12-27T13:38:08Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393534551,
+ "revid": 1393535548,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4727,6 +4727,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-27",

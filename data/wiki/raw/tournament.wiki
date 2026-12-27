@@ -954,7 +954,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} ||  ||  ||  ||  || 
+| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|0}} ||  ||  ||  || 
 |-
 | '''98''' || {{PDCFlag|Cor Dekker|avg=}} ||  || {{PDCFlag|Kevin Doets|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -2320,269 +2320,525 @@ This table shows the number of players by age group in the tournament (as of Dec
 |}
 
 == Player ages ==
-The following collapsible table lists all 128 players in the 2027 PDC World Darts Championship field as of opening day (11 December 2026), ordered side by side from youngest to oldest and by ranking/qualification position.<ref name="mastercaller" /><ref name="cswdarts" />
+The following table lists all 128 players in the 2027 PDC World Darts Championship field as of opening day (11 December 2026), with each player's country flag preceding their name. Click any column header to sort by player name, exact age (youngest to oldest), or ranking/qualification position.<ref name="mastercaller">{{cite web |title=Mastercaller: All results and interesting statistics from the BDO, PDC |url=https://mastercaller.com/ |website=Mastercaller |access-date=27 December 2026}}</ref><ref name="cswdarts">{{cite web |title=Youngest and Oldest Darts Players in the PDC Top 40 |url=https://cswdarts.co.uk/darts-players-ages |website=CSW Darts |access-date=27 December 2026}}</ref><ref name="dartsuk">{{cite web |title=Youngest & Oldest Darts World Champions: Ages Ranked |url=https://dartsuk.co.uk/records/youngest-and-oldest-world-champions/ |website=Darts UK |access-date=27 December 2026}}</ref>
 
-{| class="wikitable mw-collapsible mw-collapsed" style="width:100%; font-size:90%;"
+{| class="wikitable sortable" style="width:100%; font-size:90%;"
 |+ All 128 players by age and ranking position (as of 11 December 2026)
-! scope="col" style="width:4%;" | #
-! scope="col" style="width:48%;" | Sorted by age (youngest to oldest)
-! scope="col" style="width:48%;" | Sorted by ranking position
-|-
-| 1 || Kaya Baysal (TUR) – 16 || OOM #1: Luke Littler (ENG) – 19
-|-
-| 2 || Archie Self (ENG) – 17 || OOM #2: Gian van Veen (NED) – 24
-|-
-| 3 || Luke Littler (ENG) – 19 || OOM #3: Gerwyn Price (WAL) – 41
-|-
-| 4 || Jack Drayton (ENG) – 20 || OOM #4: Luke Humphries (ENG) – 31
-|-
-| 5 || Henry Coates (ENG) – 20 || OOM #5: Jonny Clayton (WAL) – 52
-|-
-| 6 || András Borbély (HUN) – 21 || OOM #6: Michael van Gerwen (NED) – 37
-|-
-| 7 || Charlie Manby (ENG) – 21 || OOM #7: Ross Smith (ENG) – 37
-|-
-| 8 || David Fidler (CZE) – 22 || OOM #8: James Wade (ENG) – 43
-|-
-| 9 || Beau Greaves (ENG) – 22 || OOM #9: Nathan Aspinall (ENG) – 35
-|-
-| 10 || Sebastian Białecki (POL) – 23 || OOM #10: Stephen Bunting (ENG) – 41
-|-
-| 11 || Cam Crabtree (ENG) – 23 || OOM #11: Wessel Nijman (NED) – 26
-|-
-| 12 || Brayden Hall (CAN) – 23 || OOM #12: Martin Schindler (GER) – 30
-|-
-| 13 || Jamai van den Herik (NED) – 23 || OOM #13: Josh Rock (NIR) – 25
-|-
-| 14 || Owen Bates (ENG) – 23 || OOM #14: Ryan Searle (ENG) – 39
-|-
-| 15 || Jurjen van der Velde (NED) – 24 || OOM #15: Danny Noppert (NED) – 35
-|-
-| 16 || Leon Weber (GER) – 24 || OOM #16: Chris Dobey (ENG) – 36
-|-
-| 17 || Keane Barry (IRL) – 24 || OOM #17: Kevin Doets (NED) – 28
-|-
-| 18 || Gian van Veen (NED) – 24 || OOM #18: Gary Anderson (SCO) – 55
-|-
-| 19 || Adam Gawlas (CZE) – 24 || OOM #19: Luke Woodhouse (ENG) – 38
-|-
-| 20 || Stef Kosters (NED) – 25 || OOM #20: Jermaine Wattimena (NED) – 38
-|-
-| 21 || Josh Rock (NIR) – 25 || OOM #21: Krzysztof Ratajski (POL) – 49
-|-
-| 22 || Lok Yin Lee (HKG) – 25 || OOM #22: Damon Heta (AUS) – 39
-|-
-| 23 || Paul Krohne (GER) – 25 || OOM #23: Dirk van Duijvenbode (NED) – 34
-|-
-| 24 || Rusty-Jake Rodriguez (AUT) – 25 || OOM #24: Rob Cross (ENG) – 36
-|-
-| 25 || Dawid Herberg (POL) – 26 || OOM #25: Cameron Menzies (SCO) – 37
-|-
-| 26 || Niko Springer (GER) – 26 || OOM #26: Niels Zonneveld (NED) – 28
-|-
-| 27 || Wessel Nijman (NED) – 26 || OOM #27: Ryan Joyce (ENG) – 41
-|-
-| 28 || Anton Östlund (SWE) – 26 || OOM #28: Andrew Gilding (ENG) – 56
-|-
-| 29 || Bradley Brooks (ENG) – 26 || OOM #29: William O'Connor (IRL) – 40
-|-
-| 30 || Man Lok Leung (HKG) – 27 || OOM #30: Niko Springer (GER) – 26
-|-
-| 31 || Niels Zonneveld (NED) – 28 || OOM #31: Daryl Gurney (NIR) – 40
-|-
-| 32 || Callan Rydz (ENG) – 28 || OOM #32: Joe Cullen (ENG) – 37
-|-
-| 33 || Kevin Doets (NED) – 28 || OOM #33: Dave Chisnall (ENG) – 46
-|-
-| 34 || Motomu Sakai (JPN) – 29 || OOM #34: Ricardo Pietreczko (GER) – 32
-|-
-| 35 || Max Hopp (GER) – 30 || OOM #35: Mike De Decker (BEL) – 30
-|-
-| 36 || Martin Schindler (GER) – 30 || OOM #36: Peter Wright (SCO) – 56
-|-
-| 37 || Connor Scutt (ENG) – 30 || OOM #37: Michael Smith (ENG) – 36
-|-
-| 38 || Jeffrey de Zwaan (NED) – 30 || OOM #38: Karel Sedláček (CZE) – 47
-|-
-| 39 || Mike De Decker (BEL) – 30 || OOM #39: Justin Hood (ENG) – 33
-|-
-| 40 || David Munyua (KEN) – 31 || OOM #40: Jeffrey de Graaf (SWE) – 36
-|-
-| 41 || Luke Humphries (ENG) – 31 || PT #1: Cristo Reyes (ESP) – 39
-|-
-| 42 || Greg Ritchie (SCO) – 31 || PT #2: Sebastian Białecki (POL) – 23
-|-
-| 43 || Paolo Nebrida (PHL) – 31 || PT #3: Kim Huybrechts (BEL) – 41
-|-
-| 44 || Ricardo Pietreczko (GER) – 32 || PT #4: Beau Greaves (ENG) – 22
-|-
-| 45 || Lukas Wenig (GER) – 32 || PT #5: Maik Kuivenhoven (NED) – 38
-|-
-| 46 || Fallon Sherrock (ENG) – 32 || PT #6: Charlie Manby (ENG) – 21
-|-
-| 47 || Alexander Merkx (NED) – 32 || PT #7: Richard Veenstra (NED) – 45
-|-
-| 48 || Jimmy van Schie (NED) – 33 || PT #8: Tom Bissell (ENG) – 39
-|-
-| 49 || Kam Weng Cheng (MAC) – 33 || PT #9: Mickey Mansell (IRL) – 53
-|-
-| 50 || Gemma Hayter (ENG) – 33 || PT #10: Brendan Dolan (IRL) – 53
-|-
-| 51 || Justin Hood (ENG) – 33 || PT #11: Tom Sykes (ENG) – 34
-|-
-| 52 || Joe Hunt (ENG) – 34 || PT #12: Mensur Suljović (AUT) – 54
-|-
-| 53 || Tom Sykes (ENG) – 34 || PT #13: Tommy Morris (ENG) – 34
-|-
-| 54 || Tommy Morris (ENG) – 34 || PT #14: Rob Owen (WAL) – 42
-|-
-| 55 || Brody Klinge (AUS) – 34 || PT #15: Gabriel Clemens (GER) – 43
-|-
-| 56 || Dirk van Duijvenbode (NED) – 34 || PT #16: Max Hopp (GER) – 30
-|-
-| 57 || Nathan Aspinall (ENG) – 35 || PT #17: Keane Barry (IRL) – 24
-|-
-| 58 || Danny Noppert (NED) – 35 || PT #18: Bradley Brooks (ENG) – 26
-|-
-| 59 || Jeffrey de Graaf (SWE) – 36 || PT #19: Callan Rydz (ENG) – 28
-|-
-| 60 || Rob Cross (ENG) – 36 || PT #20: James Hurrell (ENG) – 42
-|-
-| 61 || Michael Smith (ENG) – 36 || PT #21: Connor Scutt (ENG) – 30
-|-
-| 62 || Ricky Evans (ENG) – 36 || PT #22: Joe Hunt (ENG) – 34
-|-
-| 63 || Chris Dobey (ENG) – 36 || PT #23: Madars Razma (LVA) – 38
-|-
-| 64 || Scott Williams (ENG) – 36 || PT #24: Alan Soutar (SCO) – 48
-|-
-| 65 || Joe Cullen (ENG) – 37 || PT #25: Darius Labanauskas (LTU) – 50
-|-
-| 66 || Cameron Menzies (SCO) – 37 || PT #26: Scott Williams (ENG) – 36
-|-
-| 67 || Carl Wilson (ENG) – 37 || PT #27: Ritchie Edhouse (ENG) – 43
-|-
-| 68 || Michael van Gerwen (NED) – 37 || PT #28: Christian Kist (NED) – 40
-|-
-| 69 || Ross Smith (ENG) – 37 || PT #29: Mario Vandenbogaerde (BEL) – 53
-|-
-| 70 || Ben Robb (NZL) – 38 || PT #30: Darryl Pilgrim (ENG) – 39
-|-
-| 71 || Luke Woodhouse (ENG) – 38 || PT #31: Jimmy van Schie (NED) – 33
-|-
-| 72 || Madars Razma (LVA) – 38 || PT #32: Ian White (ENG) – 56
-|-
-| 73 || Maik Kuivenhoven (NED) – 38 || PT #33: Raymond van Barneveld (NED) – 59
-|-
-| 74 || Ryuta Arihara (JPN) – 38 || PT #34: Lukas Wenig (GER) – 32
-|-
-| 75 || Jermaine Wattimena (NED) – 38 || PT #35: Jim Long (CAN) – 58
-|-
-| 76 || Ryan Searle (ENG) – 39 || PT #36: Adam Gawlas (CZE) – 24
-|-
-| 77 || Cor Dekker (NOR) – 39 || PT #37: Alexander Merkx (NED) – 32
-|-
-| 78 || Damon Heta (AUS) – 39 || PT #38: Owen Bates (ENG) – 23
-|-
-| 79 || Cristo Reyes (ESP) – 39 || PT #39: Jurjen van der Velde (NED) – 24
-|-
-| 80 || Tom Bissell (ENG) – 39 || PT #40: Henry Coates (ENG) – 20
-|-
-| 81 || Darryl Pilgrim (ENG) – 39 || INT: Ryuta Arihara (JPN) – 38
-|-
-| 82 || William O'Connor (IRL) – 40 || INT: Lisa Ashton (ENG) – 56
-|-
-| 83 || Christian Kist (NED) – 40 || INT: Kaya Baysal (TUR) – 16
-|-
-| 84 || Daryl Gurney (NIR) – 40 || INT: András Borbély (HUN) – 21
-|-
-| 85 || Nitin Kumar (IND) – 41 || INT: David Cameron (CAN) – 57
-|-
-| 86 || Kim Huybrechts (BEL) – 41 || INT: Kam Weng Cheng (MAC) – 33
-|-
-| 87 || Ryan Joyce (ENG) – 41 || INT: Derek Coulson (WAL) – 58
-|-
-| 88 || Adam Sevada (USA) – 41 || INT: Cam Crabtree (ENG) – 23
-|-
-| 89 || Stephen Bunting (ENG) – 41 || INT: Mal Cuming (AUS) – 50
-|-
-| 90 || Gerwyn Price (WAL) – 41 || INT: Cor Dekker (NOR) – 39
-|-
-| 91 || Rob Owen (WAL) – 42 || INT: Jack Drayton (ENG) – 20
-|-
-| 92 || James Hurrell (ENG) – 42 || INT: Ricky Evans (ENG) – 36
-|-
-| 93 || Gabriel Clemens (GER) – 43 || INT: David Fidler (CZE) – 22
-|-
-| 94 || Ritchie Edhouse (ENG) – 43 || INT: Brayden Hall (CAN) – 23
-|-
-| 95 || James Wade (ENG) – 43 || INT: Gemma Hayter (ENG) – 33
-|-
-| 96 || José Marquês (POR) – 43 || INT: Dawid Herberg (POL) – 26
-|-
-| 97 || Lihao Wen (CHN) – 43 || INT: Jamai van den Herik (NED) – 23
-|-
-| 98 || Jesús Sálate (ARG) – 43 || INT: Brody Klinge (AUS) – 34
-|-
-| 99 || Christian Perez (PHI) – 44 || INT: Daniel Klose (GER) – 47
-|-
-| 100 || Richard Veenstra (NED) – 45 || INT: Stef Kosters (NED) – 25
-|-
-| 101 || Daniel Larsson (SWE) – 45 || INT: Paul Krohne (GER) – 25
-|-
-| 102 || Fred Krueger (USA) – 46 || INT: Fred Krueger (USA) – 46
-|-
-| 103 || Dave Chisnall (ENG) – 46 || INT: Nitin Kumar (IND) – 41
-|-
-| 104 || Raymond Smith (AUS) – 47 || INT: Daniel Larsson (SWE) – 45
-|-
-| 105 || Daniel Klose (GER) – 47 || INT: Lok Yin Lee (HKG) – 25
-|-
-| 106 || Karel Sedláček (CZE) – 47 || INT: Man Lok Leung (HKG) – 27
-|-
-| 107 || Rudie van Staden (RSA) – 48 || INT: José Marquês (POR) – 43
-|-
-| 108 || Alan Soutar (SCO) – 48 || INT: Gary Mawson (USA) – 63
-|-
-| 109 || Haruki Muramatsu (JPN) – 49 || INT: David Munyua (KEN) – 31
-|-
-| 110 || Krzysztof Ratajski (POL) – 49 || INT: Haruki Muramatsu (JPN) – 49
-|-
-| 111 || Darius Labanauskas (LTU) – 50 || INT: Paolo Nebrida (PHL) – 31
-|-
-| 112 || Mal Cuming (AUS) – 50 || INT: Anton Östlund (SWE) – 26
-|-
-| 113 || Jonny Clayton (WAL) – 52 || INT: Christian Perez (PHI) – 44
-|-
-| 114 || Vicky Pruim (SWE) – 52 || INT: Vicky Pruim (SWE) – 52
-|-
-| 115 || Mickey Mansell (IRL) – 53 || INT: Greg Ritchie (SCO) – 31
-|-
-| 116 || Brendan Dolan (IRL) – 53 || INT: Ben Robb (NZL) – 38
-|-
-| 117 || Mario Vandenbogaerde (BEL) – 53 || INT: Rusty-Jake Rodriguez (AUT) – 25
-|-
-| 118 || Mensur Suljović (AUT) – 54 || INT: Motomu Sakai (JPN) – 29
-|-
-| 119 || Gary Anderson (SCO) – 55 || INT: Jesús Sálate (ARG) – 43
-|-
-| 120 || Andrew Gilding (ENG) – 56 || INT: Archie Self (ENG) – 17
-|-
-| 121 || Lisa Ashton (ENG) – 56 || INT: Adam Sevada (USA) – 41
-|-
-| 122 || Ian White (ENG) – 56 || INT: Fallon Sherrock (ENG) – 32
-|-
-| 123 || Peter Wright (SCO) – 56 || INT: Raymond Smith (AUS) – 47
-|-
-| 124 || David Cameron (CAN) – 57 || INT: Rudie van Staden (RSA) – 48
-|-
-| 125 || Derek Coulson (WAL) – 58 || INT: Leon Weber (GER) – 24
-|-
-| 126 || Jim Long (CAN) – 58 || INT: Lihao Wen (CHN) – 43
-|-
-| 127 || Raymond van Barneveld (NED) – 59 || INT: Carl Wilson (ENG) – 37
-|-
-| 128 || Gary Mawson (USA) – 63 || INT: Jeffrey de Zwaan (NED) – 30
+! scope="col" | Player
+! scope="col" style="text-align:center;" | Age
+! scope="col" | Ranking / qualification
+|-
+| data-sort-value="Baysal, Kaya" | {{flagicon|TUR}} [[Kaya Baysal]]
+| style="text-align:center;" data-sort-value="001" | 16
+| data-sort-value="083" | INT
+|-
+| data-sort-value="Self, Archie" | {{flagicon|ENG}} [[Archie Self]]
+| style="text-align:center;" data-sort-value="002" | 17
+| data-sort-value="120" | INT
+|-
+| data-sort-value="Littler, Luke" | {{flagicon|ENG}} [[Luke Littler]]
+| style="text-align:center;" data-sort-value="003" | 19
+| data-sort-value="001" | OOM #1
+|-
+| data-sort-value="Drayton, Jack" | {{flagicon|ENG}} [[Jack Drayton]]
+| style="text-align:center;" data-sort-value="004" | 20
+| data-sort-value="091" | INT
+|-
+| data-sort-value="Coates, Henry" | {{flagicon|ENG}} [[Henry Coates]]
+| style="text-align:center;" data-sort-value="005" | 20
+| data-sort-value="080" | PT #40
+|-
+| data-sort-value="Borbély, András" | {{flagicon|HUN}} [[András Borbély]]
+| style="text-align:center;" data-sort-value="006" | 21
+| data-sort-value="084" | INT
+|-
+| data-sort-value="Manby, Charlie" | {{flagicon|ENG}} [[Charlie Manby]]
+| style="text-align:center;" data-sort-value="007" | 21
+| data-sort-value="046" | PT #6
+|-
+| data-sort-value="Fidler, David" | {{flagicon|CZE}} [[David Fidler]]
+| style="text-align:center;" data-sort-value="008" | 22
+| data-sort-value="093" | INT
+|-
+| data-sort-value="Greaves, Beau" | {{flagicon|ENG}} [[Beau Greaves]]
+| style="text-align:center;" data-sort-value="009" | 22
+| data-sort-value="044" | PT #4
+|-
+| data-sort-value="Białecki, Sebastian" | {{flagicon|POL}} [[Sebastian Białecki]]
+| style="text-align:center;" data-sort-value="010" | 23
+| data-sort-value="042" | PT #2
+|-
+| data-sort-value="Crabtree, Cam" | {{flagicon|ENG}} [[Cam Crabtree]]
+| style="text-align:center;" data-sort-value="011" | 23
+| data-sort-value="088" | INT
+|-
+| data-sort-value="Hall, Brayden" | {{flagicon|CAN}} [[Brayden Hall]]
+| style="text-align:center;" data-sort-value="012" | 23
+| data-sort-value="094" | INT
+|-
+| data-sort-value="van den Herik, Jamai" | {{flagicon|NED}} [[Jamai van den Herik]]
+| style="text-align:center;" data-sort-value="013" | 23
+| data-sort-value="097" | INT
+|-
+| data-sort-value="Bates, Owen" | {{flagicon|ENG}} [[Owen Bates]]
+| style="text-align:center;" data-sort-value="014" | 23
+| data-sort-value="078" | PT #38
+|-
+| data-sort-value="van der Velde, Jurjen" | {{flagicon|NED}} [[Jurjen van der Velde]]
+| style="text-align:center;" data-sort-value="015" | 24
+| data-sort-value="079" | PT #39
+|-
+| data-sort-value="Weber, Leon" | {{flagicon|GER}} [[Leon Weber]]
+| style="text-align:center;" data-sort-value="016" | 24
+| data-sort-value="125" | INT
+|-
+| data-sort-value="Barry, Keane" | {{flagicon|IRL}} [[Keane Barry]]
+| style="text-align:center;" data-sort-value="017" | 24
+| data-sort-value="057" | PT #17
+|-
+| data-sort-value="van Veen, Gian" | {{flagicon|NED}} [[Gian van Veen]]
+| style="text-align:center;" data-sort-value="018" | 24
+| data-sort-value="002" | OOM #2
+|-
+| data-sort-value="Gawlas, Adam" | {{flagicon|CZE}} [[Adam Gawlas]]
+| style="text-align:center;" data-sort-value="019" | 24
+| data-sort-value="076" | PT #36
+|-
+| data-sort-value="Kosters, Stef" | {{flagicon|NED}} [[Stef Kosters]]
+| style="text-align:center;" data-sort-value="020" | 25
+| data-sort-value="100" | INT
+|-
+| data-sort-value="Rock, Josh" | {{flagicon|NIR}} [[Josh Rock]]
+| style="text-align:center;" data-sort-value="021" | 25
+| data-sort-value="013" | OOM #13
+|-
+| data-sort-value="Lee, Lok Yin" | {{flagicon|HKG}} [[Lok Yin Lee]]
+| style="text-align:center;" data-sort-value="022" | 25
+| data-sort-value="105" | INT
+|-
+| data-sort-value="Krohne, Paul" | {{flagicon|GER}} [[Paul Krohne]]
+| style="text-align:center;" data-sort-value="023" | 25
+| data-sort-value="101" | INT
+|-
+| data-sort-value="Rodriguez, Rusty-Jake" | {{flagicon|AUT}} [[Rusty-Jake Rodriguez]]
+| style="text-align:center;" data-sort-value="024" | 25
+| data-sort-value="117" | INT
+|-
+| data-sort-value="Herberg, Dawid" | {{flagicon|POL}} [[Dawid Herberg]]
+| style="text-align:center;" data-sort-value="025" | 26
+| data-sort-value="096" | INT
+|-
+| data-sort-value="Springer, Niko" | {{flagicon|GER}} [[Niko Springer]]
+| style="text-align:center;" data-sort-value="026" | 26
+| data-sort-value="030" | OOM #30
+|-
+| data-sort-value="Nijman, Wessel" | {{flagicon|NED}} [[Wessel Nijman]]
+| style="text-align:center;" data-sort-value="027" | 26
+| data-sort-value="011" | OOM #11
+|-
+| data-sort-value="Östlund, Anton" | {{flagicon|SWE}} [[Anton Östlund]]
+| style="text-align:center;" data-sort-value="028" | 26
+| data-sort-value="112" | INT
+|-
+| data-sort-value="Brooks, Bradley" | {{flagicon|ENG}} [[Bradley Brooks]]
+| style="text-align:center;" data-sort-value="029" | 26
+| data-sort-value="058" | PT #18
+|-
+| data-sort-value="Leung, Man Lok" | {{flagicon|HKG}} [[Man Lok Leung]]
+| style="text-align:center;" data-sort-value="030" | 27
+| data-sort-value="106" | INT
+|-
+| data-sort-value="Zonneveld, Niels" | {{flagicon|NED}} [[Niels Zonneveld]]
+| style="text-align:center;" data-sort-value="031" | 28
+| data-sort-value="026" | OOM #26
+|-
+| data-sort-value="Rydz, Callan" | {{flagicon|ENG}} [[Callan Rydz]]
+| style="text-align:center;" data-sort-value="032" | 28
+| data-sort-value="059" | PT #19
+|-
+| data-sort-value="Doets, Kevin" | {{flagicon|NED}} [[Kevin Doets]]
+| style="text-align:center;" data-sort-value="033" | 28
+| data-sort-value="017" | OOM #17
+|-
+| data-sort-value="Sakai, Motomu" | {{flagicon|JPN}} [[Motomu Sakai]]
+| style="text-align:center;" data-sort-value="034" | 29
+| data-sort-value="118" | INT
+|-
+| data-sort-value="Hopp, Max" | {{flagicon|GER}} [[Max Hopp]]
+| style="text-align:center;" data-sort-value="035" | 30
+| data-sort-value="056" | PT #16
+|-
+| data-sort-value="Schindler, Martin" | {{flagicon|GER}} [[Martin Schindler]]
+| style="text-align:center;" data-sort-value="036" | 30
+| data-sort-value="012" | OOM #12
+|-
+| data-sort-value="Scutt, Connor" | {{flagicon|ENG}} [[Connor Scutt]]
+| style="text-align:center;" data-sort-value="037" | 30
+| data-sort-value="061" | PT #21
+|-
+| data-sort-value="de Zwaan, Jeffrey" | {{flagicon|NED}} [[Jeffrey de Zwaan]]
+| style="text-align:center;" data-sort-value="038" | 30
+| data-sort-value="128" | INT
+|-
+| data-sort-value="De Decker, Mike" | {{flagicon|BEL}} [[Mike De Decker]]
+| style="text-align:center;" data-sort-value="039" | 30
+| data-sort-value="035" | OOM #35
+|-
+| data-sort-value="Munyua, David" | {{flagicon|KEN}} [[David Munyua]]
+| style="text-align:center;" data-sort-value="040" | 31
+| data-sort-value="109" | INT
+|-
+| data-sort-value="Humphries, Luke" | {{flagicon|ENG}} [[Luke Humphries]]
+| style="text-align:center;" data-sort-value="041" | 31
+| data-sort-value="004" | OOM #4
+|-
+| data-sort-value="Ritchie, Greg" | {{flagicon|SCO}} [[Greg Ritchie]]
+| style="text-align:center;" data-sort-value="042" | 31
+| data-sort-value="115" | INT
+|-
+| data-sort-value="Nebrida, Paolo" | {{flagicon|PHI}} [[Paolo Nebrida]]
+| style="text-align:center;" data-sort-value="043" | 31
+| data-sort-value="111" | INT
+|-
+| data-sort-value="Pietreczko, Ricardo" | {{flagicon|GER}} [[Ricardo Pietreczko]]
+| style="text-align:center;" data-sort-value="044" | 32
+| data-sort-value="034" | OOM #34
+|-
+| data-sort-value="Wenig, Lukas" | {{flagicon|GER}} [[Lukas Wenig]]
+| style="text-align:center;" data-sort-value="045" | 32
+| data-sort-value="074" | PT #34
+|-
+| data-sort-value="Sherrock, Fallon" | {{flagicon|ENG}} [[Fallon Sherrock]]
+| style="text-align:center;" data-sort-value="046" | 32
+| data-sort-value="122" | INT
+|-
+| data-sort-value="Merkx, Alexander" | {{flagicon|NED}} [[Alexander Merkx]]
+| style="text-align:center;" data-sort-value="047" | 32
+| data-sort-value="077" | PT #37
+|-
+| data-sort-value="van Schie, Jimmy" | {{flagicon|NED}} [[Jimmy van Schie]]
+| style="text-align:center;" data-sort-value="048" | 33
+| data-sort-value="071" | PT #31
+|-
+| data-sort-value="Cheng, Kam Weng" | {{flagicon|MAC}} [[Kam Weng Cheng]]
+| style="text-align:center;" data-sort-value="049" | 33
+| data-sort-value="086" | INT
+|-
+| data-sort-value="Hayter, Gemma" | {{flagicon|ENG}} [[Gemma Hayter]]
+| style="text-align:center;" data-sort-value="050" | 33
+| data-sort-value="095" | INT
+|-
+| data-sort-value="Hood, Justin" | {{flagicon|ENG}} [[Justin Hood]]
+| style="text-align:center;" data-sort-value="051" | 33
+| data-sort-value="039" | OOM #39
+|-
+| data-sort-value="Hunt, Joe" | {{flagicon|ENG}} [[Joe Hunt]]
+| style="text-align:center;" data-sort-value="052" | 34
+| data-sort-value="062" | PT #22
+|-
+| data-sort-value="Sykes, Tom" | {{flagicon|ENG}} [[Tom Sykes]]
+| style="text-align:center;" data-sort-value="053" | 34
+| data-sort-value="051" | PT #11
+|-
+| data-sort-value="Morris, Tommy" | {{flagicon|ENG}} [[Tommy Morris]]
+| style="text-align:center;" data-sort-value="054" | 34
+| data-sort-value="053" | PT #13
+|-
+| data-sort-value="Klinge, Brody" | {{flagicon|AUS}} [[Brody Klinge]]
+| style="text-align:center;" data-sort-value="055" | 34
+| data-sort-value="098" | INT
+|-
+| data-sort-value="van Duijvenbode, Dirk" | {{flagicon|NED}} [[Dirk van Duijvenbode]]
+| style="text-align:center;" data-sort-value="056" | 34
+| data-sort-value="023" | OOM #23
+|-
+| data-sort-value="Aspinall, Nathan" | {{flagicon|ENG}} [[Nathan Aspinall]]
+| style="text-align:center;" data-sort-value="057" | 35
+| data-sort-value="009" | OOM #9
+|-
+| data-sort-value="Noppert, Danny" | {{flagicon|NED}} [[Danny Noppert]]
+| style="text-align:center;" data-sort-value="058" | 35
+| data-sort-value="015" | OOM #15
+|-
+| data-sort-value="de Graaf, Jeffrey" | {{flagicon|SWE}} [[Jeffrey de Graaf]]
+| style="text-align:center;" data-sort-value="059" | 36
+| data-sort-value="040" | OOM #40
+|-
+| data-sort-value="Cross, Rob" | {{flagicon|ENG}} [[Rob Cross]]
+| style="text-align:center;" data-sort-value="060" | 36
+| data-sort-value="024" | OOM #24
+|-
+| data-sort-value="Smith, Michael" | {{flagicon|ENG}} [[Michael Smith]]
+| style="text-align:center;" data-sort-value="061" | 36
+| data-sort-value="037" | OOM #37
+|-
+| data-sort-value="Evans, Ricky" | {{flagicon|ENG}} [[Ricky Evans]]
+| style="text-align:center;" data-sort-value="062" | 36
+| data-sort-value="092" | INT
+|-
+| data-sort-value="Dobey, Chris" | {{flagicon|ENG}} [[Chris Dobey]]
+| style="text-align:center;" data-sort-value="063" | 36
+| data-sort-value="016" | OOM #16
+|-
+| data-sort-value="Williams, Scott" | {{flagicon|ENG}} [[Scott Williams]]
+| style="text-align:center;" data-sort-value="064" | 36
+| data-sort-value="066" | PT #26
+|-
+| data-sort-value="Cullen, Joe" | {{flagicon|ENG}} [[Joe Cullen]]
+| style="text-align:center;" data-sort-value="065" | 37
+| data-sort-value="032" | OOM #32
+|-
+| data-sort-value="Menzies, Cameron" | {{flagicon|SCO}} [[Cameron Menzies]]
+| style="text-align:center;" data-sort-value="066" | 37
+| data-sort-value="025" | OOM #25
+|-
+| data-sort-value="Wilson, Carl" | {{flagicon|ENG}} [[Carl Wilson]]
+| style="text-align:center;" data-sort-value="067" | 37
+| data-sort-value="127" | INT
+|-
+| data-sort-value="van Gerwen, Michael" | {{flagicon|NED}} [[Michael van Gerwen]]
+| style="text-align:center;" data-sort-value="068" | 37
+| data-sort-value="006" | OOM #6
+|-
+| data-sort-value="Smith, Ross" | {{flagicon|ENG}} [[Ross Smith]]
+| style="text-align:center;" data-sort-value="069" | 37
+| data-sort-value="007" | OOM #7
+|-
+| data-sort-value="Robb, Ben" | {{flagicon|NZL}} [[Ben Robb]]
+| style="text-align:center;" data-sort-value="070" | 38
+| data-sort-value="116" | INT
+|-
+| data-sort-value="Woodhouse, Luke" | {{flagicon|ENG}} [[Luke Woodhouse]]
+| style="text-align:center;" data-sort-value="071" | 38
+| data-sort-value="019" | OOM #19
+|-
+| data-sort-value="Razma, Madars" | {{flagicon|LVA}} [[Madars Razma]]
+| style="text-align:center;" data-sort-value="072" | 38
+| data-sort-value="063" | PT #23
+|-
+| data-sort-value="Kuivenhoven, Maik" | {{flagicon|NED}} [[Maik Kuivenhoven]]
+| style="text-align:center;" data-sort-value="073" | 38
+| data-sort-value="045" | PT #5
+|-
+| data-sort-value="Arihara, Ryuta" | {{flagicon|JPN}} [[Ryuta Arihara]]
+| style="text-align:center;" data-sort-value="074" | 38
+| data-sort-value="081" | INT
+|-
+| data-sort-value="Wattimena, Jermaine" | {{flagicon|NED}} [[Jermaine Wattimena]]
+| style="text-align:center;" data-sort-value="075" | 38
+| data-sort-value="020" | OOM #20
+|-
+| data-sort-value="Searle, Ryan" | {{flagicon|ENG}} [[Ryan Searle]]
+| style="text-align:center;" data-sort-value="076" | 39
+| data-sort-value="014" | OOM #14
+|-
+| data-sort-value="Dekker, Cor" | {{flagicon|NOR}} [[Cor Dekker]]
+| style="text-align:center;" data-sort-value="077" | 39
+| data-sort-value="090" | INT
+|-
+| data-sort-value="Heta, Damon" | {{flagicon|AUS}} [[Damon Heta]]
+| style="text-align:center;" data-sort-value="078" | 39
+| data-sort-value="022" | OOM #22
+|-
+| data-sort-value="Reyes, Cristo" | {{flagicon|ESP}} [[Cristo Reyes]]
+| style="text-align:center;" data-sort-value="079" | 39
+| data-sort-value="041" | PT #1
+|-
+| data-sort-value="Bissell, Tom" | {{flagicon|ENG}} [[Tom Bissell]]
+| style="text-align:center;" data-sort-value="080" | 39
+| data-sort-value="048" | PT #8
+|-
+| data-sort-value="Pilgrim, Darryl" | {{flagicon|ENG}} [[Darryl Pilgrim]]
+| style="text-align:center;" data-sort-value="081" | 39
+| data-sort-value="070" | PT #30
+|-
+| data-sort-value="O'Connor, William" | {{flagicon|IRL}} [[William O'Connor]]
+| style="text-align:center;" data-sort-value="082" | 40
+| data-sort-value="029" | OOM #29
+|-
+| data-sort-value="Kist, Christian" | {{flagicon|NED}} [[Christian Kist]]
+| style="text-align:center;" data-sort-value="083" | 40
+| data-sort-value="068" | PT #28
+|-
+| data-sort-value="Gurney, Daryl" | {{flagicon|NIR}} [[Daryl Gurney]]
+| style="text-align:center;" data-sort-value="084" | 40
+| data-sort-value="031" | OOM #31
+|-
+| data-sort-value="Kumar, Nitin" | {{flagicon|IND}} [[Nitin Kumar]]
+| style="text-align:center;" data-sort-value="085" | 41
+| data-sort-value="103" | INT
+|-
+| data-sort-value="Huybrechts, Kim" | {{flagicon|BEL}} [[Kim Huybrechts]]
+| style="text-align:center;" data-sort-value="086" | 41
+| data-sort-value="043" | PT #3
+|-
+| data-sort-value="Joyce, Ryan" | {{flagicon|ENG}} [[Ryan Joyce]]
+| style="text-align:center;" data-sort-value="087" | 41
+| data-sort-value="027" | OOM #27
+|-
+| data-sort-value="Sevada, Adam" | {{flagicon|USA}} [[Adam Sevada]]
+| style="text-align:center;" data-sort-value="088" | 41
+| data-sort-value="121" | INT
+|-
+| data-sort-value="Bunting, Stephen" | {{flagicon|ENG}} [[Stephen Bunting]]
+| style="text-align:center;" data-sort-value="089" | 41
+| data-sort-value="010" | OOM #10
+|-
+| data-sort-value="Price, Gerwyn" | {{flagicon|WAL}} [[Gerwyn Price]]
+| style="text-align:center;" data-sort-value="090" | 41
+| data-sort-value="003" | OOM #3
+|-
+| data-sort-value="Owen, Rob" | {{flagicon|WAL}} [[Rob Owen]]
+| style="text-align:center;" data-sort-value="091" | 42
+| data-sort-value="054" | PT #14
+|-
+| data-sort-value="Hurrell, James" | {{flagicon|ENG}} [[James Hurrell]]
+| style="text-align:center;" data-sort-value="092" | 42
+| data-sort-value="060" | PT #20
+|-
+| data-sort-value="Clemens, Gabriel" | {{flagicon|GER}} [[Gabriel Clemens]]
+| style="text-align:center;" data-sort-value="093" | 43
+| data-sort-value="055" | PT #15
+|-
+| data-sort-value="Edhouse, Ritchie" | {{flagicon|ENG}} [[Ritchie Edhouse]]
+| style="text-align:center;" data-sort-value="094" | 43
+| data-sort-value="067" | PT #27
+|-
+| data-sort-value="Wade, James" | {{flagicon|ENG}} [[James Wade]]
+| style="text-align:center;" data-sort-value="095" | 43
+| data-sort-value="008" | OOM #8
+|-
+| data-sort-value="Marquês, José" | {{flagicon|POR}} [[José Marquês]]
+| style="text-align:center;" data-sort-value="096" | 43
+| data-sort-value="107" | INT
+|-
+| data-sort-value="Wen, Lihao" | {{flagicon|CHN}} [[Lihao Wen]]
+| style="text-align:center;" data-sort-value="097" | 43
+| data-sort-value="126" | INT
+|-
+| data-sort-value="Sálate, Jesús" | {{flagicon|ARG}} [[Jesús Sálate]]
+| style="text-align:center;" data-sort-value="098" | 43
+| data-sort-value="119" | INT
+|-
+| data-sort-value="Perez, Christian" | {{flagicon|PHI}} [[Christian Perez]]
+| style="text-align:center;" data-sort-value="099" | 44
+| data-sort-value="113" | INT
+|-
+| data-sort-value="Veenstra, Richard" | {{flagicon|NED}} [[Richard Veenstra]]
+| style="text-align:center;" data-sort-value="100" | 45
+| data-sort-value="047" | PT #7
+|-
+| data-sort-value="Larsson, Daniel" | {{flagicon|SWE}} [[Daniel Larsson]]
+| style="text-align:center;" data-sort-value="101" | 45
+| data-sort-value="104" | INT
+|-
+| data-sort-value="Krueger, Fred" | {{flagicon|USA}} [[Fred Krueger]]
+| style="text-align:center;" data-sort-value="102" | 46
+| data-sort-value="102" | INT
+|-
+| data-sort-value="Chisnall, Dave" | {{flagicon|ENG}} [[Dave Chisnall]]
+| style="text-align:center;" data-sort-value="103" | 46
+| data-sort-value="033" | OOM #33
+|-
+| data-sort-value="Smith, Raymond" | {{flagicon|AUS}} [[Raymond Smith]]
+| style="text-align:center;" data-sort-value="104" | 47
+| data-sort-value="123" | INT
+|-
+| data-sort-value="Klose, Daniel" | {{flagicon|GER}} [[Daniel Klose]]
+| style="text-align:center;" data-sort-value="105" | 47
+| data-sort-value="099" | INT
+|-
+| data-sort-value="Sedláček, Karel" | {{flagicon|CZE}} [[Karel Sedláček]]
+| style="text-align:center;" data-sort-value="106" | 47
+| data-sort-value="038" | OOM #38
+|-
+| data-sort-value="van Staden, Rudie" | {{flagicon|RSA}} [[Rudie van Staden]]
+| style="text-align:center;" data-sort-value="107" | 48
+| data-sort-value="124" | INT
+|-
+| data-sort-value="Soutar, Alan" | {{flagicon|SCO}} [[Alan Soutar]]
+| style="text-align:center;" data-sort-value="108" | 48
+| data-sort-value="064" | PT #24
+|-
+| data-sort-value="Muramatsu, Haruki" | {{flagicon|JPN}} [[Haruki Muramatsu]]
+| style="text-align:center;" data-sort-value="109" | 49
+| data-sort-value="110" | INT
+|-
+| data-sort-value="Ratajski, Krzysztof" | {{flagicon|POL}} [[Krzysztof Ratajski]]
+| style="text-align:center;" data-sort-value="110" | 49
+| data-sort-value="021" | OOM #21
+|-
+| data-sort-value="Labanauskas, Darius" | {{flagicon|LTU}} [[Darius Labanauskas]]
+| style="text-align:center;" data-sort-value="111" | 50
+| data-sort-value="065" | PT #25
+|-
+| data-sort-value="Cuming, Mal" | {{flagicon|AUS}} [[Mal Cuming]]
+| style="text-align:center;" data-sort-value="112" | 50
+| data-sort-value="089" | INT
+|-
+| data-sort-value="Clayton, Jonny" | {{flagicon|WAL}} [[Jonny Clayton]]
+| style="text-align:center;" data-sort-value="113" | 52
+| data-sort-value="005" | OOM #5
+|-
+| data-sort-value="Pruim, Vicky" | {{flagicon|SWE}} [[Vicky Pruim]]
+| style="text-align:center;" data-sort-value="114" | 52
+| data-sort-value="114" | INT
+|-
+| data-sort-value="Mansell, Mickey" | {{flagicon|IRL}} [[Mickey Mansell]]
+| style="text-align:center;" data-sort-value="115" | 53
+| data-sort-value="049" | PT #9
+|-
+| data-sort-value="Dolan, Brendan" | {{flagicon|IRL}} [[Brendan Dolan]]
+| style="text-align:center;" data-sort-value="116" | 53
+| data-sort-value="050" | PT #10
+|-
+| data-sort-value="Vandenbogaerde, Mario" | {{flagicon|BEL}} [[Mario Vandenbogaerde]]
+| style="text-align:center;" data-sort-value="117" | 53
+| data-sort-value="069" | PT #29
+|-
+| data-sort-value="Suljović, Mensur" | {{flagicon|AUT}} [[Mensur Suljović]]
+| style="text-align:center;" data-sort-value="118" | 54
+| data-sort-value="052" | PT #12
+|-
+| data-sort-value="Anderson, Gary" | {{flagicon|SCO}} [[Gary Anderson]]
+| style="text-align:center;" data-sort-value="119" | 55
+| data-sort-value="018" | OOM #18
+|-
+| data-sort-value="Gilding, Andrew" | {{flagicon|ENG}} [[Andrew Gilding]]
+| style="text-align:center;" data-sort-value="120" | 56
+| data-sort-value="028" | OOM #28
+|-
+| data-sort-value="Ashton, Lisa" | {{flagicon|ENG}} [[Lisa Ashton]]
+| style="text-align:center;" data-sort-value="121" | 56
+| data-sort-value="082" | INT
+|-
+| data-sort-value="White, Ian" | {{flagicon|ENG}} [[Ian White]]
+| style="text-align:center;" data-sort-value="122" | 56
+| data-sort-value="072" | PT #32
+|-
+| data-sort-value="Wright, Peter" | {{flagicon|SCO}} [[Peter Wright]]
+| style="text-align:center;" data-sort-value="123" | 56
+| data-sort-value="036" | OOM #36
+|-
+| data-sort-value="Cameron, David" | {{flagicon|CAN}} [[David Cameron]]
+| style="text-align:center;" data-sort-value="124" | 57
+| data-sort-value="085" | INT
+|-
+| data-sort-value="Coulson, Derek" | {{flagicon|WAL}} [[Derek Coulson]]
+| style="text-align:center;" data-sort-value="125" | 58
+| data-sort-value="087" | INT
+|-
+| data-sort-value="Long, Jim" | {{flagicon|CAN}} [[Jim Long]]
+| style="text-align:center;" data-sort-value="126" | 58
+| data-sort-value="075" | PT #35
+|-
+| data-sort-value="van Barneveld, Raymond" | {{flagicon|NED}} [[Raymond van Barneveld]]
+| style="text-align:center;" data-sort-value="127" | 59
+| data-sort-value="073" | PT #33
+|-
+| data-sort-value="Mawson, Gary" | {{flagicon|USA}} [[Gary Mawson]]
+| style="text-align:center;" data-sort-value="128" | 63
+| data-sort-value="108" | INT
 |}
 
 == Notes ==
