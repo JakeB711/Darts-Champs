@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T16:33:24Z",
+ "fetched_at": "2026-12-27T16:44:17Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -1552,7 +1552,7 @@
   },
   "cor-dekker": {
    "wiki_title": "Cor Dekker",
-   "revid": 1393546389,
+   "revid": 1393554330,
    "nickname": "\"The Sheriff\"",
    "birth_date": "1987-10-09",
    "birth_place": "Bovenkarspel, Netherlands",
@@ -1637,7 +1637,9 @@
       ]
      }
     ]
-   }
+   },
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cor_Dekker_after_WDC_3rd_round_win_27_Dec_2026.jpg/330px-Cor_Dekker_after_WDC_3rd_round_win_27_Dec_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Cor_Dekker_after_WDC_3rd_round_win_27_Dec_2026.jpg"
   },
   "ian-white": {
    "wiki_title": "Ian White (darts player)",
