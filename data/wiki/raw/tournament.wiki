@@ -954,7 +954,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|0|3}} ||  ||  || 
+| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|2|3}} ||  || 
 |-
 | '''98''' || {{PDCFlag|Cor Dekker|avg=}} ||  || {{PDCFlag|Kevin Doets|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -2271,8 +2271,8 @@ This table shows the number of players by country in the tournament. A total of 
 ! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
-== Age Representation ==
-This table shows the number of players by age group in the tournament (as of December 26, 2026).
+== Age representation ==
+This table shows the number of players by age group in the tournament as of opening day.
 
 {| class="wikitable sortable" style="text-align:center;"
 |-
@@ -2286,37 +2286,37 @@ This table shows the number of players by age group in the tournament (as of Dec
 ! scope="col" | Final
 |-
 ! scope="row" | 16–20
-| 5 || 0 || 0 || 0 || 0 || 0 || 0
+| 5 || 3 || 2 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 21–25
-| 17 || 0 || 0 || 0 || 0 || 0 || 0
+| 19 || 8 || 5 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 26–30
-| 15 || 0 || 0 || 0 || 0 || 0 || 0
+| 15 || 8 || 4 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 31–35
-| 19 || 0 || 0 || 0 || 0 || 0 || 0
+| 19 || 9 || 4 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 36–40
-| 29 || 0 || 0 || 0 || 0 || 0 || 0
+| 26 || 15 || 8 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 41–45
-| 14 || 0 || 0 || 0 || 0 || 0 || 0
+| 17 || 8 || 3 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 46–50
-| 11 || 0 || 0 || 0 || 0 || 0 || 0
+| 11 || 6 || 3 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 51–55
-| 5 || 0 || 0 || 0 || 0 || 0 || 0
+| 7 || 4 || 1 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 56–60
-| 12 || 0 || 0 || 0 || 0 || 0 || 0
+| 8 || 3 || 2 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 61+
 | 1 || 0 || 0 || 0 || 0 || 0 || 0
 |- class="sortbottom"
 ! scope="row" | Total
-! 128 !! 0 !! 0 !! 0 !! 0 !! 0 !! 0
+! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
 == Player ages ==
