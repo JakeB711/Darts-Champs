@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27T23:06:56Z",
+ "fetched_at": "2026-12-27T23:18:07Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393605417,
+ "revid": 1393606727,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4548,7 +4548,7 @@
      "wiki": "Luke Littler",
      "country": "ENG",
      "seed": 1,
-     "avg": null,
+     "avg": 102.13,
      "bold": false
     },
     {
@@ -4556,13 +4556,13 @@
      "wiki": "Scott Williams (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 99.2,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    2
    ],
    "sets": [
     [
@@ -4584,6 +4584,10 @@
     [
      2,
      3
+    ],
+    [
+     3,
+     2
     ]
    ],
    "date": "2026-12-27",
@@ -5173,7 +5177,14 @@
    "round": "R4",
    "index": 0,
    "p": [
-    null,
+    {
+     "name": "Luke Littler",
+     "wiki": "Luke Littler",
+     "country": "ENG",
+     "seed": 1,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Cor Dekker",
      "wiki": "Cor Dekker",

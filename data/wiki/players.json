@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T23:06:56Z",
+ "fetched_at": "2026-12-27T23:18:07Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -980,7 +980,7 @@
   },
   "scott-williams": {
    "wiki_title": "Scott Williams (darts player)",
-   "revid": 1390985328,
+   "revid": 1393606571,
    "nickname": "\"Shaggy\"",
    "birth_date": "1990-01-18",
    "hometown": "Boston, Lincolnshire, England",
@@ -993,7 +993,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -1003,7 +1004,8 @@
        "2R",
        "SF",
        "3R",
-       "2R"
+       "2R",
+       "3R"
       ]
      },
      {
@@ -1013,7 +1015,8 @@
        "",
        "",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -1023,13 +1026,15 @@
        "3R",
        "4R",
        "4R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
       "event": "Grand Slam of Darts",
       "results": [
        "RR",
+       "DNQ",
        "DNQ",
        "DNQ",
        "DNQ",
@@ -1043,7 +1048,8 @@
        "1R",
        "QF",
        "2R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -1053,6 +1059,7 @@
        "30",
        "36",
        "44",
+       "",
        ""
       ]
      }

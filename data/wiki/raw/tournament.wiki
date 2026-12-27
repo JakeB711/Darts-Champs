@@ -290,7 +290,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
 # '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
 # {{flagathlete|[[Darius Labanauskas]]|LTU}} ''(first round)''
-# '''{{flagathlete|[[Scott Williams (darts player)|Scott Williams]]|ENG}}'''
+# {{flagathlete|[[Scott Williams (darts player)|Scott Williams]]|ENG}} ''(third round)''
 # '''{{flagathlete|[[Ritchie Edhouse]]|ENG}}'''
 # {{flagathlete|[[Christian Kist]]|NED}} ''(first round)''
 # {{flagathlete|[[Mario Vandenbogaerde]]|BEL}} ''(first round)''
@@ -980,7 +980,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''101''' || {{PDCFlag|Beau Greaves|avg=98.97|b=1}} || {{dart score|4|2}} || {{PDCFlag|Jack Drayton|avg=95.86}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''102''' || {{PDCFlag|Luke Littler|avg=}} || || {{PDCFlag|Scott Williams|avg=}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|2|3}} || ||
+| '''102''' || {{PDCFlag|Luke Littler|avg=102.13|b=1}} || {{dart score|4|2}} || {{PDCFlag|Scott Williams|avg=99.20}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|2}} || {{n/a}}
 |}
 {{hidden end}}
 
@@ -1359,11 +1359,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 1
 
 | RD3-seed01 = 1
-| RD3-team01 = {{PDCFlag|Luke Littler|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Luke Littler|avg=102.13}}
+| RD3-score01= 4
 | RD3-seed02 = &nbsp;
-| RD3-team02 = {{PDCFlag|Scott Williams|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Scott Williams|avg=99.20}}
+| RD3-score02= 2
 | RD3-seed03 = Q
 | RD3-team03 = {{PDCFlag|Cor Dekker|avg=97.34}}
 | RD3-score03= 4
@@ -1371,8 +1371,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Kevin Doets|avg=96.56}}
 | RD3-score04= 1
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
+| RD4-seed01 = 1
+| RD4-team01 = {{PDCFlag|Luke Littler|avg=}}
 | RD4-score01=
 | RD4-seed02 = Q
 | RD4-team02 = {{PDCFlag|Cor Dekker|avg=}}
@@ -2150,12 +2150,17 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Rob Cross]] 
-| style="text-align:center" |3
+| rowspan=2 style="text-align:center" |3
 | style="text-align:center" |102.18 
 |[[Callan Rydz]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Luke Littler]]
+| style="text-align:center" |102.13
+|[[Scott Williams (darts player)|Scott Williams]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
+|Luke Littler (2)
 | style="text-align:center" |1
 | style="text-align:center" |102.10
 |[[Christian Kist]]
@@ -2178,7 +2183,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Rob Cross]]
 | style="background:#FFccCC;" |''Lost''
 |-
-|[[Gian van Veen]] (2)
+|Gian van Veen (2)
 | style="text-align:center" |1
 | style="text-align:center" |100.95 
 |Fred Krueger
