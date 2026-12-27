@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27T20:34:06Z",
+ "fetched_at": "2026-12-27T20:44:52Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393583408,
+ "revid": 1393585597,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4828,7 +4828,7 @@
      "wiki": "Martin Schindler",
      "country": "GER",
      "seed": 12,
-     "avg": null,
+     "avg": 98.98,
      "bold": false
     },
     {
@@ -4836,15 +4836,40 @@
      "wiki": "Krzysztof Ratajski",
      "country": "POL",
      "seed": 21,
-     "avg": null,
+     "avg": 101.96,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    2
    ],
-   "sets": null,
+   "sets": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
    "date": "2026-12-27",
    "time": "19:00",
    "match_no": 100
@@ -5166,7 +5191,14 @@
    "index": 3,
    "p": [
     null,
-    null
+    {
+     "name": "Martin Schindler",
+     "wiki": "Martin Schindler",
+     "country": "GER",
+     "seed": 12,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

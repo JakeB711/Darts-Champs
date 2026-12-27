@@ -242,7 +242,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}}'''
 # {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
-# '''{{flagathlete|[[Krzysztof Ratajski]]|POL}}'''
+# {{flagathlete|[[Krzysztof Ratajski]]|POL}} ''(third round)''
 # {{flagathlete|[[Damon Heta]]|AUS}} ''(second round)''
 # {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Rob Cross]]|ENG}}'''
@@ -976,7 +976,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=98.98|b=1}} || {{dart score|4|2}} || {{PDCFlag|Krzysztof Ratajski|avg=101.96}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|2}} || {{n/a}}
 |-
 | '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -1679,17 +1679,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag|Andrew Gilding|avg=}}
 | RD3-score02=
 | RD3-seed03 = 12
-| RD3-team03 = {{PDCFlag|Martin Schindler|avg=}}
-| RD3-score03=
+| RD3-team03 = {{PDCFlag|Martin Schindler|avg=98.98}}
+| RD3-score03= 4
 | RD3-seed04 = 21
-| RD3-team04 = {{PDCFlag|Krzysztof Ratajski|avg=}}
-| RD3-score04=
+| RD3-team04 = {{PDCFlag|Krzysztof Ratajski|avg=101.96}}
+| RD3-score04= 2
 
 | RD4-seed01 =
 | RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
 | RD4-score01=
-| RD4-seed02 =
-| RD4-team02 = {{PDCFlag||avg=}}
+| RD4-seed02 = 12
+| RD4-team02 = {{PDCFlag|Martin Schindler|avg=}}
 | RD4-score02=
 }}
 
@@ -2167,6 +2167,12 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Robert Owen (darts player)|Robert Owen]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|[[Krzysztof Ratajski]]
+| style="text-align:center" |1
+| style="text-align:center" |101.96
+|[[Martin Schindler]]
+| style="background:#FFccCC;" |''Lost''
+|-
 |[[Callan Rydz]]
 | style="text-align:center" |3
 | style="text-align:center" |100.98
@@ -2222,7 +2228,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 1 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 0 || 0 || 0 || 0
 |-
@@ -2304,16 +2310,16 @@ This table shows the number of players by age group in the tournament as of open
 | 5 || 4 || 3 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 21–25
-| 19 || 8 || 4 || 0 || 0 || 0 || 0
+| 19 || 6 || 4 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 26–30
-| 15 || 8 || 7 || 0 || 0 || 0 || 0
+| 15 || 10 || 7 || 1 || 0 || 0 || 0
 |-
 ! scope="row" | 31–35
 | 19 || 9 || 2 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 36–40
-| 26 || 15 || 7 || 3 || 0 || 0 || 0
+| 26 || 16 || 7 || 3 || 0 || 0 || 0
 |-
 ! scope="row" | 41–45
 | 17 || 8 || 3 || 0 || 0 || 0 || 0
@@ -2322,7 +2328,7 @@ This table shows the number of players by age group in the tournament as of open
 | 11 || 6 || 3 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 51–55
-| 7 || 4 || 1 || 0 || 0 || 0 || 0
+| 7 || 2 || 1 || 0 || 0 || 0 || 0
 |-
 ! scope="row" | 56–60
 | 8 || 3 || 2 || 0 || 0 || 0 || 0
