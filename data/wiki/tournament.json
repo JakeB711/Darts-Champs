@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-27T16:11:30Z",
+ "fetched_at": "2026-12-27T16:22:32Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393550215,
+ "revid": 1393552034,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4662,7 +4662,7 @@
      "wiki": "Callan Rydz",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 100.98,
      "bold": false
     },
     {
@@ -4670,17 +4670,25 @@
      "wiki": "Rob Cross",
      "country": "ENG",
      "seed": 24,
-     "avg": null,
+     "avg": 102.18,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    0,
+    4
    ],
    "sets": [
     [
      1,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
      3
     ],
     [
@@ -5116,7 +5124,14 @@
    "index": 1,
    "p": [
     null,
-    null
+    {
+     "name": "Rob Cross",
+     "wiki": "Rob Cross",
+     "country": "ENG",
+     "seed": 24,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
