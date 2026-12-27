@@ -978,7 +978,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=98.98|b=1}} || {{dart score|4|2}} || {{PDCFlag|Krzysztof Ratajski|avg=101.96}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} || {{dart score|3|1}} ||  ||  ||  ||  ||  || 
 |-
 | '''102''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Scott Williams|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
