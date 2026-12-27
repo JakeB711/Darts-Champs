@@ -317,7 +317,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * '''{{flagathlete|[[Cam Crabtree]]|ENG}}'''
 *{{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
 * '''{{flagathlete|[[Cor Dekker]]|NOR}}'''
-* '''{{flagathlete|[[Jack Drayton]]|ENG}}'''
+* {{flagathlete|[[Jack Drayton]]|ENG}} ''(third round)''
 * {{flagathlete|[[Ricky Evans (darts player)|Ricky Evans]]|ENG}} ''(second round)''
 * {{flagathlete|[[David Fidler]]|CZE}} ''(first round)''
 * {{flagathlete|[[Brayden Hall]]|CAN}} ''(first round)''
@@ -978,7 +978,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=98.98|b=1}} || {{dart score|4|2}} || {{PDCFlag|Krzysztof Ratajski|avg=101.96}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|3|2}} ||  ||  || 
+| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|1}} ||  || 
 |-
 | '''102''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Scott Williams|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
@@ -1463,11 +1463,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 0
 
 | RD3-seed01 = &nbsp;
-| RD3-team01 = {{PDCFlag|Beau Greaves|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Beau Greaves|avg=98.97}}
+| RD3-score01= 4
 | RD3-seed02 = Q
-| RD3-team02 = {{PDCFlag|Jack Drayton|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Jack Drayton|avg=95.86}}
+| RD3-score02= 2
 | RD3-seed03 = &nbsp;
 | RD3-team03 = {{PDCFlag|Callan Rydz|avg=100.98}}
 | RD3-score03=0
@@ -1475,8 +1475,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Rob Cross|avg=102.18}}
 | RD3-score04=4
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
+| RD4-seed01 = &nbsp;
+| RD4-team01 = {{PDCFlag|Beau Greaves|avg=}}
 | RD4-score01=
 | RD4-seed02 = 24
 | RD4-team02 = {{PDCFlag|Rob Cross|avg=}}
