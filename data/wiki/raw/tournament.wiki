@@ -2257,7 +2257,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|New Zealand}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Norway}} || 1 || 1 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Norway}} || 1 || 1 || 1 || 1 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Portugal}} || 1 || 0 || 0 || 0 || 0 || 0 || 0
 |-
