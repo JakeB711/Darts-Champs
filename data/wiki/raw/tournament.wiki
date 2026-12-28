@@ -2295,6 +2295,528 @@ This table shows the number of players by country in the tournament. A total of 
 ! 128 !! 64 !! 32 !! 16 !! 8 !! 4 !! 2
 |}
 
+== Player Ages ==
+The following table lists all 128 players in the field as of opening day. <ref name="mastercaller">{{cite web |title=Mastercaller: All results and interesting statistics from the BDO, PDC |url=https://mastercaller.com/ |website=Mastercaller |access-date=27 December 2026}}</ref><ref name="cswdarts">{{cite web |title=Youngest and Oldest Darts Players in the PDC Top 40 |url=https://cswdarts.co.uk/darts-players-ages |website=CSW Darts |access-date=27 December 2026}}</ref><ref name="dartsuk">{{cite web |title=Youngest & Oldest Darts World Champions: Ages Ranked |url=https://dartsuk.co.uk/records/youngest-and-oldest-world-champions/ |website=Darts UK |access-date=27 December 2026}}</ref>
+
+{| class="wikitable sortable" style="font-size:90%;"
+|+ 
+! scope="col" | Player
+! scope="col" style="text-align:center;" | Age
+! scope="col" | Ranking / qualification
+|-
+| data-sort-value="Baysal, Kaya" | {{flagicon|TUR}} [[Kaya Baysal]]
+| style="text-align:center;" data-sort-value="001" | 16
+| data-sort-value="083" | International Qualifier
+|-
+| data-sort-value="Self, Archie" | {{flagicon|ENG}} [[Archie Self]]
+| style="text-align:center;" data-sort-value="002" | 17
+| data-sort-value="120" | International Qualifier
+|-
+| data-sort-value="Littler, Luke" | {{flagicon|ENG}} [[Luke Littler]]
+| style="text-align:center;" data-sort-value="003" | 19
+| data-sort-value="001" | Main Order of Merit #1
+|-
+| data-sort-value="Drayton, Jack" | {{flagicon|ENG}} [[Jack Drayton]]
+| style="text-align:center;" data-sort-value="004" | 20
+| data-sort-value="091" | International Qualifier
+|-
+| data-sort-value="Coates, Henry" | {{flagicon|ENG}} [[Henry Coates]]
+| style="text-align:center;" data-sort-value="005" | 20
+| data-sort-value="080" | Pro Tour Order of Merit #40
+|-
+| data-sort-value="Borbély, András" | {{flagicon|HUN}} [[András Borbély]]
+| style="text-align:center;" data-sort-value="006" | 21
+| data-sort-value="084" | International Qualifier
+|-
+| data-sort-value="Manby, Charlie" | {{flagicon|ENG}} [[Charlie Manby]]
+| style="text-align:center;" data-sort-value="007" | 21
+| data-sort-value="046" | Pro Tour Order of Merit #6
+|-
+| data-sort-value="Fidler, David" | {{flagicon|CZE}} [[David Fidler]]
+| style="text-align:center;" data-sort-value="008" | 22
+| data-sort-value="093" | International Qualifier
+|-
+| data-sort-value="Greaves, Beau" | {{flagicon|ENG}} [[Beau Greaves]]
+| style="text-align:center;" data-sort-value="009" | 22
+| data-sort-value="044" | Pro Tour Order of Merit #4
+|-
+| data-sort-value="Białecki, Sebastian" | {{flagicon|POL}} [[Sebastian Białecki]]
+| style="text-align:center;" data-sort-value="010" | 23
+| data-sort-value="042" | Pro Tour Order of Merit #2
+|-
+| data-sort-value="Crabtree, Cam" | {{flagicon|ENG}} [[Cam Crabtree]]
+| style="text-align:center;" data-sort-value="011" | 23
+| data-sort-value="088" | International Qualifier
+|-
+| data-sort-value="Hall, Brayden" | {{flagicon|CAN}} [[Brayden Hall]]
+| style="text-align:center;" data-sort-value="012" | 23
+| data-sort-value="094" | International Qualifier
+|-
+| data-sort-value="van den Herik, Jamai" | {{flagicon|NED}} [[Jamai van den Herik]]
+| style="text-align:center;" data-sort-value="013" | 23
+| data-sort-value="097" | International Qualifier
+|-
+| data-sort-value="Bates, Owen" | {{flagicon|ENG}} [[Owen Bates]]
+| style="text-align:center;" data-sort-value="014" | 23
+| data-sort-value="078" | Pro Tour Order of Merit #38
+|-
+| data-sort-value="van der Velde, Jurjen" | {{flagicon|NED}} [[Jurjen van der Velde]]
+| style="text-align:center;" data-sort-value="015" | 24
+| data-sort-value="079" | Pro Tour Order of Merit #39
+|-
+| data-sort-value="Weber, Leon" | {{flagicon|GER}} [[Leon Weber]]
+| style="text-align:center;" data-sort-value="016" | 24
+| data-sort-value="125" | International Qualifier
+|-
+| data-sort-value="Barry, Keane" | {{flagicon|IRL}} [[Keane Barry]]
+| style="text-align:center;" data-sort-value="017" | 24
+| data-sort-value="057" | Pro Tour Order of Merit #17
+|-
+| data-sort-value="van Veen, Gian" | {{flagicon|NED}} [[Gian van Veen]]
+| style="text-align:center;" data-sort-value="018" | 24
+| data-sort-value="002" | Main Order of Merit #2
+|-
+| data-sort-value="Gawlas, Adam" | {{flagicon|CZE}} [[Adam Gawlas]]
+| style="text-align:center;" data-sort-value="019" | 24
+| data-sort-value="076" | Pro Tour Order of Merit #36
+|-
+| data-sort-value="Kosters, Stef" | {{flagicon|NED}} [[Stef Kosters]]
+| style="text-align:center;" data-sort-value="020" | 25
+| data-sort-value="100" | International Qualifier
+|-
+| data-sort-value="Rock, Josh" | {{flagicon|NIR}} [[Josh Rock]]
+| style="text-align:center;" data-sort-value="021" | 25
+| data-sort-value="013" | Main Order of Merit #13
+|-
+| data-sort-value="Lee, Lok Yin" | {{flagicon|HKG}} [[Lok Yin Lee]]
+| style="text-align:center;" data-sort-value="022" | 25
+| data-sort-value="105" | International Qualifier
+|-
+| data-sort-value="Krohne, Paul" | {{flagicon|GER}} [[Paul Krohne]]
+| style="text-align:center;" data-sort-value="023" | 25
+| data-sort-value="101" | International Qualifier
+|-
+| data-sort-value="Rodriguez, Rusty-Jake" | {{flagicon|AUT}} [[Rusty-Jake Rodriguez]]
+| style="text-align:center;" data-sort-value="024" | 25
+| data-sort-value="117" | International Qualifier
+|-
+| data-sort-value="Herberg, Dawid" | {{flagicon|POL}} [[Dawid Herberg]]
+| style="text-align:center;" data-sort-value="025" | 26
+| data-sort-value="096" | International Qualifier
+|-
+| data-sort-value="Springer, Niko" | {{flagicon|GER}} [[Niko Springer]]
+| style="text-align:center;" data-sort-value="026" | 26
+| data-sort-value="030" | Main Order of Merit #30
+|-
+| data-sort-value="Nijman, Wessel" | {{flagicon|NED}} [[Wessel Nijman]]
+| style="text-align:center;" data-sort-value="027" | 26
+| data-sort-value="011" | Main Order of Merit #11
+|-
+| data-sort-value="Östlund, Anton" | {{flagicon|SWE}} [[Anton Östlund]]
+| style="text-align:center;" data-sort-value="028" | 26
+| data-sort-value="112" | International Qualifier
+|-
+| data-sort-value="Brooks, Bradley" | {{flagicon|ENG}} [[Bradley Brooks]]
+| style="text-align:center;" data-sort-value="029" | 26
+| data-sort-value="058" | Pro Tour Order of Merit #18
+|-
+| data-sort-value="Leung, Man Lok" | {{flagicon|HKG}} [[Man Lok Leung]]
+| style="text-align:center;" data-sort-value="030" | 27
+| data-sort-value="106" | International Qualifier
+|-
+| data-sort-value="Zonneveld, Niels" | {{flagicon|NED}} [[Niels Zonneveld]]
+| style="text-align:center;" data-sort-value="031" | 28
+| data-sort-value="026" | Main Order of Merit #26
+|-
+| data-sort-value="Rydz, Callan" | {{flagicon|ENG}} [[Callan Rydz]]
+| style="text-align:center;" data-sort-value="032" | 28
+| data-sort-value="059" | Pro Tour Order of Merit #19
+|-
+| data-sort-value="Doets, Kevin" | {{flagicon|NED}} [[Kevin Doets]]
+| style="text-align:center;" data-sort-value="033" | 28
+| data-sort-value="017" | Main Order of Merit #17
+|-
+| data-sort-value="Sakai, Motomu" | {{flagicon|JPN}} [[Motomu Sakai]]
+| style="text-align:center;" data-sort-value="034" | 29
+| data-sort-value="118" | International Qualifier
+|-
+| data-sort-value="Hopp, Max" | {{flagicon|GER}} [[Max Hopp]]
+| style="text-align:center;" data-sort-value="035" | 30
+| data-sort-value="056" | Pro Tour Order of Merit #16
+|-
+| data-sort-value="Schindler, Martin" | {{flagicon|GER}} [[Martin Schindler]]
+| style="text-align:center;" data-sort-value="036" | 30
+| data-sort-value="012" | Main Order of Merit #12
+|-
+| data-sort-value="Scutt, Connor" | {{flagicon|ENG}} [[Connor Scutt]]
+| style="text-align:center;" data-sort-value="037" | 30
+| data-sort-value="061" | Pro Tour Order of Merit #21
+|-
+| data-sort-value="de Zwaan, Jeffrey" | {{flagicon|NED}} [[Jeffrey de Zwaan]]
+| style="text-align:center;" data-sort-value="038" | 30
+| data-sort-value="128" | International Qualifier
+|-
+| data-sort-value="De Decker, Mike" | {{flagicon|BEL}} [[Mike De Decker]]
+| style="text-align:center;" data-sort-value="039" | 30
+| data-sort-value="035" | Main Order of Merit #35
+|-
+| data-sort-value="Munyua, David" | {{flagicon|KEN}} [[David Munyua]]
+| style="text-align:center;" data-sort-value="040" | 31
+| data-sort-value="109" | International Qualifier
+|-
+| data-sort-value="Humphries, Luke" | {{flagicon|ENG}} [[Luke Humphries]]
+| style="text-align:center;" data-sort-value="041" | 31
+| data-sort-value="004" | Main Order of Merit #4
+|-
+| data-sort-value="Ritchie, Greg" | {{flagicon|SCO}} [[Greg Ritchie]]
+| style="text-align:center;" data-sort-value="042" | 31
+| data-sort-value="115" | International Qualifier
+|-
+| data-sort-value="Nebrida, Paolo" | {{flagicon|PHI}} [[Paolo Nebrida]]
+| style="text-align:center;" data-sort-value="043" | 31
+| data-sort-value="111" | International Qualifier
+|-
+| data-sort-value="Pietreczko, Ricardo" | {{flagicon|GER}} [[Ricardo Pietreczko]]
+| style="text-align:center;" data-sort-value="044" | 32
+| data-sort-value="034" | Main Order of Merit #34
+|-
+| data-sort-value="Wenig, Lukas" | {{flagicon|GER}} [[Lukas Wenig]]
+| style="text-align:center;" data-sort-value="045" | 32
+| data-sort-value="074" | Pro Tour Order of Merit #34
+|-
+| data-sort-value="Sherrock, Fallon" | {{flagicon|ENG}} [[Fallon Sherrock]]
+| style="text-align:center;" data-sort-value="046" | 32
+| data-sort-value="122" | International Qualifier
+|-
+| data-sort-value="Merkx, Alexander" | {{flagicon|NED}} [[Alexander Merkx]]
+| style="text-align:center;" data-sort-value="047" | 32
+| data-sort-value="077" | Pro Tour Order of Merit #37
+|-
+| data-sort-value="van Schie, Jimmy" | {{flagicon|NED}} [[Jimmy van Schie]]
+| style="text-align:center;" data-sort-value="048" | 33
+| data-sort-value="071" | Pro Tour Order of Merit #31
+|-
+| data-sort-value="Cheng, Kam Weng" | {{flagicon|MAC}} [[Kam Weng Cheng]]
+| style="text-align:center;" data-sort-value="049" | 33
+| data-sort-value="086" | International Qualifier
+|-
+| data-sort-value="Hayter, Gemma" | {{flagicon|ENG}} [[Gemma Hayter]]
+| style="text-align:center;" data-sort-value="050" | 33
+| data-sort-value="095" | International Qualifier
+|-
+| data-sort-value="Hood, Justin" | {{flagicon|ENG}} [[Justin Hood (darts player)|Justin Hood]]
+| style="text-align:center;" data-sort-value="051" | 33
+| data-sort-value="039" | Main Order of Merit #39
+|-
+| data-sort-value="Hunt, Joe" | {{flagicon|ENG}} [[Joe Hunt]]
+| style="text-align:center;" data-sort-value="052" | 34
+| data-sort-value="062" | Pro Tour Order of Merit #22
+|-
+| data-sort-value="Sykes, Tom" | {{flagicon|ENG}} [[Tom Sykes]]
+| style="text-align:center;" data-sort-value="053" | 34
+| data-sort-value="051" | Pro Tour Order of Merit #11
+|-
+| data-sort-value="Morris, Tommy" | {{flagicon|ENG}} [[Tommy Morris]]
+| style="text-align:center;" data-sort-value="054" | 34
+| data-sort-value="053" | Pro Tour Order of Merit #13
+|-
+| data-sort-value="Klinge, Brody" | {{flagicon|AUS}} [[Brody Klinge]]
+| style="text-align:center;" data-sort-value="055" | 34
+| data-sort-value="098" | International Qualifier
+|-
+| data-sort-value="van Duijvenbode, Dirk" | {{flagicon|NED}} [[Dirk van Duijvenbode]]
+| style="text-align:center;" data-sort-value="056" | 34
+| data-sort-value="023" | Main Order of Merit #23
+|-
+| data-sort-value="Aspinall, Nathan" | {{flagicon|ENG}} [[Nathan Aspinall]]
+| style="text-align:center;" data-sort-value="057" | 35
+| data-sort-value="009" | Main Order of Merit #9
+|-
+| data-sort-value="Noppert, Danny" | {{flagicon|NED}} [[Danny Noppert]]
+| style="text-align:center;" data-sort-value="058" | 35
+| data-sort-value="015" | Main Order of Merit #15
+|-
+| data-sort-value="de Graaf, Jeffrey" | {{flagicon|SWE}} [[Jeffrey de Graaf]]
+| style="text-align:center;" data-sort-value="059" | 36
+| data-sort-value="040" | Main Order of Merit #40
+|-
+| data-sort-value="Cross, Rob" | {{flagicon|ENG}} [[Rob Cross]]
+| style="text-align:center;" data-sort-value="060" | 36
+| data-sort-value="024" | Main Order of Merit #24
+|-
+| data-sort-value="Smith, Michael" | {{flagicon|ENG}} [[Michael Smith (darts player)|Michael Smith]]
+| style="text-align:center;" data-sort-value="061" | 36
+| data-sort-value="037" | Main Order of Merit #37
+|-
+| data-sort-value="Evans, Ricky" | {{flagicon|ENG}} [[Ricky Evans (darts player)|Ricky Evans]]
+| style="text-align:center;" data-sort-value="062" | 36
+| data-sort-value="092" | International Qualifier
+|-
+| data-sort-value="Dobey, Chris" | {{flagicon|ENG}} [[Chris Dobey]]
+| style="text-align:center;" data-sort-value="063" | 36
+| data-sort-value="016" | Main Order of Merit #16
+|-
+| data-sort-value="Williams, Scott" | {{flagicon|ENG}} [[Scott Williams (darts player)|Scott Williams]]
+| style="text-align:center;" data-sort-value="064" | 36
+| data-sort-value="066" | Pro Tour Order of Merit #26
+|-
+| data-sort-value="Cullen, Joe" | {{flagicon|ENG}} [[Joe Cullen (darts player)|Joe Cullen]]
+| style="text-align:center;" data-sort-value="065" | 37
+| data-sort-value="032" | Main Order of Merit #32
+|-
+| data-sort-value="Menzies, Cameron" | {{flagicon|SCO}} [[Cameron Menzies]]
+| style="text-align:center;" data-sort-value="066" | 37
+| data-sort-value="025" | Main Order of Merit #25
+|-
+| data-sort-value="Wilson, Carl" | {{flagicon|ENG}} [[Carl Wilson]]
+| style="text-align:center;" data-sort-value="067" | 37
+| data-sort-value="127" | International Qualifier
+|-
+| data-sort-value="van Gerwen, Michael" | {{flagicon|NED}} [[Michael van Gerwen]]
+| style="text-align:center;" data-sort-value="068" | 37
+| data-sort-value="006" | Main Order of Merit #6
+|-
+| data-sort-value="Smith, Ross" | {{flagicon|ENG}} [[Ross Smith (darts player)|Ross Smith]]
+| style="text-align:center;" data-sort-value="069" | 37
+| data-sort-value="007" | Main Order of Merit #7
+|-
+| data-sort-value="Robb, Ben" | {{flagicon|NZL}} [[Ben Robb]]
+| style="text-align:center;" data-sort-value="070" | 38
+| data-sort-value="116" | International Qualifier
+|-
+| data-sort-value="Woodhouse, Luke" | {{flagicon|ENG}} [[Luke Woodhouse]]
+| style="text-align:center;" data-sort-value="071" | 38
+| data-sort-value="019" | Main Order of Merit #19
+|-
+| data-sort-value="Razma, Madars" | {{flagicon|LVA}} [[Madars Razma]]
+| style="text-align:center;" data-sort-value="072" | 38
+| data-sort-value="063" | Pro Tour Order of Merit #23
+|-
+| data-sort-value="Kuivenhoven, Maik" | {{flagicon|NED}} [[Maik Kuivenhoven]]
+| style="text-align:center;" data-sort-value="073" | 38
+| data-sort-value="045" | Pro Tour Order of Merit #5
+|-
+| data-sort-value="Arihara, Ryuta" | {{flagicon|JPN}} [[Ryuta Arihara]]
+| style="text-align:center;" data-sort-value="074" | 38
+| data-sort-value="081" | International Qualifier
+|-
+| data-sort-value="Wattimena, Jermaine" | {{flagicon|NED}} [[Jermaine Wattimena]]
+| style="text-align:center;" data-sort-value="075" | 38
+| data-sort-value="020" | Main Order of Merit #20
+|-
+| data-sort-value="Searle, Ryan" | {{flagicon|ENG}} [[Ryan Searle (darts player)|Ryan Searle]]
+| style="text-align:center;" data-sort-value="076" | 39
+| data-sort-value="014" | Main Order of Merit #14
+|-
+| data-sort-value="Dekker, Cor" | {{flagicon|NOR}} [[Cor Dekker]]
+| style="text-align:center;" data-sort-value="077" | 39
+| data-sort-value="090" | International Qualifier
+|-
+| data-sort-value="Heta, Damon" | {{flagicon|AUS}} [[Damon Heta]]
+| style="text-align:center;" data-sort-value="078" | 39
+| data-sort-value="022" | Main Order of Merit #22
+|-
+| data-sort-value="Reyes, Cristo" | {{flagicon|ESP}} [[Cristo Reyes]]
+| style="text-align:center;" data-sort-value="079" | 39
+| data-sort-value="041" | Pro Tour Order of Merit #1
+|-
+| data-sort-value="Bissell, Tom" | {{flagicon|ENG}} [[Tom Bissell]]
+| style="text-align:center;" data-sort-value="080" | 39
+| data-sort-value="048" | Pro Tour Order of Merit #8
+|-
+| data-sort-value="Pilgrim, Darryl" | {{flagicon|ENG}} [[Darryl Pilgrim]]
+| style="text-align:center;" data-sort-value="081" | 39
+| data-sort-value="070" | Pro Tour Order of Merit #30
+|-
+| data-sort-value="O'Connor, William" | {{flagicon|IRL}} [[William O'Connor (darts player)|William O'Connor]]
+| style="text-align:center;" data-sort-value="082" | 40
+| data-sort-value="029" | Main Order of Merit #29
+|-
+| data-sort-value="Kist, Christian" | {{flagicon|NED}} [[Christian Kist]]
+| style="text-align:center;" data-sort-value="083" | 40
+| data-sort-value="068" | Pro Tour Order of Merit #28
+|-
+| data-sort-value="Gurney, Daryl" | {{flagicon|NIR}} [[Daryl Gurney]]
+| style="text-align:center;" data-sort-value="084" | 40
+| data-sort-value="031" | Main Order of Merit #31
+|-
+| data-sort-value="Kumar, Nitin" | {{flagicon|IND}} [[Nitin Kumar]]
+| style="text-align:center;" data-sort-value="085" | 41
+| data-sort-value="103" | International Qualifier
+|-
+| data-sort-value="Huybrechts, Kim" | {{flagicon|BEL}} [[Kim Huybrechts]]
+| style="text-align:center;" data-sort-value="086" | 41
+| data-sort-value="043" | Pro Tour Order of Merit #3
+|-
+| data-sort-value="Joyce, Ryan" | {{flagicon|ENG}} [[Ryan Joyce]]
+| style="text-align:center;" data-sort-value="087" | 41
+| data-sort-value="027" | Main Order of Merit #27
+|-
+| data-sort-value="Sevada, Adam" | {{flagicon|USA}} [[Adam Sevada]]
+| style="text-align:center;" data-sort-value="088" | 41
+| data-sort-value="121" | International Qualifier
+|-
+| data-sort-value="Bunting, Stephen" | {{flagicon|ENG}} [[Stephen Bunting]]
+| style="text-align:center;" data-sort-value="089" | 41
+| data-sort-value="010" | Main Order of Merit #10
+|-
+| data-sort-value="Price, Gerwyn" | {{flagicon|WAL}} [[Gerwyn Price]]
+| style="text-align:center;" data-sort-value="090" | 41
+| data-sort-value="003" | Main Order of Merit #3
+|-
+| data-sort-value="Owen, Rob" | {{flagicon|WAL}} [[Robert Owen (darts player)|Rob Owen]]
+| style="text-align:center;" data-sort-value="091" | 42
+| data-sort-value="054" | Pro Tour Order of Merit #14
+|-
+| data-sort-value="Hurrell, James" | {{flagicon|ENG}} [[James Hurrell]]
+| style="text-align:center;" data-sort-value="092" | 42
+| data-sort-value="060" | Pro Tour Order of Merit #20
+|-
+| data-sort-value="Clemens, Gabriel" | {{flagicon|GER}} [[Gabriel Clemens]]
+| style="text-align:center;" data-sort-value="093" | 43
+| data-sort-value="055" | Pro Tour Order of Merit #15
+|-
+| data-sort-value="Edhouse, Ritchie" | {{flagicon|ENG}} [[Ritchie Edhouse]]
+| style="text-align:center;" data-sort-value="094" | 43
+| data-sort-value="067" | Pro Tour Order of Merit #27
+|-
+| data-sort-value="Wade, James" | {{flagicon|ENG}} [[James Wade]]
+| style="text-align:center;" data-sort-value="095" | 43
+| data-sort-value="008" | Main Order of Merit #8
+|-
+| data-sort-value="Marquês, José" | {{flagicon|POR}} [[José Marquês]]
+| style="text-align:center;" data-sort-value="096" | 43
+| data-sort-value="107" | International Qualifier
+|-
+| data-sort-value="Wen, Lihao" | {{flagicon|CHN}} [[Lihao Wen]]
+| style="text-align:center;" data-sort-value="097" | 43
+| data-sort-value="126" | International Qualifier
+|-
+| data-sort-value="Sálate, Jesús" | {{flagicon|ARG}} [[Jesús Sálate]]
+| style="text-align:center;" data-sort-value="098" | 43
+| data-sort-value="119" | International Qualifier
+|-
+| data-sort-value="Perez, Christian" | {{flagicon|PHI}} [[Christian Perez (darts player)|Christian Perez]]
+| style="text-align:center;" data-sort-value="099" | 44
+| data-sort-value="113" | International Qualifier
+|-
+| data-sort-value="Veenstra, Richard" | {{flagicon|NED}} [[Richard Veenstra]]
+| style="text-align:center;" data-sort-value="100" | 45
+| data-sort-value="047" | Pro Tour Order of Merit #7
+|-
+| data-sort-value="Larsson, Daniel" | {{flagicon|SWE}} [[Daniel Larsson (darts player)|Daniel Larsson]]
+| style="text-align:center;" data-sort-value="101" | 45
+| data-sort-value="104" | International Qualifier
+|-
+| data-sort-value="Krueger, Fred" | {{flagicon|USA}} [[Fred Krueger]]
+| style="text-align:center;" data-sort-value="102" | 46
+| data-sort-value="102" | International Qualifier
+|-
+| data-sort-value="Chisnall, Dave" | {{flagicon|ENG}} [[Dave Chisnall]]
+| style="text-align:center;" data-sort-value="103" | 46
+| data-sort-value="033" | Main Order of Merit #33
+|-
+| data-sort-value="Smith, Raymond" | {{flagicon|AUS}} [[Raymond Smith (darts player)|Raymond Smith]]
+| style="text-align:center;" data-sort-value="104" | 47
+| data-sort-value="123" | International Qualifier
+|-
+| data-sort-value="Klose, Daniel" | {{flagicon|GER}} [[Daniel Klose]]
+| style="text-align:center;" data-sort-value="105" | 47
+| data-sort-value="099" | International Qualifier
+|-
+| data-sort-value="Sedláček, Karel" | {{flagicon|CZE}} [[Karel Sedláček]]
+| style="text-align:center;" data-sort-value="106" | 47
+| data-sort-value="038" | Main Order of Merit #38
+|-
+| data-sort-value="van Staden, Rudie" | {{flagicon|RSA}} [[Rudie van Staden]]
+| style="text-align:center;" data-sort-value="107" | 48
+| data-sort-value="124" | International Qualifier
+|-
+| data-sort-value="Soutar, Alan" | {{flagicon|SCO}} [[Alan Soutar]]
+| style="text-align:center;" data-sort-value="108" | 48
+| data-sort-value="064" | Pro Tour Order of Merit #24
+|-
+| data-sort-value="Muramatsu, Haruki" | {{flagicon|JPN}} [[Haruki Muramatsu]]
+| style="text-align:center;" data-sort-value="109" | 49
+| data-sort-value="110" | International Qualifier
+|-
+| data-sort-value="Ratajski, Krzysztof" | {{flagicon|POL}} [[Krzysztof Ratajski]]
+| style="text-align:center;" data-sort-value="110" | 49
+| data-sort-value="021" | Main Order of Merit #21
+|-
+| data-sort-value="Labanauskas, Darius" | {{flagicon|LTU}} [[Darius Labanauskas]]
+| style="text-align:center;" data-sort-value="111" | 50
+| data-sort-value="065" | Pro Tour Order of Merit #25
+|-
+| data-sort-value="Cuming, Mal" | {{flagicon|AUS}} [[Mal Cuming]]
+| style="text-align:center;" data-sort-value="112" | 50
+| data-sort-value="089" | International Qualifier
+|-
+| data-sort-value="Clayton, Jonny" | {{flagicon|WAL}} [[Jonny Clayton]]
+| style="text-align:center;" data-sort-value="113" | 52
+| data-sort-value="005" | Main Order of Merit #5
+|-
+| data-sort-value="Pruim, Vicky" | {{flagicon|SWE}} [[Vicky Pruim]]
+| style="text-align:center;" data-sort-value="114" | 52
+| data-sort-value="114" | International Qualifier
+|-
+| data-sort-value="Mansell, Mickey" | {{flagicon|IRL}} [[Mickey Mansell]]
+| style="text-align:center;" data-sort-value="115" | 53
+| data-sort-value="049" | Pro Tour Order of Merit #9
+|-
+| data-sort-value="Dolan, Brendan" | {{flagicon|IRL}} [[Brendan Dolan]]
+| style="text-align:center;" data-sort-value="116" | 53
+| data-sort-value="050" | Pro Tour Order of Merit #10
+|-
+| data-sort-value="Vandenbogaerde, Mario" | {{flagicon|BEL}} [[Mario Vandenbogaerde]]
+| style="text-align:center;" data-sort-value="117" | 53
+| data-sort-value="069" | Pro Tour Order of Merit #29
+|-
+| data-sort-value="Suljović, Mensur" | {{flagicon|AUT}} [[Mensur Suljović]]
+| style="text-align:center;" data-sort-value="118" | 54
+| data-sort-value="052" | Pro Tour Order of Merit #12
+|-
+| data-sort-value="Anderson, Gary" | {{flagicon|SCO}} [[Gary Anderson (darts player)|Gary Anderson]]
+| style="text-align:center;" data-sort-value="119" | 55
+| data-sort-value="018" | Main Order of Merit #18
+|-
+| data-sort-value="Gilding, Andrew" | {{flagicon|ENG}} [[Andrew Gilding]]
+| style="text-align:center;" data-sort-value="120" | 56
+| data-sort-value="028" | Main Order of Merit #28
+|-
+| data-sort-value="Ashton, Lisa" | {{flagicon|ENG}} [[Lisa Ashton]]
+| style="text-align:center;" data-sort-value="121" | 56
+| data-sort-value="082" | International Qualifier
+|-
+| data-sort-value="White, Ian" | {{flagicon|ENG}} [[Ian White (darts player)|Ian White]]
+| style="text-align:center;" data-sort-value="122" | 56
+| data-sort-value="072" | Pro Tour Order of Merit #32
+|-
+| data-sort-value="Wright, Peter" | {{flagicon|SCO}} [[Peter Wright (darts player)|Peter Wright]]
+| style="text-align:center;" data-sort-value="123" | 56
+| data-sort-value="036" | Main Order of Merit #36
+|-
+| data-sort-value="Cameron, David" | {{flagicon|CAN}} [[David Cameron]]
+| style="text-align:center;" data-sort-value="124" | 57
+| data-sort-value="085" | International Qualifier
+|-
+| data-sort-value="Coulson, Derek" | {{flagicon|WAL}} [[Derek Coulson]]
+| style="text-align:center;" data-sort-value="125" | 58
+| data-sort-value="087" | International Qualifier
+|-
+| data-sort-value="Long, Jim" | {{flagicon|CAN}} [[Jim Long (darts player)|Jim Long]]
+| style="text-align:center;" data-sort-value="126" | 58
+| data-sort-value="075" | Pro Tour Order of Merit #35
+|-
+| data-sort-value="van Barneveld, Raymond" | {{flagicon|NED}} [[Raymond van Barneveld]]
+| style="text-align:center;" data-sort-value="127" | 59
+| data-sort-value="073" | Pro Tour Order of Merit #33
+|-
+| data-sort-value="Mawson, Gary" | {{flagicon|USA}} [[Gary Mawson]]
+| style="text-align:center;" data-sort-value="128" | 63
+| data-sort-value="108" | International Qualifier
+|}
+
 == Notes ==
 {{notelist}}
 
