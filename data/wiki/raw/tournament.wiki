@@ -1024,7 +1024,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''106''' || rowspan="3" | 3 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Niels Zonneveld|avg=}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|0}} ||  ||  ||  || 
+| '''106''' || rowspan="3" | 3 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Niels Zonneveld|avg=}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|1}} ||  ||  || 
 |-
 | '''107''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Ritchie Edhouse|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
