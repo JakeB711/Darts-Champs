@@ -246,7 +246,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Rob Cross]]|ENG}}'''
 # {{flagathlete|[[Cameron Menzies]]|SCO}} ''(first round)''
-# '''{{flagathlete|[[Niels Zonneveld]]|NED}}'''
+# {{flagathlete|[[Niels Zonneveld]]|NED}} ''(third round)''
 # '''{{flagathlete|[[Ryan Joyce]]|ENG}}'''
 # '''{{flagathlete|[[Andrew Gilding]]|ENG}}'''
 # {{flagathlete|[[William O'Connor (darts player)|William O'Connor]]|IRL}} ''(second round)''
@@ -1024,7 +1024,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''106''' || rowspan="3" | 3 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Niels Zonneveld|avg=}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|1}} ||  ||  || 
+| '''106''' || rowspan="3" | 3 || {{PDCFlag|Ross Smith|avg=102.92|b=1}} || {{dart score|4|1}} || {{PDCFlag|Niels Zonneveld|avg=99.94}} || {{dart score|0|3}} || {{dart score|3|2}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || colspan=2{{n/a}} 
 |-
 | '''107''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Ritchie Edhouse|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -1886,11 +1886,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 3
 
 | RD3-seed01 = 7
-| RD3-team01 = {{PDCFlag|Ross Smith|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Ross Smith|avg=102.92}}
+| RD3-score01= 4
 | RD3-seed02 = 26
-| RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=99.94}}
+| RD3-score02= 1
 | RD3-seed03 = 10
 | RD3-team03 = {{PDCFlag|Stephen Bunting|avg=}}
 | RD3-score03=
@@ -1898,8 +1898,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Raymond van Barneveld|avg=}}
 | RD3-score04=
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-seed01 = 7
+| RD4-team01 = {{PDCFlag|Ross Smith|avg=}}
 | RD4-score01=
 | RD4-seed02 =
 | RD4-team02 = {{PDCFlag||avg=}}
@@ -2153,9 +2153,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gary Anderson (darts player)|Gary Anderson]] 
-| rowspan=3 style="text-align:center" |3
+| rowspan=4 style="text-align:center" |3
 | style="text-align:center" |103.23
 |[[Justin Hood (darts player)|Justin Hood]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
+|[[Ross Smith (darts player)|Ross Smith]] 
+| style="text-align:center" |102.92
+|[[Niels Zonneveld]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Rob Cross]]
@@ -2174,7 +2179,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Ross Smith (darts player)|Ross Smith]]
+|Ross Smith (2) 
 | style="text-align:center" |2
 | style="text-align:center" |102.00
 |[[Robert Owen (darts player)|Robert Owen]]

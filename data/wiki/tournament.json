@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-28T20:11:42Z",
+ "fetched_at": "2026-12-28T20:22:46Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393733514,
+ "revid": 1393735587,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5042,7 +5042,7 @@
      "wiki": "Ross Smith (darts player)",
      "country": "ENG",
      "seed": 7,
-     "avg": null,
+     "avg": 102.92,
      "bold": false
     },
     {
@@ -5050,13 +5050,13 @@
      "wiki": "Niels Zonneveld",
      "country": "NED",
      "seed": 26,
-     "avg": null,
+     "avg": 99.94,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    1
    ],
    "sets": [
     [
@@ -5074,6 +5074,10 @@
     [
      3,
      1
+    ],
+    [
+     3,
+     2
     ]
    ],
    "date": "2026-12-28",
@@ -5393,7 +5397,14 @@
    "round": "R4",
    "index": 5,
    "p": [
-    null,
+    {
+     "name": "Ross Smith",
+     "wiki": "Ross Smith (darts player)",
+     "country": "ENG",
+     "seed": 7,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
