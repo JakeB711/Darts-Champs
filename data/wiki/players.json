@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T17:39:10Z",
+ "fetched_at": "2026-12-28T17:50:16Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -3773,10 +3773,11 @@
   },
   "kaya-baysal": {
    "wiki_title": "Kaya Baysal",
-   "revid": 1391877141,
+   "revid": 1393717536,
+   "nickname": "\"Long Pockets\"",
    "birth_date": "2010-07-02",
    "birth_place": "Burnley, England",
-   "darts": "Target",
+   "darts": "24g Target",
    "throws": "Right-handed",
    "walk_on": "\"Love Really Hurts Without You\" by Billy Ocean",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kaya_Baysal.png/330px-Kaya_Baysal.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -9692,7 +9693,7 @@
   },
   "justin-hood": {
    "wiki_title": "Justin Hood (darts player)",
-   "revid": 1393704785,
+   "revid": 1393715343,
    "nickname": "\"Pocket Rocket\"",
    "birth_date": "1993-04-29",
    "birth_place": "Bath, Somerset, England",
