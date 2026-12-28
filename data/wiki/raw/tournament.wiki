@@ -1783,11 +1783,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 0
 
 | RD3-seed01 = 2
-| RD3-team01 = {{PDCFlag|Gian van Veen|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Gian van Veen|avg=94.83}}
+| RD3-score01= 3
 | RD3-seed02 = 31
-| RD3-team02 = {{PDCFlag|Daryl Gurney|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Daryl Gurney|avg=96.36}}
+| RD3-score02= 4
 | RD3-seed03 = &nbsp;
 | RD3-team03 = {{PDCFlag|Justin Hood|avg=93.44}}
 | RD3-score03= 1
@@ -1795,8 +1795,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Gary Anderson|avg=103.23}}
 | RD3-score04= 4
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-seed01 = 31
+| RD4-team01 = {{PDCFlag|Daryl Gurney|avg=}}
 | RD4-score01=
 | RD4-seed02 = 18
 | RD4-team02 = {{PDCFlag|Gary Anderson|avg=}}
@@ -2279,7 +2279,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Hong Kong}} || 2 || 1 || 1 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 1 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Northern Ireland}} || 2 || 1 || 1 || 1 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Philippines}} || 2 || 2 || 0 || 0 || 0 || 0 || 0
 |-

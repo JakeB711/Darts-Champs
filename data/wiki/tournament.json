@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-28T22:44:18Z",
+ "fetched_at": "2026-12-28T22:55:12Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393755775,
+ "revid": 1393755956,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5429,7 +5429,14 @@
    "round": "R4",
    "index": 4,
    "p": [
-    null,
+    {
+     "name": "Daryl Gurney",
+     "wiki": "Daryl Gurney",
+     "country": "NIR",
+     "seed": 31,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Gary Anderson",
      "wiki": "Gary Anderson (darts player)",
