@@ -1003,7 +1003,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''103''' || rowspan="3" | 3 || {{PDCFlag|Alan Soutar|avg=}} ||  || {{PDCFlag|Niko Springer|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''103''' || rowspan="3" | 3 || {{PDCFlag|Alan Soutar|avg=99.41|b=1}} || {{dart score|4|1}} || {{PDCFlag|Niko Springer|avg=87.54}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|0}} || colspan=2{{n/a}} 
 |-
 | '''104''' || {{PDCFlag|Archie Self|avg=}} ||  || {{PDCFlag|Andrew Gilding|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
