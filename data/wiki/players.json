@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T14:00:59Z",
+ "fetched_at": "2026-12-28T14:11:42Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -6707,11 +6707,12 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1393689566,
+   "revid": 1393690544,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",
-   "darts": "22g Mission Crypt",
+   "darts": "22g Target",
+   "throws": "Left-handed",
    "walk_on": "\"Have You Ever Seen the Rain\" by Creedence Clearwater Revival",
    "timeline": {
     "years": [
