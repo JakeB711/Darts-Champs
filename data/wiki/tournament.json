@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-28T16:11:36Z",
+ "fetched_at": "2026-12-28T16:22:42Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393704779,
+ "revid": 1393705083,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4965,7 +4965,7 @@
      "wiki": "Justin Hood (darts player)",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 93.44,
      "bold": false
     },
     {
@@ -4973,13 +4973,13 @@
      "wiki": "Gary Anderson (darts player)",
      "country": "SCO",
      "seed": 18,
-     "avg": null,
+     "avg": 103.23,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    4
    ],
    "sets": null,
    "date": "2026-12-28",
@@ -5310,7 +5310,14 @@
    "index": 4,
    "p": [
     null,
-    null
+    {
+     "name": "Gary Anderson",
+     "wiki": "Gary Anderson (darts player)",
+     "country": "SCO",
+     "seed": 18,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

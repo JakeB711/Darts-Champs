@@ -1788,17 +1788,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag|Daryl Gurney|avg=}}
 | RD3-score02=
 | RD3-seed03 = &nbsp;
-| RD3-team03 = {{PDCFlag|Justin Hood|avg=}}
-| RD3-score03=
+| RD3-team03 = {{PDCFlag|Justin Hood|avg=93.44}}
+| RD3-score03= 1
 | RD3-seed04 = 18
-| RD3-team04 = {{PDCFlag|Gary Anderson|avg=}}
-| RD3-score04=
+| RD3-team04 = {{PDCFlag|Gary Anderson|avg=103.23}}
+| RD3-score04= 4
 
 | RD4-seed01 =
 | RD4-team01 = {{PDCFlag||avg=}}
 | RD4-score01=
-| RD4-seed02 =
-| RD4-team02 = {{PDCFlag||avg=}}
+| RD4-seed02 = 18
+| RD4-team02 = {{PDCFlag|Gary Anderson|avg=}}
 | RD4-score02=
 }}
 
