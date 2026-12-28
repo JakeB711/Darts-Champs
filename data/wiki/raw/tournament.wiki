@@ -250,7 +250,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Ryan Joyce]]|ENG}}'''
 # '''{{flagathlete|[[Andrew Gilding]]|ENG}}'''
 # {{flagathlete|[[William O'Connor (darts player)|William O'Connor]]|IRL}} ''(second round)''
-# '''{{flagathlete|[[Niko Springer]]|GER}}'''
+# {{flagathlete|[[Niko Springer]]|GER}} ''(third round)''
 # '''{{flagathlete|[[Daryl Gurney]]|NIR}}'''
 # {{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
@@ -1988,11 +1988,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 3
 
 | RD3-seed01 =
-| RD3-team01 = {{PDCFlag|Alan Soutar|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Alan Soutar|avg=99.41}}
+| RD3-score01= 4
 | RD3-seed02 = 30
-| RD3-team02 = {{PDCFlag|Niko Springer|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Niko Springer|avg=87.54}}
+| RD3-score02= 1
 | RD3-seed03 = Q
 | RD3-team03 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD3-score03=
@@ -2001,7 +2001,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04=
 
 | RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-team01 = {{PDCFlag|Alan Soutar|avg=}}
 | RD4-score01=
 | RD4-seed02 = Q
 | RD4-team02 = {{PDCFlag||avg=}}
