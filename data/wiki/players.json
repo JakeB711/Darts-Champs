@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T21:38:59Z",
+ "fetched_at": "2026-12-28T21:49:45Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -4244,7 +4244,7 @@
   },
   "luke-humphries": {
    "wiki_title": "Luke Humphries",
-   "revid": 1392388924,
+   "revid": 1393749020,
    "nickname": "\"Cool Hand\"",
    "birth_date": "1995-02-11",
    "birth_place": "Reading, Berkshire, England",
@@ -4491,8 +4491,8 @@
      }
     ]
    },
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93049.jpg/330px-2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93049.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "image_file": "2026-03-26_Premier_League_Darts_–_Night_8_–_Berlin_2026_by_Sandro_Halank–049.jpg"
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Luke_Humphries_Darts_Actueel_2023.jpg/330px-Luke_Humphries_Darts_Actueel_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Luke_Humphries_Darts_Actueel_2023.jpg"
   },
   "owen-bates": {
    "wiki_title": "Owen Bates",
@@ -8179,7 +8179,7 @@
   },
   "gian-van-veen": {
    "wiki_title": "Gian van Veen",
-   "revid": 1392390052,
+   "revid": 1393749329,
    "nickname": "The Giant",
    "birth_date": "2002-04-23",
    "birth_place": "Poederoijen, Netherlands",
