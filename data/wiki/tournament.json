@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-28T14:00:59Z",
+ "fetched_at": "2026-12-28T14:22:31Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393689871,
+ "revid": 1393691801,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5462,6 +5462,18 @@
   {
    "player": "Dirk van Duijvenbode",
    "text": "Dirk van Duijvenbode, the 23rd seed, hit 10 maximums and missed double 18 for a nine-dart finish, but problems with his finishing led to him losing 3–1 to Dutch compatriot Raymond van Barneveld."
+  },
+  {
+   "player": "Martin Schindler",
+   "text": "(pictured in 2024) hit a nine-dart finish during his third-round win over Krzysztof Ratajski.]]"
+  },
+  {
+   "player": "",
+   "text": "With the pair level at 2–2, Schindler hit a nine-dart finish to take a 3–2 lead."
+  },
+  {
+   "player": "",
+   "text": "It was the first nine-darter at Alexandra Palace in two years and the 17th in tournament history."
   }
  ]
 }
