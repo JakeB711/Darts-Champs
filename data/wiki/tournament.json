@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-28T14:22:31Z",
+ "fetched_at": "2026-12-28T15:28:08Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393691801,
+ "revid": 1393699396,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -4847,7 +4847,7 @@
      "wiki": "Archie Self",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 92.19,
      "bold": false
     },
     {
@@ -4855,13 +4855,13 @@
      "wiki": "Andrew Gilding",
      "country": "ENG",
      "seed": 28,
-     "avg": null,
+     "avg": 96.64,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    4
    ],
    "sets": null,
    "date": "2026-12-28",
@@ -5198,7 +5198,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "match_no": 114
   },
   {
    "id": "R4-2",
@@ -5226,7 +5229,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "match_no": 113
   },
   {
    "id": "R4-3",
@@ -5254,7 +5260,14 @@
    "round": "R4",
    "index": 3,
    "p": [
-    null,
+    {
+     "name": "Andrew Gilding",
+     "wiki": "Andrew Gilding",
+     "country": "ENG",
+     "seed": 28,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Martin Schindler",
      "wiki": "Martin Schindler",
@@ -5435,7 +5448,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 112,
+ "table_matches": 114,
  "prize_money": {
   "W": 1000000,
   "F": 400000,

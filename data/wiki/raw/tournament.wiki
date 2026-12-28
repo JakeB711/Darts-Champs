@@ -1071,9 +1071,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''112''' || 3 || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|Ryan Joyce|avg=}} ||  ||  ||  ||  ||  ||  || 
 |- style="border-top:2px solid #a2a9b1;"
-| '''113''' || rowspan="2" | 4 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''113''' || rowspan="2" | 4 || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''114''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''114''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Cor Dekker|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -1676,11 +1676,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 1
 
 | RD3-seed01 = Q
-| RD3-team01 = {{PDCFlag|Archie Self|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Archie Self|avg=92.19}}
+| RD3-score01= 2
 | RD3-seed02 = 28
-| RD3-team02 = {{PDCFlag|Andrew Gilding|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Andrew Gilding|avg=96.64}}
+| RD3-score02= 4
 | RD3-seed03 = 12
 | RD3-team03 = {{PDCFlag|Martin Schindler|avg=98.98}}
 | RD3-score03= 4
@@ -1688,8 +1688,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Krzysztof Ratajski|avg=101.96}}
 | RD3-score04= 2
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag|flag=ENG|avg=}}
+| RD4-seed01 = 28
+| RD4-team01 = {{PDCFlag|Andrew Gilding|avg=}}
 | RD4-score01=
 | RD4-seed02 = 12
 | RD4-team02 = {{PDCFlag|Martin Schindler|avg=}}
