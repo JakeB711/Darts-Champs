@@ -259,7 +259,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Peter Wright (darts player)|Peter Wright]]|SCO}} ''(first round)''
 # {{flagathlete|[[Michael Smith (darts player)|Michael Smith]]|ENG}} ''(second round)''
 # {{flagathlete|[[Karel Sedláček]]|CZE}} ''(second round)''
-# '''{{flagathlete|[[Justin Hood (darts player)|Justin Hood]]|ENG}}'''
+# {{flagathlete|[[Justin Hood (darts player)|Justin Hood]]|ENG}} ''(third round)''
 # {{flagathlete|[[Jeffrey de Graaf]]|SWE}} ''(second round)''
 
 {{col-3}}
@@ -345,7 +345,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[Rusty-Jake Rodriguez]]|AUT}} ''(first round)''
 * {{flagathlete|[[Motomu Sakai]]|JPN}} ''(first round)''
 * {{flagathlete|[[Jesús Sálate]]|ARG}} ''(first round)''
-* '''{{flagathlete|[[Archie Self]]|ENG}}'''
+* {{flagathlete|[[Archie Self]]|ENG}} ''(third round)''
 * {{flagathlete|[[Adam Sevada]]|USA}} ''(second round)''
 * {{flagathlete|[[Fallon Sherrock]]|ENG}} ''(first round)''
 * {{flagathlete|[[Raymond Smith (darts player)|Raymond Smith]]|AUS}} ''(second round)''
