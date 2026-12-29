@@ -1237,8 +1237,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed1  = 
 | RD1-team1  = {{PDCFlag||avg=}}
 | RD1-score1 = 
-| RD1-seed2  = 
-| RD1-team2  = {{PDCFlag|flag=ENG|avg=}}
+| RD1-seed2  = 24
+| RD1-team2  = {{PDCFlag|Rob Cross|avg=}}
 | RD1-score2 = 
 | RD1-seed3  = 
 | RD1-team3  = {{PDCFlag||avg=}}
@@ -2156,6 +2156,12 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|[[Rob Cross]]
+| style="text-align:center" |4
+| style="text-align:center" |103.48
+|[[Beau Greaves]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Gary Anderson (darts player)|Gary Anderson]] 
 | rowspan=5 style="text-align:center" |3
 | style="text-align:center" |103.23
@@ -2172,7 +2178,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Ritchie Edhouse]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Rob Cross]]
+|Rob Cross (2)
 | style="text-align:center" |102.18 
 |[[Callan Rydz]]
 | style="background:#CCFFCC;" |'''Won'''
