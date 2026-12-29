@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T13:27:50Z",
+ "fetched_at": "2026-12-29T13:38:45Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393855424,
+ "revid": 1393856343,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5251,6 +5251,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-29",
@@ -5661,7 +5665,7 @@
   },
   {
    "player": "",
-   "text": "It was the first nine-darter at Alexandra Palace in two years and the 17th in tournament history."
+   "text": "It was the first nine-darter at Alexandra Palace in two years, the 17th in tournament history, and the first from a German player."
   }
  ]
 }
