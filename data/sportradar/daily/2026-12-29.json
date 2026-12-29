@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-29",
+ "fetched_at": "2026-12-29T12:00:37Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222312",
+   "start_time": "2026-12-29T12:45:00+00:00",
+   "round": "round_of_32",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:867971",
+     "name": "Crabtree, Cam",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:761316",
+     "name": "Leung, Man Lok",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222324",
+   "start_time": "2026-12-29T14:15:00+00:00",
+   "round": "round_of_32",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:83171",
+     "name": "Hopp, Max",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:46125",
+     "name": "Chisnall, Dave",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222316",
+   "start_time": "2026-12-29T15:45:00+00:00",
+   "round": "round_of_32",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:70916",
+     "name": "Bunting, Stephen",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:26108",
+     "name": "van Barneveld, Raymond",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222322",
+   "start_time": "2026-12-29T19:15:00+00:00",
+   "round": "round_of_32",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:26280",
+     "name": "van Gerwen, Michael",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:260881",
+     "name": "Joyce, Ryan",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222320",
+   "start_time": "2026-12-29T20:45:00+00:00",
+   "round": "round_of_16",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:320253",
+     "name": "Greaves, Beau",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:245555",
+     "name": "Cross, Rob",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222318",
+   "start_time": "2026-12-29T22:15:00+00:00",
+   "round": "round_of_16",
+   "best_of": 7,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:862105",
+     "name": "Littler, Luke",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:256299",
+     "name": "Dekker, Cor",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}
