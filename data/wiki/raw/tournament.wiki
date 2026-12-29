@@ -298,7 +298,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|30}} {{flagathlete|[[Darryl Pilgrim]]|ENG}} ''(first round)''
 {{seeds|31}} {{flagathlete|[[Jimmy van Schie]]|NED}} ''(first round)''
 {{seeds|32}} {{flagathlete|[[Ian White (darts player)|Ian White]]|ENG}} ''(second round)''
-{{seeds|33}} '''{{flagathlete|[[Raymond van Barneveld]]|NED}}'''
+{{seeds|33}} {{flagathlete|[[Raymond van Barneveld]]|NED}} ''(third round)''
 {{seeds|34}} {{flagathlete|[[Lukas Wenig]]|GER}} ''(second round)''
 {{seeds|35}} {{flagathlete|[[Jim Long (darts player)|Jim Long]]|CAN}} ''(first round)''
 {{seeds|36}} {{flagathlete|[[Adam Gawlas]]|CZE}} ''(third round)''
@@ -1896,17 +1896,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team02 = {{PDCFlag|Niels Zonneveld|avg=99.94}}
 | RD3-score02= 1
 | RD3-seed03 = 10
-| RD3-team03 = {{PDCFlag|Stephen Bunting|avg=}}
-| RD3-score03=
+| RD3-team03 = {{PDCFlag|Stephen Bunting|avg=98.32}}
+| RD3-score03= 4
 | RD3-seed04 = &nbsp;
-| RD3-team04 = {{PDCFlag|Raymond van Barneveld|avg=}}
-| RD3-score04=
+| RD3-team04 = {{PDCFlag|Raymond van Barneveld|avg=92.79}}
+| RD3-score04= 1
 
 | RD4-seed01 = 7
 | RD4-team01 = {{PDCFlag|Ross Smith|avg=}}
 | RD4-score01=
-| RD4-seed02 =
-| RD4-team02 = {{PDCFlag||avg=}}
+| RD4-seed02 = 10
+| RD4-team02 = {{PDCFlag|Stephen Bunting|avg=}}
 | RD4-score02=
 }}
 
@@ -2250,7 +2250,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 8 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 9 || 2 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-

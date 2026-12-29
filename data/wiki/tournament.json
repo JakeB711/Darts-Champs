@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T16:44:18Z",
+ "fetched_at": "2026-12-29T16:55:11Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393880747,
+ "revid": 1393881089,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5542,7 +5542,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Stephen Bunting",
+     "wiki": "Stephen Bunting",
+     "country": "ENG",
+     "seed": 10,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
