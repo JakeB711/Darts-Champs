@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T21:28:10Z",
+ "fetched_at": "2026-12-29T21:50:14Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393920535,
+ "revid": 1393925164,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5443,7 +5443,7 @@
      "wiki": "Beau Greaves",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 90.96,
      "bold": false
     },
     {
@@ -5451,13 +5451,13 @@
      "wiki": "Rob Cross",
      "country": "ENG",
      "seed": 24,
-     "avg": null,
+     "avg": 103.48,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    4
    ],
    "sets": [
     [
@@ -5475,6 +5475,14 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
     ]
    ],
    "date": "2026-12-29",
