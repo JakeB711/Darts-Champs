@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T20:01:27Z",
+ "fetched_at": "2026-12-29T20:12:19Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -3553,7 +3553,7 @@
   },
   "jimmy-van-schie": {
    "wiki_title": "Jimmy van Schie",
-   "revid": 1393758527,
+   "revid": 1393908507,
    "nickname": "\"The Dutch Sequoia\"",
    "birth_date": "1993-10-02",
    "birth_place": "Breda, Netherlands",
@@ -3563,27 +3563,39 @@
    "timeline": {
     "years": [
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
+     {
+      "event": "World Championship",
+      "results": [
+       "DNQ",
+       "DNQ",
+       "1R"
+      ]
+     },
      {
       "event": "World Masters",
       "results": [
        "Prel.",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
       "event": "UK Open",
       "results": [
        "3R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
       "event": "Season-end ranking (PDC)",
       "results": [
        "163",
+       "88",
        ""
       ]
      }
@@ -6727,7 +6739,7 @@
   },
   "archie-self": {
    "wiki_title": "Archie Self",
-   "revid": 1393741672,
+   "revid": 1393908754,
    "nickname": "The Archer",
    "birth_date": "2009-11-17",
    "hometown": "Thatcham, England",
@@ -6758,6 +6770,13 @@
       "event": "World Youth Championship",
       "results": [
        "4R",
+       ""
+      ]
+     },
+     {
+      "event": "Season-end ranking (PDC)",
+      "results": [
+       "98",
        ""
       ]
      }
