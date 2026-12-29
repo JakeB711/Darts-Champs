@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T22:56:08Z",
+ "fetched_at": "2026-12-29T23:07:20Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -350,7 +350,7 @@
   },
   "maik-kuivenhoven": {
    "wiki_title": "Maik Kuivenhoven",
-   "revid": 1391276882,
+   "revid": 1393936109,
    "birth_date": "1988-09-25",
    "birth_place": "Naaldwijk, Netherlands",
    "darts": "25g Bull's NL Signature",
@@ -477,7 +477,7 @@
        "96",
        "75",
        "113",
-       "",
+       "63",
        ""
       ]
      }
@@ -1559,7 +1559,7 @@
   },
   "cor-dekker": {
    "wiki_title": "Cor Dekker",
-   "revid": 1393927660,
+   "revid": 1393936326,
    "nickname": "\"The Sheriff\"",
    "birth_date": "1987-10-09",
    "birth_place": "Bovenkarspel, Netherlands",
@@ -1650,7 +1650,7 @@
   },
   "ian-white": {
    "wiki_title": "Ian White (darts player)",
-   "revid": 1392546248,
+   "revid": 1393936054,
    "nickname": "\"Diamond\"",
    "birth_date": "1970-08-17",
    "birth_place": "Runcorn, England",
@@ -1895,7 +1895,7 @@
        "64",
        "49",
        "52",
-       "",
+       "64",
        ""
       ]
      }
@@ -2072,7 +2072,7 @@
   },
   "connor-scutt": {
    "wiki_title": "Connor Scutt",
-   "revid": 1392563424,
+   "revid": 1393936312,
    "nickname": "\"The Sniper\"",
    "birth_date": "1996-04-15",
    "birth_place": "Carshalton, England",
@@ -2171,7 +2171,7 @@
        "69",
        "62",
        "49",
-       "",
+       "60",
        ""
       ]
      }
@@ -5032,7 +5032,7 @@
   },
   "ritchie-edhouse": {
    "wiki_title": "Ritchie Edhouse",
-   "revid": 1393742637,
+   "revid": 1393936548,
    "nickname": "\"Madhouse\"",
    "birth_date": "1983-04-19",
    "birth_place": "Basildon, Essex, England",
@@ -5185,7 +5185,7 @@
        "58",
        "28",
        "27",
-       "",
+       "57",
        ""
       ]
      }
@@ -11920,7 +11920,7 @@
   },
   "lukas-wenig": {
    "wiki_title": "Lukas Wenig",
-   "revid": 1392866137,
+   "revid": 1393936189,
    "nickname": "Luu",
    "birth_date": "1994-09-18",
    "birth_place": "Marburg, Germany",
@@ -11995,7 +11995,7 @@
        "174",
        "102",
        "63",
-       "",
+       "62",
        ""
       ]
      }
@@ -14654,7 +14654,7 @@
   },
   "richard-veenstra": {
    "wiki_title": "Richard Veenstra",
-   "revid": 1392406293,
+   "revid": 1393936231,
    "nickname": "\"Flyers\"",
    "birth_date": "1981-07-10",
    "birth_place": "Ossenzijl, Netherlands",
@@ -14733,7 +14733,7 @@
        "71",
        "47",
        "57",
-       "",
+       "61",
        ""
       ]
      }
@@ -15283,7 +15283,7 @@
   },
   "keane-barry": {
    "wiki_title": "Keane Barry",
-   "revid": 1393064800,
+   "revid": 1393936479,
    "nickname": "\"Dynamite\"",
    "birth_date": "2002-06-25",
    "birth_place": "Duleek, County Meath, Ireland",
@@ -15439,7 +15439,7 @@
        "41",
        "50",
        "58",
-       "",
+       "59",
        ""
       ]
      }

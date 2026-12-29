@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T22:56:08Z",
+ "fetched_at": "2026-12-29T23:07:20Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393934606,
+ "revid": 1393937022,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5412,7 +5412,7 @@
      "wiki": "Luke Littler",
      "country": "ENG",
      "seed": 1,
-     "avg": null,
+     "avg": 103.46,
      "bold": false
     },
     {
@@ -5420,13 +5420,13 @@
      "wiki": "Cor Dekker",
      "country": "NOR",
      "seed": null,
-     "avg": null,
+     "avg": 90.79,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    1
    ],
    "sets": [
     [
@@ -5444,6 +5444,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-29",
@@ -5688,7 +5692,14 @@
    "round": "QF",
    "index": 0,
    "p": [
-    null,
+    {
+     "name": "Luke Littler",
+     "wiki": "Luke Littler",
+     "country": "ENG",
+     "seed": 1,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Rob Cross",
      "wiki": "Rob Cross",
