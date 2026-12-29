@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:17:53Z",
+ "fetched_at": "2026-12-29T19:28:44Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5494,7 +5494,7 @@
   },
   "adam-gawlas": {
    "wiki_title": "Adam Gawlas",
-   "revid": 1393538308,
+   "revid": 1393903064,
    "nickname": "\"Flawlas\"",
    "birth_date": "2002-02-18",
    "birth_place": "Třinec, Czech Republic",
@@ -5609,7 +5609,7 @@
        "61",
        "76",
        "141",
-       "",
+       "84",
        ""
       ]
      }
@@ -5688,7 +5688,7 @@
   },
   "charlie-manby": {
    "wiki_title": "Charlie Manby",
-   "revid": 1392700026,
+   "revid": 1393902856,
    "nickname": "\"Champagne\"",
    "birth_date": "2005-08-04",
    "birth_place": "Huddersfield, England",
@@ -5746,8 +5746,8 @@
      {
       "event": "Season-end ranking (PDC)",
       "results": [
-       "–",
        "81",
+       "72",
        ""
       ]
      }
@@ -7359,7 +7359,7 @@
   },
   "mario-vandenbogaerde": {
    "wiki_title": "Mario Vandenbogaerde",
-   "revid": 1393253609,
+   "revid": 1393902522,
    "nickname": "\"Super Mario\"",
    "birth_date": "1973-06-01",
    "birth_place": "Ypres, Belgium",
@@ -7427,7 +7427,7 @@
        "67",
        "89",
        "64",
-       "",
+       "69",
        ""
       ]
      }
@@ -11104,7 +11104,7 @@
   },
   "rob-owen": {
    "wiki_title": "Robert Owen (darts player)",
-   "revid": 1393143053,
+   "revid": 1393902143,
    "nickname": "\"Stack Attack\"",
    "birth_date": "1984-09-23",
    "birth_place": "Ogmore Valley, Wales",
@@ -11191,7 +11191,7 @@
        "116",
        "59",
        "63",
-       "",
+       "67",
        ""
       ]
      }
@@ -15525,7 +15525,7 @@
   },
   "ryan-joyce": {
    "wiki_title": "Ryan Joyce",
-   "revid": 1393885882,
+   "revid": 1393901820,
    "nickname": "\"Relentless\"",
    "birth_date": "1985-09-20",
    "birth_place": "Newcastle, England",
@@ -15542,7 +15542,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -15556,7 +15557,8 @@
        "1R",
        "2R",
        "4R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -15570,7 +15572,8 @@
        "",
        "",
        "Prel.",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -15584,7 +15587,8 @@
        "3R",
        "3R",
        "6R",
-       "5R"
+       "5R",
+       ""
       ]
      },
      {
@@ -15598,7 +15602,8 @@
        "DNQ",
        "1R",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -15612,7 +15617,8 @@
        "DNQ",
        "SF",
        "1R",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -15626,7 +15632,8 @@
        "",
        "",
        "QF",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -15640,7 +15647,8 @@
        "DNQ",
        "2R",
        "DNQ",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -15654,7 +15662,8 @@
        "SF",
        "QF",
        "2R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -15668,7 +15677,8 @@
        "DNQ",
        "DNQ",
        "DNQ",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -15682,6 +15692,7 @@
        "37",
        "33",
        "24",
+       "",
        ""
       ]
      }
@@ -17114,7 +17125,7 @@
   },
   "robert-owen": {
    "wiki_title": "Robert Owen (darts player)",
-   "revid": 1393143053,
+   "revid": 1393902143,
    "nickname": "\"Stack Attack\"",
    "birth_date": "1984-09-23",
    "birth_place": "Ogmore Valley, Wales",
@@ -17201,7 +17212,7 @@
        "116",
        "59",
        "63",
-       "",
+       "67",
        ""
       ]
      }
