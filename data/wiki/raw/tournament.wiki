@@ -1052,7 +1052,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''109''' || rowspan="3" | 3 || {{PDCFlag|Cam Crabtree|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|1}} ||  ||  || 
+| '''109''' || rowspan="3" | 3 || {{PDCFlag|Cam Crabtree|avg=}} ||  || {{PDCFlag|Man Lok Leung|avg=}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|2|3}} ||  || 
 |-
 | '''110''' || {{PDCFlag|Max Hopp|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
