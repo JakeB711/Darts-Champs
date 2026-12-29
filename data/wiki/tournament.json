@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T13:49:34Z",
+ "fetched_at": "2026-12-29T14:00:34Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393857879,
+ "revid": 1393859531,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5223,7 +5223,7 @@
      "wiki": "Cam Crabtree",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 93.58,
      "bold": false
     },
     {
@@ -5231,13 +5231,13 @@
      "wiki": "Man Lok Leung",
      "country": "HKG",
      "seed": null,
-     "avg": null,
+     "avg": 88.53,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    2
    ],
    "sets": [
     [
@@ -5259,6 +5259,10 @@
     [
      2,
      3
+    ],
+    [
+     3,
+     0
     ]
    ],
    "date": "2026-12-29",
@@ -5507,7 +5511,14 @@
      "avg": null,
      "bold": false
     },
-    null
+    {
+     "name": "Cam Crabtree",
+     "wiki": "Cam Crabtree",
+     "country": "ENG",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
