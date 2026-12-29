@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T16:22:38Z",
+ "fetched_at": "2026-12-29T16:44:18Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393877816,
+ "revid": 1393880747,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5140,7 +5140,7 @@
      "wiki": "Stephen Bunting",
      "country": "ENG",
      "seed": 10,
-     "avg": null,
+     "avg": 98.32,
      "bold": false
     },
     {
@@ -5148,13 +5148,13 @@
      "wiki": "Raymond van Barneveld",
      "country": "NED",
      "seed": null,
-     "avg": null,
+     "avg": 92.79,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    1
    ],
    "sets": [
     [
@@ -5164,6 +5164,14 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     3
     ],
     [
      3,
