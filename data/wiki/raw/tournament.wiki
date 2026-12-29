@@ -1054,7 +1054,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''109''' || rowspan="3" | 3 || {{PDCFlag|Cam Crabtree|avg=93.58|b=1}} || {{dart score|4|2}} || {{PDCFlag|Man Lok Leung|avg=88.53}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}} || {{n/a}}
 |-
-| '''110''' || {{PDCFlag|Max Hopp|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} || {{dart score|3|1}} ||  ||  ||  ||  ||  || 
+| '''110''' || {{PDCFlag|Max Hopp|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} || {{dart score|3|1}} || {{dart score|1|3}} ||  ||  ||  ||  || 
 |-
 | '''111''' || {{PDCFlag|Stephen Bunting|avg=}} ||  || {{PDCFlag|Raymond van Barneveld|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
