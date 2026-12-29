@@ -1097,11 +1097,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''115''' || rowspan="3" | 4 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''115''' || rowspan="3" | 4 || {{PDCFlag|Alan Soutar|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''116''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''116''' || {{PDCFlag|Andrew Gilding|avg=}} ||  || {{PDCFlag|Martin Schindler|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''117''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''117''' || {{PDCFlag|Daryl Gurney|avg=}} ||  || {{PDCFlag|Gary Anderson|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
