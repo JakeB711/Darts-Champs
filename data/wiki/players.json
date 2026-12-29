@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:28:44Z",
+ "fetched_at": "2026-12-29T19:39:29Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -156,7 +156,7 @@
   },
   "christian-kist": {
    "wiki_title": "Christian Kist",
-   "revid": 1391356797,
+   "revid": 1393903588,
    "nickname": "\"The Lipstick\"",
    "birth_date": "1986-04-21",
    "birth_place": "Mariënberg, Netherlands",
@@ -339,7 +339,7 @@
        "87",
        "91",
        "131",
-       "",
+       "80",
        ""
       ]
      }
@@ -5184,7 +5184,7 @@
   },
   "darius-labanauskas": {
    "wiki_title": "Darius Labanauskas",
-   "revid": 1392109337,
+   "revid": 1393903364,
    "nickname": "\"Lucky D\"",
    "birth_date": "1976-07-26",
    "birth_place": "Kaunas, Lithuanian SSR , (now Lithuania)",
@@ -5201,7 +5201,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -5213,6 +5214,7 @@
        "1R",
        "2R",
        "DNQ",
+       "1R",
        "1R",
        "1R"
       ]
@@ -5227,7 +5229,8 @@
        "",
        "",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -5240,7 +5243,8 @@
        "4R",
        "DNQ",
        "2R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -5253,6 +5257,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -5261,6 +5266,7 @@
       "results": [
        "DNQ",
        "1R",
+       "",
        "",
        "",
        "",
@@ -5279,7 +5285,8 @@
        "",
        "",
        "",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -5292,7 +5299,8 @@
        "RR",
        "RR",
        "RR",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -5300,6 +5308,7 @@
       "results": [
        "DNQ",
        "2R",
+       "",
        "",
        "",
        "",
@@ -5318,6 +5327,7 @@
        "74",
        "140",
        "88",
+       "86",
        ""
       ]
      }
@@ -15525,7 +15535,7 @@
   },
   "ryan-joyce": {
    "wiki_title": "Ryan Joyce",
-   "revid": 1393901820,
+   "revid": 1393903780,
    "nickname": "\"Relentless\"",
    "birth_date": "1985-09-20",
    "birth_place": "Newcastle, England",
