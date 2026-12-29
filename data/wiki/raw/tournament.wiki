@@ -228,7 +228,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|3|7}} {{flagathlete|[[Gerwyn Price]]|WAL}} ''(first round)''
 {{seeds|4|3}} '''{{flagathlete|[[Luke Humphries]]|ENG}}'''
 {{seeds|5|4}} {{flagathlete|[[Jonny Clayton]]|WAL}} ''(first round)''
-{{seeds|6|8}} '''{{flagathlete|[[Michael van Gerwen]]|NED}}'''
+{{seeds|6|8}} {{flagathlete|[[Michael van Gerwen]]|NED}} ''(third round)''
 {{seeds|7|6}} '''{{flagathlete|[[Ross Smith (darts player)|Ross Smith]]|ENG}}'''
 {{seeds|8|2}} {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
 {{seeds|9|2}} {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
@@ -1073,7 +1073,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''112''' || 3 || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|Ryan Joyce|avg=}} || {{dart score|1|3}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|1}} ||  || 
+| '''112''' || 3 || {{PDCFlag|Michael van Gerwen|avg=89.99}} || {{dart score|2|4}} || {{PDCFlag|Ryan Joyce|avg=92.29|b=1}} || {{dart score|1|3}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{n/a}}
 |- style="border-top:2px solid #a2a9b1;"
 | '''113''' || rowspan="2" | 4 || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -1256,7 +1256,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team7  = {{PDCFlag||avg=}}
 | RD1-score7 = 
 | RD1-seed8  = 
-| RD1-team8  = {{PDCFlag||avg=}}
+| RD1-team8  = {{PDCFlag|flag=ENG|avg=}}
 | RD1-score8 = 
 
 | RD2-seed1  = 
@@ -2100,11 +2100,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score08= 3
 
 | RD3-seed01 = 6
-| RD3-team01 = {{PDCFlag|Michael van Gerwen|avg=}}
-| RD3-score01=
+| RD3-team01 = {{PDCFlag|Michael van Gerwen|avg=89.99}}
+| RD3-score01= 2
 | RD3-seed02 = 27
-| RD3-team02 = {{PDCFlag|Ryan Joyce|avg=}}
-| RD3-score02=
+| RD3-team02 = {{PDCFlag|Ryan Joyce|avg=92.29}}
+| RD3-score02= 4
 | RD3-seed03 = &nbsp;
 | RD3-team03 = {{PDCFlag|Max Hopp|avg=88.19}}
 | RD3-score03= 2
@@ -2112,8 +2112,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Dave Chisnall|avg=93.52}}
 | RD3-score04= 4
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag||avg=}}
+| RD4-seed01 = 27
+| RD4-team01 = {{PDCFlag|Ryan Joyce|avg=}}
 | RD4-score01=
 | RD4-seed02 = &nbsp;
 | RD4-team02 = {{PDCFlag|Dave Chisnall|avg=}}
@@ -2250,7 +2250,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 9 || 2 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 3 || 0 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-

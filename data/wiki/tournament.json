@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T20:23:13Z",
+ "fetched_at": "2026-12-29T20:34:08Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393910111,
+ "revid": 1393912074,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5300,7 +5300,7 @@
      "wiki": "Michael van Gerwen",
      "country": "NED",
      "seed": 6,
-     "avg": null,
+     "avg": 89.99,
      "bold": false
     },
     {
@@ -5308,13 +5308,13 @@
      "wiki": "Ryan Joyce",
      "country": "ENG",
      "seed": 27,
-     "avg": null,
+     "avg": 92.29,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    4
    ],
    "sets": [
     [
@@ -5336,6 +5336,10 @@
     [
      3,
      1
+    ],
+    [
+     2,
+     3
     ]
    ],
    "date": "2026-12-29",
@@ -5614,7 +5618,14 @@
    "round": "R4",
    "index": 7,
    "p": [
-    null,
+    {
+     "name": "Ryan Joyce",
+     "wiki": "Ryan Joyce",
+     "country": "ENG",
+     "seed": 27,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Dave Chisnall",
      "wiki": "Dave Chisnall",
