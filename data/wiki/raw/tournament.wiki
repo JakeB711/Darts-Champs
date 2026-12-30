@@ -1248,8 +1248,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed4  = 28
 | RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
 | RD1-score4 = 
-| RD1-seed5  = 
-| RD1-team5  = {{PDCFlag||avg=}}
+| RD1-seed5  = 18
+| RD1-team5  = {{PDCFlag|Gary Anderson|avg=}}
 | RD1-score5 = 
 | RD1-seed6  = 
 | RD1-team6  = {{PDCFlag|flag=ENG|avg=}}
@@ -2224,6 +2224,12 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|Gary Anderson (2)
+| style="text-align:center" |4
+| style="text-align:center" |100.82
+|[[Daryl Gurney]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Max Hopp]]
 | style="text-align:center" |2
 | style="text-align:center" |100.64
@@ -2269,7 +2275,7 @@ This table shows the number of players by country in the tournament. A total of 
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 1 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 2 || 1 || 0 || 0
+| align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 2 || 2 || 0 || 0
 |-
 | align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
