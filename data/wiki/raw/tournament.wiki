@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 |nine_dart=[[Martin Schindler]]}}
@@ -1123,7 +1123,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Stephen Bunting|avg=}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|0}} ||  ||  || 
+| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Stephen Bunting|avg=}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|1}} ||  || 
 |-
 | '''119''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
