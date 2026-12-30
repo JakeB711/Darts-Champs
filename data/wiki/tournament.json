@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-29T23:07:20Z",
+ "fetched_at": "2026-12-30T11:23:09Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1393937022,
+ "revid": 1394013934,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5536,7 +5536,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-30",
+   "time": "19:00",
+   "match_no": 119
   },
   {
    "id": "R4-4",
@@ -5626,7 +5629,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-30",
+   "time": "19:00",
+   "match_no": 118
   },
   {
    "id": "R4-7",
@@ -5685,7 +5691,10 @@
     null,
     null
    ],
-   "sets": null
+   "sets": null,
+   "date": "2026-12-30",
+   "time": "19:00",
+   "match_no": 120
   },
   {
    "id": "QF-1",
@@ -5803,7 +5812,7 @@
  "bracket_order_reliable": true,
  "notes": [],
  "bracket_blocks": 9,
- "table_matches": 117,
+ "table_matches": 120,
  "prize_money": {
   "W": 1000000,
   "F": 400000,
