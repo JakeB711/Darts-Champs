@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:30:31Z",
+ "fetched_at": "2026-12-30T21:41:25Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -7489,7 +7489,7 @@
   },
   "karel-sedlacek": {
    "wiki_title": "Karel Sedláček",
-   "revid": 1393529696,
+   "revid": 1394119426,
    "nickname": "\"Evil Charlie\"",
    "birth_date": "1979-02-17",
    "birth_place": "Náchod, Czechoslovakia",
@@ -7652,7 +7652,7 @@
        "108",
        "66",
        "68",
-       "",
+       "36",
        ""
       ]
      }
@@ -10450,7 +10450,7 @@
   },
   "michael-smith": {
    "wiki_title": "Michael Smith (darts player)",
-   "revid": 1392892898,
+   "revid": 1394119468,
    "nickname": "Bully Boy",
    "birth_date": "1990-09-18",
    "birth_place": "St Helens, Merseyside, England",
@@ -10812,7 +10812,7 @@
        "3",
        "2",
        "32",
-       "",
+       "37",
        ""
       ]
      }
