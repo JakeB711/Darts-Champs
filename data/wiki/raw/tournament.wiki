@@ -1257,7 +1257,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed6  = 7
 | RD1-team6  = {{PDCFlag|Ross Smith|avg=}}
 | RD1-score6 = 
-| RD1-seed7  = &nbsp;
+| RD1-seed7  = 56
 | RD1-team7  = {{PDCFlag|Alan Soutar|avg=}}
 | RD1-score7 = 
 | RD1-seed8  = 

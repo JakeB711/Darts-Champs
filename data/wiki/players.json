@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:52:16Z",
+ "fetched_at": "2026-12-30T22:03:10Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -5796,7 +5796,7 @@
   },
   "jermaine-wattimena": {
    "wiki_title": "Jermaine Wattimena",
-   "revid": 1394120846,
+   "revid": 1394121012,
    "nickname": "\"The Machine Gun\"",
    "birth_date": "1988-03-09",
    "birth_place": "Westervoort, Netherlands",
@@ -8418,7 +8418,7 @@
   },
   "peter-wright": {
    "wiki_title": "Peter Wright (darts player)",
-   "revid": 1392911348,
+   "revid": 1394121076,
    "nickname": "\"Snakebite\"",
    "birth_date": "1970-03-10",
    "birth_place": "Livingston, West Lothian, Scotland",
@@ -8447,7 +8447,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -8472,7 +8473,8 @@
        "3R",
        "2R",
        "QF",
-       "2R"
+       "2R",
+       "1R"
       ]
      },
      {
@@ -8497,7 +8499,8 @@
        "SF",
        "QF",
        "2R",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -8522,7 +8525,8 @@
        "6R",
        "6R",
        "4R",
-       "5R"
+       "5R",
+       ""
       ]
      },
      {
@@ -8547,7 +8551,8 @@
        "2R",
        "1R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8572,7 +8577,8 @@
        "QF",
        "1R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8597,7 +8603,8 @@
        "W",
        "1R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8622,7 +8629,8 @@
        "RR",
        "RR",
        "DNQ",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8647,7 +8655,8 @@
        "DNQ",
        "1R",
        "2R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8672,6 +8681,7 @@
        "8th",
        "8th",
        "DNP",
+       "DNP",
        "DNP"
       ]
      },
@@ -8691,6 +8701,7 @@
        "RR",
        "F",
        "F",
+       "",
        "",
        "",
        "",
@@ -8722,7 +8733,8 @@
        "F",
        "SF",
        "2R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8747,7 +8759,8 @@
        "SF",
        "SF",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -8756,6 +8769,7 @@
        "DNQ",
        "DNQ",
        "1R",
+       "",
        "",
        "",
        "",
@@ -8797,6 +8811,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -8822,6 +8837,7 @@
        "8",
        "12",
        "31",
+       "45",
        ""
       ]
      }
@@ -8900,7 +8916,7 @@
   },
   "daryl-gurney": {
    "wiki_title": "Daryl Gurney",
-   "revid": 1394083585,
+   "revid": 1394121534,
    "nickname": "\"Superchin\"",
    "birth_date": "1986-03-22",
    "birth_place": "Derry, Northern Ireland",
@@ -8923,7 +8939,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -8942,7 +8959,8 @@
        "2R",
        "4R",
        "3R",
-       "2R"
+       "2R",
+       "4R"
       ]
      },
      {
@@ -8961,7 +8979,8 @@
        "DNQ",
        "QF",
        "Prel.",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -8980,7 +8999,8 @@
        "4R",
        "4R",
        "4R",
-       "6R"
+       "6R",
+       ""
       ]
      },
      {
@@ -8999,7 +9019,8 @@
        "QF",
        "1R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -9018,7 +9039,8 @@
        "1R",
        "2R",
        "2R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -9037,7 +9059,8 @@
        "2R",
        "2R",
        "QF",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -9056,7 +9079,8 @@
        "",
        "",
        "RR",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -9075,7 +9099,8 @@
        "1R",
        "3R",
        "QF",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -9094,6 +9119,7 @@
        "",
        "",
        "",
+       "",
        ""
       ]
      },
@@ -9107,6 +9133,7 @@
        "DNQ",
        "RR",
        "RR",
+       "",
        "",
        "",
        "",
@@ -9132,7 +9159,8 @@
        "RR",
        "DNQ",
        "W",
-       "SF"
+       "SF",
+       ""
       ]
      },
      {
@@ -9151,7 +9179,8 @@
        "",
        "QF",
        "DNQ",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -9170,7 +9199,8 @@
        "26",
        "25",
        "23",
-       "31"
+       "31",
+       ""
       ]
      }
     ]
@@ -11740,7 +11770,7 @@
   },
   "stephen-bunting": {
    "wiki_title": "Stephen Bunting",
-   "revid": 1394093443,
+   "revid": 1394122181,
    "nickname": "\"The Bullet\"",
    "birth_date": "1985-04-09",
    "birth_place": "Liverpool, Merseyside, England",
@@ -11750,141 +11780,253 @@
    "walk_on": "\"Titanium\" by David Guetta featuring Sia",
    "timeline": {
     "years": [
+     "2012",
+     "2013",
      "2014",
      "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
-      "event": "Sydney Masters",
+      "event": "World Championship",
       "results": [
-       "F",
+       "",
+       "",
+       "",
        "QF",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "Dubai Masters",
-      "results": [
-       "DNP",
-       "QF",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "Perth Masters",
-      "results": [
-       "DNP",
+       "2R",
        "1R",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "Japan Masters",
-      "results": [
-       "NH",
-       "QF",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "Auckland Masters",
-      "results": [
-       "NH",
        "1R",
-       "",
-       "",
-       ""
-      ]
-     },
-     {
-      "event": "Bahrain Masters",
-      "results": [
-       "",
-       "",
-       "DNP",
-       "W",
-       "QF"
-      ]
-     },
-     {
-      "event": "Nordic Masters",
-      "results": [
-       "",
-       "",
-       "QF",
-       "W",
-       "1R"
-      ]
-     },
-     {
-      "event": "Poland Masters",
-      "results": [
-       "",
-       "",
-       "QF",
-       "F",
-       "NH"
-      ]
-     },
-     {
-      "event": "Dutch Masters",
-      "results": [
-       "",
-       "",
-       "DNP",
-       "F",
-       "NH"
-      ]
-     },
-     {
-      "event": "US Masters",
-      "results": [
-       "",
-       "",
-       "DNP",
-       "1R",
-       "QF"
-      ]
-     },
-     {
-      "event": "Australian Masters",
-      "results": [
-       "",
-       "",
-       "DNP",
+       "2R",
+       "4R",
        "SF",
-       "QF"
-      ]
-     },
-     {
-      "event": "New Zealand Masters",
-      "results": [
-       "",
-       "",
-       "DNP",
+       "2R",
        "QF",
-       "1R"
+       "4R",
+       "SF",
+       "3R",
+       "4R"
       ]
      },
      {
-      "event": "Saudi Masters",
+      "event": "World Masters",
+      "results": [
+       "NH",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "1R",
+       "DNQ",
+       "DNQ",
+       "QF",
+       "DNQ",
+       "1R",
+       "1R",
+       "2R",
+       "W",
+       "QF",
+       "2R",
+       ""
+      ]
+     },
+     {
+      "event": "UK Open",
+      "results": [
+       "2R",
+       "4R",
+       "4R",
+       "SF",
+       "5R",
+       "2R",
+       "4R",
+       "4R",
+       "6R",
+       "4R",
+       "5R",
+       "4R",
+       "QF",
+       "4R",
+       "6R",
+       ""
+      ]
+     },
+     {
+      "event": "World Matchplay",
+      "results": [
+       "",
+       "",
+       "2R",
+       "1R",
+       "1R",
+       "1R",
+       "1R",
+       "QF",
+       "DNQ",
+       "1R",
+       "1R",
+       "1R",
+       "2R",
+       "QF",
+       "2R",
+       ""
+      ]
+     },
+     {
+      "event": "World Grand Prix",
+      "results": [
+       "",
+       "",
+       "SF",
+       "1R",
+       "2R",
+       "1R",
+       "1R",
+       "2R",
+       "WD",
+       "SF",
+       "2R",
+       "2R",
+       "1R",
+       "2R",
+       "2R",
+       ""
+      ]
+     },
+     {
+      "event": "European Championship",
+      "results": [
+       "",
+       "",
+       "QF",
+       "2R",
+       "2R",
+       "2R",
+       "1R",
+       "2R",
+       "DNQ",
+       "DNQ",
+       "1R",
+       "2R",
+       "1R",
+       "1R",
+       "QF",
+       ""
+      ]
+     },
+     {
+      "event": "Grand Slam",
+      "results": [
+       "DNQ",
+       "DNQ",
+       "QF",
+       "DNQ",
+       "DNQ",
+       "2R",
+       "2R",
+       "DNQ",
+       "DNQ",
+       "RR",
+       "DNQ",
+       "SF",
+       "2R",
+       "RR",
+       "RR",
+       ""
+      ]
+     },
+     {
+      "event": "Players Championship Finals",
+      "results": [
+       "",
+       "",
+       "2R",
+       "1R",
+       "1R",
+       "3R",
+       "QF",
+       "QF",
+       "1R",
+       "1R",
+       "1R",
+       "QF",
+       "1R",
+       "2R",
+       "QF",
+       ""
+      ]
+     },
+     {
+      "event": "Premier League",
+      "results": [
+       "DNP",
+       "DNP",
+       "DNP",
+       "8th",
+       "DNP",
+       "DNP",
+       "DNP",
+       "DNP",
+       "C",
+       "DNP",
+       "DNP",
+       "DNP",
+       "DNP",
+       "8th",
+       "5th",
+       ""
+      ]
+     },
+     {
+      "event": "World Series Finals",
       "results": [
        "",
        "",
        "",
+       "QF",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "DNQ",
+       "1R",
+       "1R",
+       "1R",
+       ""
+      ]
+     },
+     {
+      "event": "Year-end ranking",
+      "results": [
        "",
-       "QF"
+       "",
+       "24",
+       "16",
+       "19",
+       "22",
+       "17",
+       "17",
+       "17",
+       "20",
+       "24",
+       "16",
+       "5",
+       "7",
+       "",
+       ""
       ]
      }
     ]
