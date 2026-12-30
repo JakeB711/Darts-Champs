@@ -1235,9 +1235,9 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ===Finals===
 {{8TeamBracket
-| RD1='''Quarter-finals'''<br>''(best of 9 sets)''<br>1 January
-| RD2='''Semi-finals'''<br>''(best of 11 sets)''<br>2 January
-| RD3='''Final'''<br>''(best of 13 sets)''<br>3 January
+| RD1={{nowrap|1='''Quarter-finals'''<br>''(best of 9 sets)''<br>1 January}}
+| RD2={{nowrap|1='''Semi-finals'''<br>''(best of 11 sets)''<br>2 January}}
+| RD3={{nowrap|1='''Final'''<br>''(best of 13 sets)''<br>3 January}}
 | team-width  = 250
 | RD1-seed1  = 1
 | RD1-team1  = {{PDCFlag|Luke Littler|avg=}}
