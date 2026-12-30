@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 |nine_dart=[[Martin Schindler]]}}
@@ -232,7 +232,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|7|6}} '''{{flagathlete|[[Ross Smith (darts player)|Ross Smith]]|ENG}}'''
 {{seeds|8|2}} {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
 {{seeds|9|2}} {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
-{{seeds|10|6}} '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
+{{seeds|10|6}} {{flagathlete|[[Stephen Bunting]]|ENG}} ''(fourth round)''
 {{seeds|11|8}} {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
 {{seeds|12|4}} {{flagathlete|[[Martin Schindler]]|GER}} ''(fourth round)''
 {{seeds|13|3}} {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
@@ -1123,7 +1123,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Stephen Bunting|avg=}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|1}} ||  || 
+| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=95.08|b=1}} || {{dart score|4|2}} || {{PDCFlag|Stephen Bunting|avg=95.38}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |-
 | '''119''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
@@ -1254,8 +1254,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed5  = 18
 | RD1-team5  = {{PDCFlag|Gary Anderson|avg=}}
 | RD1-score5 = 
-| RD1-seed6  = 
-| RD1-team6  = {{PDCFlag|flag=ENG|avg=}}
+| RD1-seed6  = 7
+| RD1-team6  = {{PDCFlag|Ross Smith|avg=}}
 | RD1-score6 = 
 | RD1-seed7  = &nbsp;
 | RD1-team7  = {{PDCFlag|Alan Soutar|avg=}}
@@ -1908,11 +1908,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 1
 
 | RD4-seed01 = 7
-| RD4-team01 = {{PDCFlag|Ross Smith|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Ross Smith|avg=95.08}}
+| RD4-score01= 4
 | RD4-seed02 = 10
-| RD4-team02 = {{PDCFlag|Stephen Bunting|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Stephen Bunting|avg=95.38}}
+| RD4-score02= 2
 }}
 
 ===Fourth quarter===
