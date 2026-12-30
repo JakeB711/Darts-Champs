@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:41:25Z",
+ "fetched_at": "2026-12-30T21:52:16Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -2795,7 +2795,7 @@
   },
   "gabriel-clemens": {
    "wiki_title": "Gabriel Clemens",
-   "revid": 1392576904,
+   "revid": 1394120398,
    "nickname": "\"German Giant\"",
    "birth_date": "1983-08-16",
    "birth_place": "Saarlouis, West Germany",
@@ -2978,7 +2978,7 @@
        "22",
        "37",
        "47",
-       "",
+       "41",
        ""
       ]
      }
@@ -3197,7 +3197,7 @@
   },
   "jeffrey-de-graaf": {
    "wiki_title": "Jeffrey de Graaf",
-   "revid": 1392559384,
+   "revid": 1394119922,
    "birth_date": "1990-11-21",
    "birth_place": "Den Helder, Netherlands",
    "hometown": "Stockholm, Sweden",
@@ -3212,7 +3212,8 @@
      "2019",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -3224,7 +3225,8 @@
        "1R",
        "3R",
        "4R",
-       "1R"
+       "1R",
+       "2R"
       ]
      },
      {
@@ -3236,7 +3238,8 @@
        "",
        "",
        "Prel.",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -3248,7 +3251,8 @@
        "DNQ",
        "1R",
        "WD",
-       "4R"
+       "4R",
+       ""
       ]
      },
      {
@@ -3260,7 +3264,8 @@
        "",
        "",
        "",
-       "RR"
+       "RR",
+       ""
       ]
      },
      {
@@ -3272,7 +3277,8 @@
        "DNQ",
        "3R",
        "1R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -3284,7 +3290,8 @@
        "DNQ",
        "QF",
        "2R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -3296,6 +3303,7 @@
        "NR",
        "64",
        "51",
+       "43",
        ""
       ]
      }
@@ -4048,7 +4056,7 @@
   },
   "ricardo-pietreczko": {
    "wiki_title": "Ricardo Pietreczko",
-   "revid": 1392707834,
+   "revid": 1394119704,
    "nickname": "\"Pikachu\"",
    "birth_date": "1994-10-20",
    "birth_place": "Berlin, Germany",
@@ -4172,7 +4180,7 @@
        "36",
        "30",
        "34",
-       "",
+       "39",
        ""
       ]
      }
@@ -5788,7 +5796,7 @@
   },
   "jermaine-wattimena": {
    "wiki_title": "Jermaine Wattimena",
-   "revid": 1394114460,
+   "revid": 1394120846,
    "nickname": "\"The Machine Gun\"",
    "birth_date": "1988-03-09",
    "birth_place": "Westervoort, Netherlands",
@@ -5827,7 +5835,7 @@
        "2R",
        "3R",
        "3R",
-       ""
+       "4R"
       ]
      },
      {
@@ -7128,7 +7136,7 @@
   },
   "kim-huybrechts": {
    "wiki_title": "Kim Huybrechts",
-   "revid": 1393854262,
+   "revid": 1394120612,
    "nickname": "\"The Hurricane\"",
    "birth_date": "1985-11-16",
    "birth_place": "Antwerp, Belgium",
@@ -8005,7 +8013,7 @@
   },
   "sebastian-bia-ecki": {
    "wiki_title": "Sebastian Białecki",
-   "revid": 1391884198,
+   "revid": 1394120352,
    "nickname": "\"The Bolt\"",
    "birth_date": "2003-12-06",
    "birth_place": "Łódź, Poland",
@@ -8137,7 +8145,7 @@
        "184",
        "167",
        "80",
-       "",
+       "40",
        ""
       ]
      }
@@ -12339,7 +12347,7 @@
   },
   "raymond-van-barneveld": {
    "wiki_title": "Raymond van Barneveld",
-   "revid": 1393893746,
+   "revid": 1394120742,
    "nickname": "\"Barney\"",
    "birth_date": "1967-04-20",
    "birth_place": "The Hague, Netherlands",
@@ -12805,7 +12813,7 @@
        "29",
        "34",
        "36",
-       "",
+       "44",
        ""
       ]
      }
@@ -15776,7 +15784,7 @@
   },
   "mike-de-decker": {
    "wiki_title": "Mike De Decker",
-   "revid": 1392424597,
+   "revid": 1394119532,
    "nickname": "\"The Real Deal\"",
    "birth_date": "1995-12-15",
    "birth_place": "Mechelen, Belgium",
@@ -16012,7 +16020,7 @@
        "39",
        "24",
        "19",
-       "",
+       "38",
        ""
       ]
      }

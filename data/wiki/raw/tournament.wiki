@@ -1245,8 +1245,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed2  = 24
 | RD1-team2  = {{PDCFlag|Rob Cross|avg=}}
 | RD1-score2 = 
-| RD1-seed3  = 
-| RD1-team3  = {{PDCFlag||avg=}}
+| RD1-seed3  = 4
+| RD1-team3  = {{PDCFlag|Luke Humphries|avg=}}
 | RD1-score3 = 
 | RD1-seed4  = 28
 | RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
@@ -1268,7 +1268,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score1 = 
 | RD2-seed2  = 
-| RD2-team2  = {{PDCFlag||avg=}}
+| RD2-team2  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score2= 
 | RD2-seed3  = 
 | RD2-team3  = {{PDCFlag||avg=}}
@@ -1278,7 +1278,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score4 = 
 
 | RD3-seed1  = 
-| RD3-team1  = {{PDCFlag||avg=}}
+| RD3-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score1 = 
 | RD3-seed2  = 
 | RD3-team2  = {{PDCFlag||avg=}}
@@ -1594,11 +1594,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 4
 
 | RD4-seed01 = 4
-| RD4-team01 = {{PDCFlag|Luke Humphries|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Luke Humphries|avg=100.88}}
+| RD4-score01= 4
 | RD4-seed02 = 20
-| RD4-team02 = {{PDCFlag|Jermaine Wattimena|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Jermaine Wattimena|avg=91.54}}
+| RD4-score02= 1
 }}
 
 ====Section 4====
@@ -2227,8 +2227,13 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|Luke Humphries (2)
+| rowspan=2 style="text-align:center" |4
+| style="text-align:center" |100.88
+| [[Jermaine Wattimena]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |Gary Anderson (2)
-| style="text-align:center" |4
 | style="text-align:center" |100.82
 |[[Daryl Gurney]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2272,7 +2277,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 5 || 1 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 2 || 1
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-
