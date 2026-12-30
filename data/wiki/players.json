@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:00:18Z",
+ "fetched_at": "2026-12-30T12:11:25Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -1559,7 +1559,7 @@
   },
   "cor-dekker": {
    "wiki_title": "Cor Dekker",
-   "revid": 1393975516,
+   "revid": 1394050596,
    "nickname": "\"The Sheriff\"",
    "birth_date": "1987-10-09",
    "birth_place": "Bovenkarspel, Netherlands",
@@ -1639,7 +1639,7 @@
        "182",
        "173",
        "94",
-       "",
+       "66",
        ""
       ]
      }
