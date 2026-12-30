@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T00:01:33Z",
+ "fetched_at": "2026-12-30T05:42:22Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -1559,7 +1559,7 @@
   },
   "cor-dekker": {
    "wiki_title": "Cor Dekker",
-   "revid": 1393939720,
+   "revid": 1393975516,
    "nickname": "\"The Sheriff\"",
    "birth_date": "1987-10-09",
    "birth_place": "Bovenkarspel, Netherlands",
@@ -1585,7 +1585,7 @@
        "DNQ",
        "DNQ",
        "1R",
-       ""
+       "4R"
       ]
      },
      {
@@ -2692,7 +2692,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1393939701,
+   "revid": 1393974116,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -14327,7 +14327,7 @@
   },
   "cam-crabtree": {
    "wiki_title": "Cam Crabtree",
-   "revid": 1393907132,
+   "revid": 1393974351,
    "nickname": "\"Shazam\"",
    "birth_date": "2003-09-21",
    "birth_place": "London, England",
