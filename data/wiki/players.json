@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T11:23:09Z",
+ "fetched_at": "2026-12-30T12:00:18Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -980,7 +980,7 @@
   },
   "scott-williams": {
    "wiki_title": "Scott Williams (darts player)",
-   "revid": 1393684486,
+   "revid": 1394044393,
    "nickname": "\"Shaggy\"",
    "birth_date": "1990-01-18",
    "hometown": "Boston, Lincolnshire, England",
@@ -1059,7 +1059,7 @@
        "30",
        "36",
        "44",
-       "",
+       "51",
        ""
       ]
      }
@@ -2072,7 +2072,7 @@
   },
   "connor-scutt": {
    "wiki_title": "Connor Scutt",
-   "revid": 1393936312,
+   "revid": 1394043559,
    "nickname": "\"The Sniper\"",
    "birth_date": "1996-04-15",
    "birth_place": "Carshalton, England",
@@ -2171,7 +2171,7 @@
        "69",
        "62",
        "49",
-       "60",
+       "59",
        ""
       ]
      }
@@ -2692,7 +2692,7 @@
   },
   "beau-greaves": {
    "wiki_title": "Beau Greaves",
-   "revid": 1393974116,
+   "revid": 1394043895,
    "nickname": "\"Beau 'n' Arrow\"",
    "birth_date": "2004-01-09",
    "birth_place": "Doncaster, South Yorkshire, England",
@@ -2784,7 +2784,7 @@
        "146",
        "165",
        "107",
-       "",
+       "55",
        ""
       ]
      }
@@ -9150,7 +9150,7 @@
   },
   "mensur-suljovic": {
    "wiki_title": "Mensur Suljović",
-   "revid": 1392848252,
+   "revid": 1394044267,
    "nickname": "\"The Gentle\"",
    "birth_date": "1972-03-05",
    "birth_place": "Tutin, SR Serbia, Yugoslavia",
@@ -9503,7 +9503,7 @@
        "55",
        "56",
        "55",
-       "",
+       "53",
        ""
       ]
      }
@@ -11446,7 +11446,7 @@
   },
   "madars-razma": {
    "wiki_title": "Madars Razma",
-   "revid": 1392076208,
+   "revid": 1394043685,
    "nickname": "\"Latvian Razmatazz\"",
    "birth_date": "1988-09-26",
    "birth_place": "Priekule, Latvian SSR , (now Latvia)",
@@ -11614,7 +11614,7 @@
        "33",
        "42",
        "45",
-       "",
+       "56",
        ""
       ]
      }
@@ -13466,7 +13466,7 @@
   },
   "brendan-dolan": {
    "wiki_title": "Brendan Dolan",
-   "revid": 1392236681,
+   "revid": 1394044018,
    "nickname": "\"The History Maker\"",
    "birth_date": "1973-08-02",
    "birth_place": "Enniskillen, Northern Ireland",
@@ -13859,7 +13859,7 @@
        "28",
        "31",
        "41",
-       "",
+       "54",
        ""
       ]
      }
@@ -14115,7 +14115,7 @@
   },
   "mickey-mansell": {
    "wiki_title": "Mickey Mansell",
-   "revid": 1392277046,
+   "revid": 1394044321,
    "nickname": "\"Clonoe Cyclone\"",
    "birth_date": "1973-08-31",
    "birth_place": "Dungannon, Northern Ireland",
@@ -14316,7 +14316,7 @@
        "56",
        "43",
        "46",
-       "",
+       "52",
        ""
       ]
      }
