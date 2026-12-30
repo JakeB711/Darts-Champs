@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-30T14:01:42Z",
+ "fetched_at": "2026-12-30T14:12:45Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1394067554,
+ "revid": 1394069238,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5644,7 +5644,7 @@
      "wiki": "Alan Soutar",
      "country": "SCO",
      "seed": null,
-     "avg": null,
+     "avg": 91.04,
      "bold": false
     },
     {
@@ -5652,13 +5652,13 @@
      "wiki": "Cam Crabtree",
      "country": "ENG",
      "seed": null,
-     "avg": null,
+     "avg": 96.92,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    4,
+    3
    ],
    "sets": [
     [
@@ -5684,6 +5684,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2026-12-30",
@@ -5782,7 +5786,14 @@
    "round": "QF",
    "index": 3,
    "p": [
-    null,
+    {
+     "name": "Alan Soutar",
+     "wiki": "Alan Soutar",
+     "country": "SCO",
+     "seed": null,
+     "avg": null,
+     "bold": false
+    },
     null
    ],
    "score": [
