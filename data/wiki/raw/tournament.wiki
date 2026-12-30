@@ -234,7 +234,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|9|2}} {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
 {{seeds|10|6}} '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
 {{seeds|11|8}} {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
-{{seeds|12|4}} '''{{flagathlete|[[Martin Schindler]]|GER}}'''
+{{seeds|12|4}} {{flagathlete|[[Martin Schindler]]|GER}} ''(fourth round)''
 {{seeds|13|3}} {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
 {{seeds|14|7}} {{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}} ''(second round)''
 {{seeds|15|5}} {{flagathlete|[[Danny Noppert]]|NED}} ''(second round)''
@@ -1101,7 +1101,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''115''' || rowspan="3" | 4 || {{PDCFlag|Alan Soutar|avg=91.04|b=1}} || {{dart score|4|3}} || {{PDCFlag|Cam Crabtree|avg=96.92}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}}
 |-
-| '''116''' || {{PDCFlag|Andrew Gilding|avg=}} ||  || {{PDCFlag|Martin Schindler|avg=}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|2|3}} || 
+| '''116''' || {{PDCFlag|Andrew Gilding|avg=92.92|b=1}} || {{dart score|4|3}} || {{PDCFlag|Martin Schindler|avg=94.82}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}}
 |-
 | '''117''' || {{PDCFlag|Daryl Gurney|avg=}} ||  || {{PDCFlag|Gary Anderson|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
@@ -1245,8 +1245,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed3  = 
 | RD1-team3  = {{PDCFlag||avg=}}
 | RD1-score3 = 
-| RD1-seed4  = 
-| RD1-team4  = {{PDCFlag||avg=}}
+| RD1-seed4  = 28
+| RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
 | RD1-score4 = 
 | RD1-seed5  = 
 | RD1-team5  = {{PDCFlag||avg=}}
@@ -1695,11 +1695,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 2
 
 | RD4-seed01 = 28
-| RD4-team01 = {{PDCFlag|Andrew Gilding|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Andrew Gilding|avg=92.92}}
+| RD4-score01= 4
 | RD4-seed02 = 12
-| RD4-team02 = {{PDCFlag|Martin Schindler|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Martin Schindler|avg=94.82}}
+| RD4-score02= 3
 }}
 
 ===Third quarter===

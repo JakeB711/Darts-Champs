@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T15:39:58Z",
+ "fetched_at": "2026-12-30T15:50:50Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -6795,10 +6795,11 @@
   },
   "andrew-gilding": {
    "wiki_title": "Andrew Gilding",
-   "revid": 1394076726,
+   "revid": 1394078311,
    "nickname": "\"Goldfinger\"",
    "birth_date": "1970-12-07",
    "birth_place": "Earsham, Norfolk, England",
+   "hometown": "Garswood",
    "darts": "25g Cosmo Goldfinger",
    "throws": "Right-handed",
    "walk_on": "\"Gold\" by Spandau Ballet",
@@ -7149,7 +7150,7 @@
   },
   "martin-schindler": {
    "wiki_title": "Martin Schindler",
-   "revid": 1393758388,
+   "revid": 1394078511,
    "nickname": "\"The Wall\"",
    "birth_date": "1996-08-16",
    "birth_place": "Strausberg, Germany",
@@ -7170,7 +7171,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -7188,7 +7190,8 @@
        "3R",
        "3R",
        "2R",
-       "3R"
+       "3R",
+       "4R"
       ]
      },
      {
@@ -7206,7 +7209,8 @@
        "",
        "1R",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -7224,7 +7228,8 @@
        "QF",
        "5R",
        "6R",
-       "5R"
+       "5R",
+       ""
       ]
      },
      {
@@ -7242,7 +7247,8 @@
        "1R",
        "1R",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -7260,7 +7266,8 @@
        "QF",
        "2R",
        "1R",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -7278,7 +7285,8 @@
        "1R",
        "1R",
        "2R",
-       "F"
+       "F",
+       ""
       ]
      },
      {
@@ -7296,7 +7304,8 @@
        "DNQ",
        "RR",
        "2R",
-       "2R"
+       "2R",
+       ""
       ]
      },
      {
@@ -7314,7 +7323,8 @@
        "1R",
        "3R",
        "3R",
-       "W"
+       "W",
+       ""
       ]
      },
      {
@@ -7332,7 +7342,8 @@
        "SF",
        "2R",
        "SF",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -7350,7 +7361,8 @@
        "1R",
        "DNQ",
        "DNP",
-       "DNQ"
+       "DNQ",
+       ""
       ]
      },
      {
@@ -7363,6 +7375,7 @@
        "F",
        "QF",
        "QF",
+       "",
        "",
        "",
        "",
@@ -7386,6 +7399,7 @@
        "23",
        "22",
        "15",
+       "",
        ""
       ]
      }
@@ -12012,7 +12026,7 @@
   },
   "vicky-pruim": {
    "wiki_title": "Vicky Pruim",
-   "revid": 1394070218,
+   "revid": 1394078554,
    "nickname": "\"Antwerp Lightning\"",
    "birth_date": "1974-02-24",
    "birth_place": "Antwerp, Belgium",
