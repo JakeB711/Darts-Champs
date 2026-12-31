@@ -499,9 +499,10 @@
   "2026-12-31T19:12:57Z",
   "2026-12-31T19:34:49Z",
   "2026-12-31T19:56:16Z",
-  "2026-12-31T20:17:45Z"
+  "2026-12-31T20:17:45Z",
+  "2026-12-31T20:39:10Z"
  ],
- "requests_last_30_days": 500,
+ "requests_last_30_days": 501,
  "seen_competitions": {
   "2026-12-11": [
    "International | Modus Super Series | Modus Super Series 2026",
