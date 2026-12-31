@@ -1149,9 +1149,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''121''' || rowspan="2" | QF || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''121''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Alan Soutar|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ryan Joyce|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |-
-| '''122''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''122''' || style="text-align:center;" | {{PDCFlag|Gary Anderson|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ross Smith|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1170,9 +1170,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''123''' || rowspan="2" | QF || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |-
-| '''124''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''124''' || style="text-align:center;" | {{PDCFlag|Luke Littler|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
