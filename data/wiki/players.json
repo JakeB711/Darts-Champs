@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:43:35Z",
+ "fetched_at": "2026-12-31T12:54:23Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -13001,7 +13001,7 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1392868795,
+   "revid": 1394223992,
    "nickname": "\"The Iceman\" , \"Gezzy\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly County Borough, Wales",
@@ -13275,8 +13275,8 @@
      }
     ]
    },
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93167.jpg/330px-2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93167.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "image_file": "2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank–167.jpg"
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gerwyn_Price_6-3_Simon_Stevenson_-_Gerwyn_Price_-_2019250162305_2019-09-07_PDC_European_Darts_Matchplay_-_1110_-_AK8I9618_%28cropped%29.jpg/330px-Gerwyn_Price_6-3_Simon_Stevenson_-_Gerwyn_Price_-_2019250162305_2019-09-07_PDC_European_Darts_Matchplay_-_1110_-_AK8I9618_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "image_file": "Gerwyn_Price_6-3_Simon_Stevenson_-_Gerwyn_Price_-_2019250162305_2019-09-07_PDC_European_Darts_Matchplay_-_1110_-_AK8I9618_(cropped).jpg"
   },
   "raymond-smith": {
    "wiki_title": "Raymond Smith (darts player)",
