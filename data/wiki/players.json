@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T14:19:49Z",
+ "fetched_at": "2027-01-01T14:30:34Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -582,7 +582,7 @@
   },
   "joe-cullen": {
    "wiki_title": "Joe Cullen (darts player)",
-   "revid": 1393728090,
+   "revid": 1394381544,
    "nickname": "\"The Rockstar\"",
    "birth_date": "1989-07-13",
    "birth_place": "Bradford, England",
@@ -909,7 +909,7 @@
        "12",
        "23",
        "35",
-       "",
+       "33",
        ""
       ]
      }
@@ -4735,7 +4735,7 @@
   },
   "william-o-connor": {
    "wiki_title": "William O'Connor (darts player)",
-   "revid": 1392684170,
+   "revid": 1394381602,
    "nickname": "\"The Magpie\"",
    "birth_date": "1986-07-15",
    "birth_place": "Limerick, Ireland",
@@ -5037,7 +5037,7 @@
        "42",
        "52",
        "43",
-       "",
+       "32",
        ""
       ]
      }
@@ -9791,7 +9791,7 @@
   },
   "justin-hood": {
    "wiki_title": "Justin Hood (darts player)",
-   "revid": 1393715343,
+   "revid": 1394381440,
    "nickname": "\"Pocket Rocket\"",
    "birth_date": "1993-04-29",
    "birth_place": "Bath, Somerset, England",
@@ -9854,7 +9854,7 @@
        "201",
        "162",
        "50",
-       "",
+       "34",
        ""
       ]
      }
@@ -15748,7 +15748,7 @@
   },
   "ryan-joyce": {
    "wiki_title": "Ryan Joyce",
-   "revid": 1394380255,
+   "revid": 1394380926,
    "nickname": "\"Relentless\"",
    "birth_date": "1985-09-20",
    "birth_place": "Newcastle upon Tyne, England",

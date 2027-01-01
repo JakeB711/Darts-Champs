@@ -1244,6 +1244,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2={{nowrap|1='''Semi-finals'''<br>''(best of 11 sets)''<br>2 January}}
 | RD3={{nowrap|1='''Final'''<br>''(best of 13 sets)''<br>3 January}}
 | team-width  = 250
+| boldwinner  = high
 | RD1-seed1  = 1
 | RD1-team1  = {{PDCFlag|Luke Littler|avg=}}
 | RD1-score1 = 
