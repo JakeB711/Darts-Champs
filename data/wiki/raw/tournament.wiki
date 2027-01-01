@@ -240,7 +240,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|15|5}} {{flagathlete|[[Danny Noppert]]|NED}} ''(second round)''
 {{seeds|16|1}} {{flagathlete|[[Chris Dobey]]|ENG}} ''(first round)''
 {{seeds|17|1}} {{flagathlete|[[Kevin Doets]]|NED}} ''(third round)''
-{{seeds|18|5}} '''{{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}}'''
+{{seeds|18|5}} {{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}} ''(quarter-finals)''
 {{seeds|19|7}} {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
 {{seeds|20|3}} {{flagathlete|[[Jermaine Wattimena]]|NED}} ''(fourth round)''
 {{seeds|21|4}} {{flagathlete|[[Krzysztof Ratajski]]|POL}} ''(third round)''
@@ -1156,7 +1156,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 |-
 | '''121''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Alan Soutar|avg=91.67}} || {{dart score|1|5}} || style="text-align:center;" | {{PDCFlag|Ryan Joyce|avg=95.55|b=1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|1|3}} || {{dart score|2|3}} || colspan=3 {{n/a}}
 |-
-| '''122''' || style="text-align:center;" | {{PDCFlag|Gary Anderson|avg=99.71}} || {{dart score|2|5}} || style="text-align:center;" | {{PDCFlag|Ross Smith|avg=102.47|b=1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|3|1}}  || {{dart score|0|3}}  || {{dart score|0|3}} || colspan=2 {{n/a}} || 
+| '''122''' || style="text-align:center;" | {{PDCFlag|Gary Anderson|avg=99.71}} || {{dart score|2|5}} || style="text-align:center;" | {{PDCFlag|Ross Smith|avg=102.47|b=1}} || {{dart score|2|3}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|3|1}}  || {{dart score|0|3}}  || {{dart score|0|3}} || colspan=2 {{n/a}} 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -2179,7 +2179,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Gary Anderson (darts player)|Gary Anderson]] 
-| rowspan=5 style="text-align:center" |3
+| rowspan=2 style="text-align:center" |3
 | style="text-align:center" |103.23
 |[[Justin Hood (darts player)|Justin Hood]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2189,7 +2189,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Niels Zonneveld]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|Ross Smith (2)
+| style="text-align:center" |Quarter-Finals
+| style="text-align:center" |102.47
+|[[Gary Anderson (darts player)|Gary Anderson]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Luke Humphries]] 
+| rowspan=3 style="text-align:center" |3
 | style="text-align:center" |102.32
 |[[Ritchie Edhouse]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2210,7 +2217,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Ross Smith (2) 
+|Ross Smith (3) 
 | style="text-align:center" |2
 | style="text-align:center" |102.00
 |[[Robert Owen (darts player)|Robert Owen]]
