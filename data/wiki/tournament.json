@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-01T22:13:25Z",
+ "fetched_at": "2027-01-01T22:35:15Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1394443138,
+ "revid": 1394445872,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5856,7 +5856,7 @@
      "wiki": "Luke Littler",
      "country": "ENG",
      "seed": 1,
-     "avg": null,
+     "avg": 105.97,
      "bold": false
     },
     {
@@ -5864,13 +5864,13 @@
      "wiki": "Rob Cross",
      "country": "ENG",
      "seed": 24,
-     "avg": null,
+     "avg": 103.64,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    5,
+    3
    ],
    "sets": [
     [
@@ -5900,6 +5900,10 @@
     [
      2,
      3
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2027-01-01",
@@ -6083,7 +6087,14 @@
    "round": "SF",
    "index": 0,
    "p": [
-    null,
+    {
+     "name": "Luke Littler",
+     "wiki": "Luke Littler",
+     "country": "ENG",
+     "seed": 1,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Luke Humphries",
      "wiki": "Luke Humphries",

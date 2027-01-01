@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T22:24:22Z",
+ "fetched_at": "2027-01-01T22:35:15Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -3804,7 +3804,7 @@
   },
   "rob-cross": {
    "wiki_title": "Rob Cross",
-   "revid": 1393546808,
+   "revid": 1394445709,
    "nickname": "\"Voltage\"",
    "birth_date": "1990-09-21",
    "birth_place": "Pembury, Kent, England",
@@ -3842,7 +3842,7 @@
        "SF",
        "2R",
        "4R",
-       ""
+       "QF"
       ]
      },
      {
@@ -4045,7 +4045,7 @@
        "6",
        "4",
        "20",
-       "",
+       "23",
        ""
       ]
      }
