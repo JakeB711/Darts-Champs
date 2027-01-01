@@ -2510,7 +2510,7 @@
    ],
    "start": "2027-01-01T20:50:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true,
+   "has_odds": false,
    "books": {
     "bet365": [
      1.2,
@@ -2541,19 +2541,19 @@
   },
   "id1900061677222406": {
    "p": [
-    "SF Player 1",
-    "SF Player 2"
+    "Littler, Luke",
+    "Humphries, Luke"
    ],
-   "start": "2027-01-02T19:30:00.000Z",
+   "start": "2027-01-02T21:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": false
+   "has_odds": true
   },
   "id1900061677222408": {
    "p": [
     "Smith, Ross",
     "Joyce, Ryan"
    ],
-   "start": "2027-01-02T19:30:00.000Z",
+   "start": "2027-01-02T19:50:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": true
   },
@@ -2562,7 +2562,7 @@
     "Final Player 1",
     "Final Player 2"
    ],
-   "start": "2027-01-03T20:00:00.000Z",
+   "start": "2027-01-03T20:15:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": false
   }
