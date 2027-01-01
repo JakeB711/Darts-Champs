@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-01T13:58:33Z",
+ "fetched_at": "2027-01-01T14:19:49Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1394378672,
+ "revid": 1394380520,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5949,7 +5949,7 @@
      "wiki": "Alan Soutar",
      "country": "SCO",
      "seed": null,
-     "avg": null,
+     "avg": 91.67,
      "bold": false
     },
     {
@@ -5957,13 +5957,13 @@
      "wiki": "Ryan Joyce",
      "country": "ENG",
      "seed": 27,
-     "avg": null,
+     "avg": 95.55,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    1,
+    5
    ],
    "sets": [
     [
@@ -5984,6 +5984,10 @@
     ],
     [
      1,
+     3
+    ],
+    [
+     2,
      3
     ]
    ],
@@ -6011,7 +6015,14 @@
    "index": 1,
    "p": [
     null,
-    null
+    {
+     "name": "Ryan Joyce",
+     "wiki": "Ryan Joyce",
+     "country": "ENG",
+     "seed": 27,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,

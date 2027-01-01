@@ -289,7 +289,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|21}} {{flagathlete|[[Connor Scutt]]|ENG}} ''(second round)''
 {{seeds|22}} {{flagathlete|[[Joe Hunt]]|ENG}} ''(second round)''
 {{seeds|23}} {{flagathlete|[[Madars Razma]]|LVA}} ''(first round)''
-{{seeds|24}} '''{{flagathlete|[[Alan Soutar]]|SCO}}'''
+{{seeds|24}} {{flagathlete|[[Alan Soutar]]|SCO}} ''(quarter-finals)''
 {{seeds|25}} {{flagathlete|[[Darius Labanauskas]]|LTU}} ''(first round)''
 {{seeds|26}} {{flagathlete|[[Scott Williams (darts player)|Scott Williams]]|ENG}} ''(third round)''
 {{seeds|27}} {{flagathlete|[[Ritchie Edhouse]]|ENG}} ''(third round)''
@@ -1154,7 +1154,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''121''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Alan Soutar|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ryan Joyce|avg=}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|1|3}} ||  ||  ||  || 
+| '''121''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Alan Soutar|avg=91.67}} || {{dart score|1|5}} || style="text-align:center;" | {{PDCFlag|Ryan Joyce|avg=95.55|b=1}} || {{dart score|2|3}} || {{dart score|3|2}} || {{dart score|1|3}} || {{dart score|0|3}} || {{dart score|1|3}} || {{dart score|2|3}} || colspan=3 {{n/a}}
 |-
 | '''122''' || style="text-align:center;" | {{PDCFlag|Gary Anderson|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ross Smith|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
@@ -1263,11 +1263,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team6  = {{PDCFlag|Ross Smith|avg=}}
 | RD1-score6 = 
 | RD1-seed7  = &nbsp;
-| RD1-team7  = {{PDCFlag|Alan Soutar|avg=}}
-| RD1-score7 = 
+| RD1-team7  = {{PDCFlag|Alan Soutar|avg=91.67}}
+| RD1-score7 = 1
 | RD1-seed8  = 27
-| RD1-team8  = {{PDCFlag|Ryan Joyce|avg=}}
-| RD1-score8 = 
+| RD1-team8  = {{PDCFlag|Ryan Joyce|avg=95.55}}
+| RD1-score8 = 5
 
 | RD2-seed1  = 
 | RD2-team1  = {{PDCFlag|flag=ENG|avg=}}
@@ -1278,8 +1278,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed3  = 
 | RD2-team3  = {{PDCFlag||avg=}}
 | RD2-score3 = 
-| RD2-seed4  = 
-| RD2-team4  = {{PDCFlag||avg=}}
+| RD2-seed4  = 27
+| RD2-team4  = {{PDCFlag|Ryan Joyce|avg=}}
 | RD2-score4 = 
 
 | RD3-seed1  = 
@@ -2282,7 +2282,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 2 || 1
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 3 || 1
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-
