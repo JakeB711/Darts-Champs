@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith]]}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith]]|[[Luke Humphries]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 |nine_dart=[[Martin Schindler]]}}
