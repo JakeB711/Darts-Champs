@@ -1284,7 +1284,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score4 = 
 
 | RD3-seed1  = 
-| RD3-team1  = {{PDCFlag|flag=ENG|avg=}} Luke 
+| RD3-team1  = {{PDCFlag|flag=ENG|avg=}} 
 | RD3-score1 = 
 | RD3-seed2  = 
 | RD3-team2  = {{PDCFlag|flag=ENG|avg=}}
