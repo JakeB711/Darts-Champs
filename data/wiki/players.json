@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-01T22:45:52Z",
+ "fetched_at": "2027-01-01T22:56:31Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
-   "revid": 1394279450,
+   "revid": 1394448411,
    "nickname": "The Nuke",
    "birth_date": "2007-01-21",
    "birth_place": "Warrington, Cheshire, England",
@@ -13029,7 +13029,7 @@
   },
   "gerwyn-price": {
    "wiki_title": "Gerwyn Price",
-   "revid": 1394223992,
+   "revid": 1394448380,
    "nickname": "\"The Iceman\" , \"Gezzy\"",
    "birth_date": "1985-03-07",
    "birth_place": "Markham, Caerphilly County Borough, Wales",
@@ -13268,18 +13268,18 @@
       "results": [
        "NH",
        "NH",
-       "DNQ",
-       "DNQ",
-       "DNQ",
+       "",
+       "",
+       "",
        "SF",
-       "NH",
-       "NH",
-       "NH",
-       "NH",
-       "NH",
-       "NH",
-       "NH",
-       "NH"
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
       ]
      },
      {

@@ -1201,9 +1201,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 10
 ! width="3%" | Set 11
 |-
-| '''125''' || rowspan="2" | SF || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''125''' || rowspan="2" | SF || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Ryan Joyce|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  ||  ||  || 
 |-
-| '''126''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''126''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Luke Humphries|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -2151,10 +2151,10 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Luke Littler]]
+|Luke Littler (5)
 | style="text-align:center" |QF
 | style="text-align:center" |105.97
-|[[Rob Cross]]
+|Rob Cross (5)
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Nathan Aspinall]]
@@ -2163,7 +2163,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Jimmy van Schie]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Rob Owen (darts player)|Rob Owen]]
+|Rob Owen (2)
 | style="text-align:center" |1
 | style="text-align:center" |104.01
 |[[David Cameron (darts player)|David Cameron]]
@@ -2175,30 +2175,30 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Rob Cross]]
+|Rob Cross (4)
 | style="text-align:center" |QF
 | style="text-align:center" |103.64
-|[[Luke Littler]]
+|Luke Littler (4)
 | style="background:#FFccCC;" |''Lost''
 |-
-|[[Rob Cross]]
+|Rob Cross (3)
 | rowspan=2 style="text-align:center" |4
 | style="text-align:center" |103.48
 |[[Beau Greaves]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Luke Littler]]
+|Luke Littler (3)
 | style="text-align:center" |103.46
 |[[Cor Dekker]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Gary Anderson (darts player)|Gary Anderson]] 
+|Gary Anderson (3)
 | rowspan=2 style="text-align:center" |3
 | style="text-align:center" |103.23
 |[[Justin Hood (darts player)|Justin Hood]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Ross Smith (darts player)|Ross Smith]] 
+|[[Ross Smith (darts player)|Ross Smith]] (3)
 | style="text-align:center" |102.92
 |[[Niels Zonneveld]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2206,10 +2206,10 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Ross Smith (2)
 | style="text-align:center" |QF
 | style="text-align:center" |102.47
-|[[Gary Anderson (darts player)|Gary Anderson]]
+|[[Gary Anderson (darts player)|Gary Anderson]] (2)
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Luke Humphries]] 
+|[[Luke Humphries]] (3)
 | rowspan=3 style="text-align:center" |3
 | style="text-align:center" |102.32
 |[[Ritchie Edhouse]]
@@ -2217,7 +2217,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |-
 |Rob Cross (2)
 | style="text-align:center" |102.18 
-|[[Callan Rydz]]
+|Callan Rydz (2)
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |Luke Littler (2)
@@ -2225,7 +2225,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Scott Williams (darts player)|Scott Williams]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Luke Littler (3)
+|Luke Littler
 | style="text-align:center" |1
 | style="text-align:center" |102.10
 |[[Christian Kist]]
@@ -2261,13 +2261,13 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Luke Humphries (3)
+|Luke Humphries
 | rowspan=2 style="text-align:center" |4
 | style="text-align:center" |100.88
 | [[Jermaine Wattimena]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Gary Anderson (2)
+|Gary Anderson
 | style="text-align:center" |100.82
 |[[Daryl Gurney]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2287,7 +2287,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Kevin Doets]]
 | style="text-align:center" |2
 | style="text-align:center" |100.30
-|[[Connor Scutt]]
+|Connor Scutt (2)
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Connor Scutt]]
