@@ -2386,6 +2386,69 @@
    "start": "2026-12-20T12:30:00.000Z",
    "tournament": "PDC World Championship",
    "has_odds": false
+  },
+  "id1900061677222412": {
+   "p": [
+    "Soutar, Alan",
+    "Joyce, Ryan"
+   ],
+   "start": "2027-01-01T12:45:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222410": {
+   "p": [
+    "Anderson, Gary",
+    "Smith, Ross"
+   ],
+   "start": "2027-01-01T14:30:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222336": {
+   "p": [
+    "Humphries, Luke",
+    "Gilding, Andrew"
+   ],
+   "start": "2027-01-01T19:15:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222334": {
+   "p": [
+    "Littler, Luke",
+    "Cross, Rob"
+   ],
+   "start": "2027-01-01T21:00:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": true
+  },
+  "id1900061677222406": {
+   "p": [
+    "SF Player 1",
+    "SF Player 2"
+   ],
+   "start": "2027-01-02T19:30:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": false
+  },
+  "id1900061677222408": {
+   "p": [
+    "SF Player 3",
+    "SF Player 4"
+   ],
+   "start": "2027-01-02T19:30:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": false
+  },
+  "id1900061677222418": {
+   "p": [
+    "Final Player 1",
+    "Final Player 2"
+   ],
+   "start": "2027-01-03T20:00:00.000Z",
+   "tournament": "PDC World Championship",
+   "has_odds": false
   }
  }
 }
