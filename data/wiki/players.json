@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T23:17:47Z",
+ "fetched_at": "2027-01-01T23:28:42Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -3027,7 +3027,7 @@
   },
   "cameron-menzies": {
    "wiki_title": "Cameron Menzies",
-   "revid": 1391124905,
+   "revid": 1394451098,
    "nickname": "\"Cammy\"",
    "birth_date": "1989-06-27",
    "birth_place": "Ayrshire, Scotland",
@@ -3198,7 +3198,7 @@
        "54",
        "39",
        "26",
-       "",
+       "28",
        ""
       ]
      }
@@ -3816,7 +3816,7 @@
   },
   "rob-cross": {
    "wiki_title": "Rob Cross",
-   "revid": 1394450260,
+   "revid": 1394451838,
    "nickname": "\"Voltage\"",
    "birth_date": "1990-09-21",
    "birth_place": "Pembury, Kent, England",
@@ -5670,7 +5670,7 @@
   },
   "james-hurrell": {
    "wiki_title": "James Hurrell",
-   "revid": 1391752417,
+   "revid": 1394452416,
    "nickname": "\"Hillbilly\"",
    "birth_date": "1984-07-07",
    "birth_place": "Banbury, Oxfordshire, England",
@@ -5727,7 +5727,7 @@
       "results": [
        "79",
        "48",
-       "",
+       "46",
        ""
       ]
      }
@@ -11343,7 +11343,7 @@
   },
   "niels-zonneveld": {
    "wiki_title": "Niels Zonneveld",
-   "revid": 1393736991,
+   "revid": 1394451023,
    "nickname": "\"Triple Z\"",
    "birth_date": "1998-07-22",
    "birth_place": "Uitgeest, Netherlands",
@@ -11525,7 +11525,7 @@
        "73",
        "48",
        "42",
-       "",
+       "27",
        ""
       ]
      }
@@ -13544,7 +13544,7 @@
   },
   "niko-springer": {
    "wiki_title": "Niko Springer",
-   "revid": 1393002514,
+   "revid": 1394451828,
    "nickname": "\"Meenzer Bub\"",
    "birth_date": "2000-07-11",
    "birth_place": "Mainz, Germany",
@@ -13559,7 +13559,8 @@
      "2023",
      "2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -13570,7 +13571,8 @@
        "",
        "",
        "1R",
-       "1R"
+       "1R",
+       "3R"
       ]
      },
      {
@@ -13581,7 +13583,8 @@
        "",
        "",
        "Prel.",
-       "Prel."
+       "Prel.",
+       ""
       ]
      },
      {
@@ -13592,7 +13595,8 @@
        "DNQ",
        "DNQ",
        "3R",
-       "3R"
+       "3R",
+       ""
       ]
      },
      {
@@ -13603,7 +13607,8 @@
        "",
        "",
        "",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -13614,7 +13619,8 @@
        "",
        "",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -13625,7 +13631,8 @@
        "",
        "",
        "1R",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -13636,7 +13643,8 @@
        "",
        "",
        "2R",
-       "QF"
+       "QF",
+       ""
       ]
      },
      {
@@ -13647,7 +13655,8 @@
        "",
        "",
        "WD",
-       "1R"
+       "1R",
+       ""
       ]
      },
      {
@@ -13657,8 +13666,9 @@
        "2R",
        "DNP",
        "3R",
-       "DNP",
-       "DNP"
+       "",
+       "",
+       ""
       ]
      },
      {
@@ -13669,6 +13679,7 @@
        "167",
        "139",
        "54",
+       "29",
        ""
       ]
      }
