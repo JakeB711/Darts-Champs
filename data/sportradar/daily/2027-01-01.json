@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched_at": "2027-01-01T14:30:45Z",
+ "fetched_at": "2027-01-01T14:52:32Z",
  "matches": [
   {
    "id": "sr:sport_event:77222412",
@@ -53,7 +53,7 @@
   },
   {
    "id": "sr:sport_event:77222410",
-   "start_time": "2027-01-01T14:25:00+00:00",
+   "start_time": "2027-01-01T14:28:00+00:00",
    "round": "quarterfinal",
    "best_of": 9,
    "season_id": "sr:season:136450",
@@ -64,7 +64,16 @@
      "country_code": null,
      "qualifier": "home",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 98.98,
+      "checkout_percentage": 50,
+      "checkouts": 3,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 81,
+      "scores_100s_plus": 9,
+      "scores_140s_plus": 4,
+      "scores_180s": 6
+     }
     },
     {
      "id": "sr:competitor:68642",
@@ -72,13 +81,22 @@
      "country_code": null,
      "qualifier": "away",
      "seed": null,
-     "stats": {}
+     "stats": {
+      "average_3_darts": 98.75,
+      "checkout_percentage": 50,
+      "checkouts": 5,
+      "checkouts_100s_plus": 0,
+      "highest_checkout": 51,
+      "scores_100s_plus": 11,
+      "scores_140s_plus": 6,
+      "scores_180s": 2
+     }
     }
    ],
-   "status": "not_started",
-   "match_status": "not_started",
-   "home_score": null,
-   "away_score": null,
+   "status": "live",
+   "match_status": "started",
+   "home_score": 0,
+   "away_score": 1,
    "winner_id": null,
    "periods": []
   },
