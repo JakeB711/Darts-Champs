@@ -250,7 +250,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|25|2}} {{flagathlete|[[Cameron Menzies]]|SCO}} ''(first round)''
 {{seeds|26|6}} {{flagathlete|[[Niels Zonneveld]]|NED}} ''(third round)''
 {{seeds|27|8}} '''{{flagathlete|[[Ryan Joyce]]|ENG}}'''
-{{seeds|28|4}} '''{{flagathlete|[[Andrew Gilding]]|ENG}}'''
+{{seeds|28|4}} {{flagathlete|[[Andrew Gilding]]|ENG}} ''(quarter-finals)''
 {{seeds|29|3}} {{flagathlete|[[William O'Connor (darts player)|William O'Connor]]|IRL}} ''(second round)''
 {{seeds|30|7}} {{flagathlete|[[Niko Springer]]|GER}} ''(third round)''
 {{seeds|31|5}} {{flagathlete|[[Daryl Gurney]]|NIR}} ''(fourth round)''
@@ -1175,7 +1175,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} ||  ||  ||  || 
+| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=101.84|b=1}} || {{dart score|5|1}} || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=93.79}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}} || colspan=3 {{n/a}}
 |-
 | '''124''' || style="text-align:center;" | {{PDCFlag|Luke Littler|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
@@ -1252,11 +1252,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team2  = {{PDCFlag|Rob Cross|avg=}}
 | RD1-score2 = 
 | RD1-seed3  = 4
-| RD1-team3  = {{PDCFlag|Luke Humphries|avg=}}
-| RD1-score3 = 
+| RD1-team3  = {{PDCFlag|Luke Humphries|avg=101.84}}
+| RD1-score3 = 5
 | RD1-seed4  = 28
-| RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
-| RD1-score4 = 
+| RD1-team4  = {{PDCFlag|Andrew Gilding|avg=93.79}}
+| RD1-score4 = 1
 | RD1-seed5  = 18
 | RD1-team5  = {{PDCFlag|Gary Anderson|avg=99.71}}
 | RD1-score5 = 2 
@@ -1273,10 +1273,10 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed1  = 
 | RD2-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score1 = 
-| RD2-seed2  = 
-| RD2-team2  = {{PDCFlag|flag=ENG|avg=}}
+| RD2-seed2  = 4
+| RD2-team2  = {{PDCFlag|Luke Humphries|avg=}}
 | RD2-score2= 
-| RD2-seed3  =7 
+| RD2-seed3  = 7 
 | RD2-team3  = {{PDCFlag|Ross Smith|avg=}}
 | RD2-score3 = 
 | RD2-seed4  = 27
@@ -2224,12 +2224,19 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Krzysztof Ratajski]]
-| rowspan=2 style="text-align:center" |3
+| style="text-align:center" |3
 | style="text-align:center" |101.96
 |[[Martin Schindler]]
 | style="background:#FFccCC;" |''Lost''
 |-
+|Luke Humphries (2)
+| style="text-align:center" |Quarter-Finals
+| style="text-align:center" |101.84
+|[[Andrew Gilding]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Callan Rydz]]
+| style="text-align:center" |3
 | style="text-align:center" |100.98
 |[[Rob Cross]]
 | style="background:#FFccCC;" |''Lost''
@@ -2240,7 +2247,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Luke Humphries (2)
+|Luke Humphries (3)
 | rowspan=2 style="text-align:center" |4
 | style="text-align:center" |100.88
 | [[Jermaine Wattimena]]

@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-01T20:25:48Z",
+ "fetched_at": "2027-01-01T20:36:45Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1394424836,
+ "revid": 1394427678,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5887,7 +5887,7 @@
      "wiki": "Luke Humphries",
      "country": "ENG",
      "seed": 4,
-     "avg": null,
+     "avg": 101.84,
      "bold": false
     },
     {
@@ -5895,13 +5895,13 @@
      "wiki": "Andrew Gilding",
      "country": "ENG",
      "seed": 28,
-     "avg": null,
+     "avg": 93.79,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    5,
+    1
    ],
    "sets": [
     [
@@ -5923,6 +5923,10 @@
     [
      3,
      2
+    ],
+    [
+     3,
+     1
     ]
    ],
    "date": "2027-01-01",
@@ -6051,7 +6055,14 @@
    "index": 0,
    "p": [
     null,
-    null
+    {
+     "name": "Luke Humphries",
+     "wiki": "Luke Humphries",
+     "country": "ENG",
+     "seed": 4,
+     "avg": null,
+     "bold": false
+    }
    ],
    "score": [
     null,
