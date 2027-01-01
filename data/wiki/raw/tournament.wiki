@@ -1175,7 +1175,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|0}} ||  ||  ||  ||  ||  || 
+| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=}} || {{dart score|3|2}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|3|1}} ||  ||  ||  ||  || 
 |-
 | '''124''' || style="text-align:center;" | {{PDCFlag|Luke Littler|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
