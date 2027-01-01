@@ -2190,7 +2190,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |Ross Smith (2)
-| style="text-align:center" |Quarter-Finals
+| style="text-align:center" |QF
 | style="text-align:center" |102.47
 |[[Gary Anderson (darts player)|Gary Anderson]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2230,7 +2230,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#FFccCC;" |''Lost''
 |-
 |Luke Humphries (2)
-| style="text-align:center" |Quarter-Finals
+| style="text-align:center" |QF
 | style="text-align:center" |101.84
 |[[Andrew Gilding]]
 | style="background:#CCFFCC;" |'''Won'''
