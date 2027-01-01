@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T23:07:08Z",
+ "fetched_at": "2027-01-01T23:17:47Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -1318,7 +1318,7 @@
   },
   "chris-dobey": {
    "wiki_title": "Chris Dobey",
-   "revid": 1391320480,
+   "revid": 1394450156,
    "nickname": "\"Hollywood\"",
    "birth_date": "1990-05-31",
    "birth_place": "Bedlington, Northumberland, England",
@@ -1548,7 +1548,7 @@
        "17",
        "15",
        "13",
-       "",
+       "22",
        ""
       ]
      }
@@ -3816,7 +3816,7 @@
   },
   "rob-cross": {
    "wiki_title": "Rob Cross",
-   "revid": 1394445709,
+   "revid": 1394450260,
    "nickname": "\"Voltage\"",
    "birth_date": "1990-09-21",
    "birth_place": "Pembury, Kent, England",
@@ -7705,7 +7705,7 @@
   },
   "krzysztof-ratajski": {
    "wiki_title": "Krzysztof Ratajski",
-   "revid": 1393584677,
+   "revid": 1394449950,
    "nickname": "\"The Polish Eagle\"",
    "birth_date": "1977-01-01",
    "birth_place": "Skarżysko-Kamienna, Poland",
@@ -7936,7 +7936,7 @@
        "24",
        "32",
        "28",
-       "",
+       "20",
        ""
       ]
      }
@@ -12230,7 +12230,7 @@
   },
   "dirk-van-duijvenbode": {
    "wiki_title": "Dirk van Duijvenbode",
-   "revid": 1392884051,
+   "revid": 1394450816,
    "nickname": "\"Aubergenius\", \"The Titan\"",
    "birth_date": "1992-06-30",
    "birth_place": "Katwijk aan Zee, Netherlands",
@@ -12519,7 +12519,7 @@
        "13",
        "26",
        "30",
-       "",
+       "26",
        ""
       ]
      }
@@ -14642,7 +14642,7 @@
   },
   "luke-woodhouse": {
    "wiki_title": "Luke Woodhouse",
-   "revid": 1393032413,
+   "revid": 1394450014,
    "nickname": "\"Woody\"",
    "birth_date": "1988-10-13",
    "birth_place": "Bewdley, Worcestershire, England",
@@ -14809,7 +14809,7 @@
        "38",
        "35",
        "21",
-       "",
+       "21",
        ""
       ]
      }
@@ -15062,7 +15062,7 @@
   },
   "michael-van-gerwen": {
    "wiki_title": "Michael van Gerwen",
-   "revid": 1394392572,
+   "revid": 1394449870,
    "nickname": "Mighty Mike, MVG, The Green Machine",
    "birth_date": "1989-04-25",
    "birth_place": "Boxtel, Netherlands",
@@ -15507,7 +15507,7 @@
        "2",
        "3",
        "4",
-       "",
+       "19",
        ""
       ]
      }
@@ -16768,7 +16768,7 @@
   },
   "damon-heta": {
    "wiki_title": "Damon Heta",
-   "revid": 1393172782,
+   "revid": 1394450767,
    "nickname": "\"The Heat\"",
    "birth_date": "1987-08-10",
    "birth_place": "Perth, Australia",
@@ -16951,7 +16951,7 @@
        "11",
        "8",
        "17",
-       "",
+       "25",
        ""
       ]
      }
