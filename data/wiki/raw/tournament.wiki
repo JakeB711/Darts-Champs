@@ -273,7 +273,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|5}} {{flagathlete|[[Maik Kuivenhoven]]|NED}} ''(first round)''
 {{seeds|6}} {{flagathlete|[[Charlie Manby]]|ENG}} ''(second round)''
 {{seeds|7}} {{flagathlete|[[Richard Veenstra]]|NED}} ''(first round)''
-{{seeds|8}} {{flagathlete|[[Tom Bissell]]|ENG}} ''(first round)''
+{{seeds|8}} {{flagathlete|[[Tom Bissell (darts player)|Tom Bissell]]|ENG}} ''(first round)''
 {{seeds|9}} {{flagathlete|[[Mickey Mansell]]|IRL}} ''(first round)''
 {{seeds|10}} {{flagathlete|[[Brendan Dolan]]|IRL}} ''(first round)''
 {{seeds|11}} {{flagathlete|[[Tom Sykes (darts player)|Tom Sykes]]|ENG}} ''(first round)''
