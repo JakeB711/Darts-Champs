@@ -1258,11 +1258,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
 | RD1-score4 = 
 | RD1-seed5  = 18
-| RD1-team5  = {{PDCFlag|Gary Anderson|avg=}}
-| RD1-score5 = 
+| RD1-team5  = {{PDCFlag|Gary Anderson|avg=99.71}}
+| RD1-score5 =2 
 | RD1-seed6  = 7
-| RD1-team6  = {{PDCFlag|Ross Smith|avg=}}
-| RD1-score6 = 
+| RD1-team6  = {{PDCFlag|Ross Smith|avg=102.47}}
+| RD1-score6 =5 
 | RD1-seed7  = &nbsp;
 | RD1-team7  = {{PDCFlag|Alan Soutar|avg=91.67}}
 | RD1-score7 = 1
@@ -1276,8 +1276,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-seed2  = 
 | RD2-team2  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score2= 
-| RD2-seed3  = 
-| RD2-team3  = {{PDCFlag||avg=}}
+| RD2-seed3  =7 
+| RD2-team3  = {{PDCFlag|Ross Smith|avg=}}
 | RD2-score3 = 
 | RD2-seed4  = 27
 | RD2-team4  = {{PDCFlag|Ryan Joyce|avg=}}
@@ -1287,7 +1287,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score1 = 
 | RD3-seed2  = 
-| RD3-team2  = {{PDCFlag||avg=}}
+| RD3-team2  = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score2 = 
 }}
 
@@ -2283,7 +2283,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 3 || 1
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 4 || 2
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-

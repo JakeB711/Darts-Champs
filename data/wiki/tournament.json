@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-01T14:30:34Z",
+ "fetched_at": "2027-01-01T15:46:47Z",
  "source": "wikipedia",
  "article": "2027 PDC World Darts Championship",
- "revid": 1394381442,
+ "revid": 1394389236,
  "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
  "licence": "CC BY-SA 4.0",
  "matches": [
@@ -5918,7 +5918,7 @@
      "wiki": "Gary Anderson (darts player)",
      "country": "SCO",
      "seed": 18,
-     "avg": null,
+     "avg": 99.71,
      "bold": false
     },
     {
@@ -5926,13 +5926,13 @@
      "wiki": "Ross Smith (darts player)",
      "country": "ENG",
      "seed": 7,
-     "avg": null,
+     "avg": 102.47,
      "bold": false
     }
    ],
    "score": [
-    null,
-    null
+    2,
+    5
    ],
    "sets": null,
    "date": "2027-01-01",
@@ -6014,7 +6014,14 @@
    "round": "SF",
    "index": 1,
    "p": [
-    null,
+    {
+     "name": "Ross Smith",
+     "wiki": "Ross Smith (darts player)",
+     "country": "ENG",
+     "seed": 7,
+     "avg": null,
+     "bold": false
+    },
     {
      "name": "Ryan Joyce",
      "wiki": "Ryan Joyce",
