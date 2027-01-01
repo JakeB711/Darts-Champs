@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T15:57:36Z",
+ "fetched_at": "2027-01-01T16:08:33Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -13359,7 +13359,7 @@
   },
   "alan-soutar": {
    "wiki_title": "Alan Soutar",
-   "revid": 1394385535,
+   "revid": 1394391279,
    "nickname": "\"Soots\"",
    "birth_date": "1978-01-10",
    "birth_place": "Dundee, Scotland",
@@ -13439,14 +13439,14 @@
       ]
      },
      {
-      "event": "Season-end ranking (PDC)",
+      "event": "Season-end ranking",
       "results": [
        "51",
        "32",
        "45",
        "57",
        "53",
-       "",
+       "35",
        ""
       ]
      }
