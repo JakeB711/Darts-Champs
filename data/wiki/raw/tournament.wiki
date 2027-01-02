@@ -2142,7 +2142,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 ! Player
 ! Round
 ! Average
-! Opponent
+!
 ! Result
 |-
 |[[Michael Smith (darts player)|Michael Smith]]
@@ -2151,10 +2151,10 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Brody Klinge
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Luke Littler (5)
+|Luke Littler (4)
 | style="text-align:center" |QF
 | style="text-align:center" |105.97
-|Rob Cross (5)
+|Rob Cross
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Nathan Aspinall]]
@@ -2163,25 +2163,25 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Jimmy van Schie]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Rob Owen (2)
+|Rob Owen
 | style="text-align:center" |1
 | style="text-align:center" |104.01
 |[[David Cameron (darts player)|David Cameron]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Gian van Veen]]
+|Gian van Veen (2)
 | style="text-align:center" |2
 | style="text-align:center" |103.64
 |[[Henry Coates]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Rob Cross (4)
+|Rob Cross (3)
 | style="text-align:center" |QF
 | style="text-align:center" |103.64
-|Luke Littler (4)
+|Luke Littler
 | style="background:#FFccCC;" |''Lost''
 |-
-|Rob Cross (3)
+|Rob Cross (2)
 | rowspan=2 style="text-align:center" |4
 | style="text-align:center" |103.48
 |[[Beau Greaves]]
@@ -2192,32 +2192,32 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Cor Dekker]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Gary Anderson (3)
+|Gary Anderson
 | rowspan=2 style="text-align:center" |3
 | style="text-align:center" |103.23
 |[[Justin Hood (darts player)|Justin Hood]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Ross Smith (darts player)|Ross Smith]] (3)
+|Ross Smith (2)
 | style="text-align:center" |102.92
 |[[Niels Zonneveld]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Ross Smith (2)
+|Ross Smith (3)
 | style="text-align:center" |QF
 | style="text-align:center" |102.47
-|[[Gary Anderson (darts player)|Gary Anderson]] (2)
+|Gary Anderson
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|[[Luke Humphries]] (3)
+|Luke Humphries
 | rowspan=3 style="text-align:center" |3
 | style="text-align:center" |102.32
 |[[Ritchie Edhouse]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Rob Cross (2)
+|Rob Cross
 | style="text-align:center" |102.18 
-|Callan Rydz (2)
+|Callan Rydz
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |Luke Littler (2)
@@ -2231,7 +2231,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Ross Smith (3) 
+|Ross Smith 
 | style="text-align:center" |2
 | style="text-align:center" |102.00
 |[[Robert Owen (darts player)|Robert Owen]]
@@ -2243,7 +2243,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Martin Schindler]]
 | style="background:#FFccCC;" |''Lost''
 |-
-|Luke Humphries (2)
+|Luke Humphries (3)
 | style="text-align:center" |QF
 | style="text-align:center" |101.84
 |[[Andrew Gilding]]
@@ -2255,19 +2255,19 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Rob Cross]]
 | style="background:#FFccCC;" |''Lost''
 |-
-|Gian van Veen (2)
+|Gian van Veen
 | style="text-align:center" |1
 | style="text-align:center" |100.95 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Luke Humphries
+|Luke Humphries (2)
 | rowspan=2 style="text-align:center" |4
 | style="text-align:center" |100.88
 | [[Jermaine Wattimena]]
 | style="background:#CCFFCC;" |'''Won'''
 |-
-|Gary Anderson
+|Gary Anderson (2)
 | style="text-align:center" |100.82
 |[[Daryl Gurney]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2287,7 +2287,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |[[Kevin Doets]]
 | style="text-align:center" |2
 | style="text-align:center" |100.30
-|Connor Scutt (2)
+|Connor Scutt
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Connor Scutt]]

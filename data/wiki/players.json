@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T00:00:54Z",
+ "fetched_at": "2027-01-02T05:41:35Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -6403,7 +6403,7 @@
   },
   "jonny-clayton": {
    "wiki_title": "Jonny Clayton",
-   "revid": 1394448761,
+   "revid": 1394468966,
    "nickname": "\"The Ferret\"",
    "birth_date": "1974-10-04",
    "birth_place": "Llanelli, Carmarthenshire, Wales",
@@ -16556,7 +16556,7 @@
   },
   "max-hopp": {
    "wiki_title": "Max Hopp",
-   "revid": 1393872810,
+   "revid": 1394463359,
    "nickname": "\"Maximiser\"",
    "birth_date": "1996-08-20",
    "birth_place": "Idstein, Germany",
@@ -16769,6 +16769,27 @@
        "",
        "",
        "",
+       ""
+      ]
+     },
+     {
+      "event": "Season-end ranking (PDC)",
+      "results": [
+       "82",
+       "76",
+       "62",
+       "45",
+       "38",
+       "50",
+       "32",
+       "24",
+       "39",
+       "64",
+       "89",
+       "NR",
+       "160",
+       "83",
+       "60",
        ""
       ]
      }
