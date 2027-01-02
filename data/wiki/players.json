@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T14:20:01Z",
+ "fetched_at": "2027-01-02T14:30:41Z",
  "players": {
   "luke-littler": {
    "wiki_title": "Luke Littler",
@@ -16225,7 +16225,7 @@
   },
   "nitin-kumar": {
    "wiki_title": "Nitin Kumar",
-   "revid": 1393002564,
+   "revid": 1394541731,
    "nickname": "\"The Royal Bengal\"",
    "birth_date": "1985-11-14",
    "birth_place": "Chennai, India",
@@ -16243,7 +16243,8 @@
      "2022",
      "2023–2024",
      "2025",
-     "2026"
+     "2026",
+     "2027"
     ],
     "rows": [
      {
@@ -16257,6 +16258,7 @@
        "1R",
        "DNP",
        "1R",
+       "2R",
        "2R"
       ]
      },
@@ -16271,7 +16273,8 @@
        "DNP",
        "DNP",
        "RR",
-       "RR"
+       "RR",
+       ""
       ]
      }
     ]
