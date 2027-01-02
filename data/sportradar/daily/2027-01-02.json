@@ -1,0 +1,68 @@
+{
+ "date": "2027-01-02",
+ "fetched_at": "2027-01-02T12:00:48Z",
+ "matches": [
+  {
+   "id": "sr:sport_event:77222408",
+   "start_time": "2027-01-02T19:50:00+00:00",
+   "round": "semifinal",
+   "best_of": 11,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:68642",
+     "name": "Smith, Ross",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:260881",
+     "name": "Joyce, Ryan",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  },
+  {
+   "id": "sr:sport_event:77222406",
+   "start_time": "2027-01-02T21:45:00+00:00",
+   "round": "semifinal",
+   "best_of": 11,
+   "season_id": "sr:season:136450",
+   "competitors": [
+    {
+     "id": "sr:competitor:862105",
+     "name": "Littler, Luke",
+     "country_code": null,
+     "qualifier": "home",
+     "seed": null,
+     "stats": {}
+    },
+    {
+     "id": "sr:competitor:396490",
+     "name": "Humphries, Luke",
+     "country_code": null,
+     "qualifier": "away",
+     "seed": null,
+     "stats": {}
+    }
+   ],
+   "status": "not_started",
+   "match_status": "not_started",
+   "home_score": null,
+   "away_score": null,
+   "winner_id": null,
+   "periods": []
+  }
+ ]
+}
