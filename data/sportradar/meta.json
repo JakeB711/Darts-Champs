@@ -541,9 +541,10 @@
   "2027-01-01T22:02:57Z",
   "2027-01-01T22:24:30Z",
   "2027-01-01T22:46:01Z",
-  "2027-01-02T12:00:46Z"
+  "2027-01-02T12:00:46Z",
+  "2027-01-02T12:22:00Z"
  ],
- "requests_last_30_days": 542,
+ "requests_last_30_days": 543,
  "seen_competitions": {
   "2026-12-11": [
    "International | Modus Super Series | Modus Super Series 2026",
