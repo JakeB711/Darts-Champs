@@ -1183,7 +1183,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 
 {{hidden begin|expanded=yes|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;|title=Saturday, 2 January 2027}}
 {| class="wikitable" style="text-align: center;"
-|+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
+|+ '''Evening session (19:30 [[Greenwich Mean Time|GMT]])'''
 ! width="2%" | Match no.
 ! width="2%" | Round
 ! width="15%" | Player 1
@@ -1209,7 +1209,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 
 {{hidden begin|expanded=yes|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;|title=Sunday, 3 January 2027}}
 {| class="wikitable" style="text-align: center;"
-|+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
+|+ '''Evening session (20:00 [[Greenwich Mean Time|GMT]])'''
 ! width="2%" | Match no.
 ! width="2%" | Round
 ! width="15%" | Player 1
