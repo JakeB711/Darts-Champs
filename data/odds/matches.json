@@ -2546,7 +2546,38 @@
    ],
    "start": "2027-01-02T21:45:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     1.36,
+     3.2
+    ],
+    "betfair-ex": [
+     1.42,
+     3.35
+    ],
+    "betfred": [
+     1.364,
+     3.1
+    ],
+    "paddypower": [
+     1.36,
+     3.0
+    ],
+    "pinnacle": [
+     1.349,
+     3.17
+    ],
+    "unibet": [
+     1.35,
+     3.2
+    ],
+    "williamhill": [
+     1.417,
+     2.9
+    ]
+   },
+   "fetched": "2027-01-02T11:22:41Z"
   },
   "id1900061677222408": {
    "p": [
@@ -2555,7 +2586,38 @@
    ],
    "start": "2027-01-02T19:50:00.000Z",
    "tournament": "PDC World Championship",
-   "has_odds": true
+   "has_odds": true,
+   "books": {
+    "bet365": [
+     1.2,
+     4.5
+    ],
+    "betfair-ex": [
+     1.22,
+     5.3
+    ],
+    "betfred": [
+     1.2,
+     4.5
+    ],
+    "paddypower": [
+     1.22,
+     4.0
+    ],
+    "pinnacle": [
+     1.203,
+     4.43
+    ],
+    "unibet": [
+     1.2,
+     4.5
+    ],
+    "williamhill": [
+     1.182,
+     4.75
+    ]
+   },
+   "fetched": "2027-01-02T11:22:41Z"
   },
   "id1900061677222418": {
    "p": [
